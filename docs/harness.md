@@ -42,6 +42,51 @@ with o200k_base. In one local setup muser, hph, Serum MCP, DAW Tools and Ableton
 2,310 tokens with revision paging and song-bar addressing enabled. This compares serialized definitions, not billing. A client with its own
 tool search may already defer definitions. Results and audio still have a cost.
 
+## Can a single MCP call compare four mixes of a 128-track song?
+
+The [reproducible benchmark](../scripts/benchmark.py) generates a 256-bar, 12,800-note
+synthetic score. It prints four bars at 172 BPM (bars 105–108) and sends the resulting
+revision to `batch` over stdio. No DAW or paid software is needed for the default run.
+
+```sh
+uv run python scripts/benchmark.py
+```
+
+Pass `--vst` only to test your own trusted [installed builds](compatibility.md) of
+OTT, Neutron 4 Equalizer and Neutron 4 Exciter. Allow roughly 1 GB of temporary disk
+space. The client creates an isolated workspace, leaves DAW bridges unconfigured and
+removes the temporary experiment on exit.
+
+The four scenes are the original, two joint settings for the three plugin tracks, and
+the first setting again with different levels and pans on the other 125 tracks.
+The original must equal the uncompressed arrangement window sample for sample. The
+four mixes must differ. This took 128 base prints and six plugin outputs, against
+512 track placements across four mixes. The repeated request reused all six plugin
+results. Reopening the five observation points in each mix produced 20 excerpts.
+Neither the full-context nor the selected-track recall reran a plugin.
+
+### One local measurement
+
+Three successive runs of the published script with `--vst`, each starting a fresh server,
+on Apple Silicon, Python 3.12, 44.1 kHz, two host workers, 2026-12-31 UTC. These are
+client-observed seconds per MCP call including media transfer and excluding model inference,
+server initialization and checking the reply. The first batch runs after arranging.
+The OS and vendor caches may persist across processes.
+
+| Operation | Run 1 | Run 2 | Run 3 | Median |
+|---|---:|---:|---:|---:|
+| Arrange four bars and the complete score, local files | 1.062 | 0.835 | 0.814 | 0.835 |
+| First four-mix request including 23.08 s audio | 2.811 | 3.148 | 3.968 | 3.148 |
+| Repeat request including audio | 1.166 | 1.108 | 1.537 | 1.166 |
+| Recall 20 windows in context | 0.118 | 0.115 | 0.132 | 0.118 |
+| Recall 20 windows with selected stems | 0.150 | 0.151 | 0.197 | 0.151 |
+
+Neutron emitted Objective-C duplicate-class warnings on this Mac. The three measured runs
+completed. A different OS, host state or plugin build may behave differently. Only three
+tracks received external VST processing. This exercise checks scheduling, identity, reuse
+and audio delivery. It does not measure the listener's ability to hear 20 differences
+or a session with 128 plugin instances. See [Relay Bloom](layers.md) for a musical comparison.
+
 ## Related work we learned from
 
 Checked 2026-12-31. These are complementary projects, not prerequisites.

@@ -68,7 +68,7 @@ uv run vstudio batch examples/batch-mix.json
 
 Hear the full mix first. Follow the kick, the bass entry and the echo tail in the
 same recording. Recall a point or solo the relevant tracks. Only the proposed combinations
-are rendered. [Try a joint mix](docs/batch.md) · [How we keep the tool catalog small](docs/harness.md)
+are rendered. [Try a joint mix](docs/batch.md) · [128-track benchmark and context costs](docs/harness.md#can-a-single-mcp-call-compare-four-mixes-of-a-128-track-song)
 
 ## Which VST plugins can I use with MCP?
 

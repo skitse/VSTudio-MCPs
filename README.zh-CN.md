@@ -45,6 +45,8 @@ uv run vstudio arrange --plan examples/relay-bloom.json
 
 [多轨批处理](docs/batch.md) · [模型上下文与速度实测](docs/harness.md)
 
+[128 轨压力测试](docs/harness.md#can-a-single-mcp-call-compare-four-mixes-of-a-128-track-song)用三款真实 VST 处理其中三轨，一次比较四版混音，各有五个观察点。在一台 Mac 上跑三轮，首次比较的中位耗时为 3.15 秒，回听 20 个观察点为 0.12 秒。可以用内置效果复现流程，运行 `uv run python scripts/benchmark.py` 即可。
+
 ## 哪些 VST 插件已经实测？
 
 | 插件 | 可以怎么玩 |

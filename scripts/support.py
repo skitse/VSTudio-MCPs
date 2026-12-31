@@ -1,7 +1,6 @@
 """Build both support guides from reviewed data. Never inspect the host's installations."""
 
 import argparse
-import csv
 import json
 from collections import Counter
 from pathlib import Path
@@ -30,11 +29,6 @@ LEVELS = {
     "mapped": ("Name mapped", "有工具映射"),
     "discovery": ("Discovery only", "仅发现模板"),
 }
-
-
-def read_rows(stem):
-    with (DOCS / "research" / f"{stem}.tsv").open(encoding="utf-8") as f:
-        return list(csv.DictReader(f, delimiter="\t"))
 
 
 def guide(data, zh=False):
