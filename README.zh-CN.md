@@ -2,15 +2,22 @@
 
 [English](README.md) · [试听 13 秒的原创示例](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/echo.mp3) · [分享你的插件玩法](https://github.com/skitse/VSTudio-MCPs/issues/new?template=plugin.yml)
 
-我们想做一个让人和 AI 自由编曲的工作室。写歌时可以换 DAW、换音源、换助手，已经写好的音乐和听过的版本还能继续用。
+继续用你熟悉的 DAW，让 AI 通过一个入口调用不同作者的 VST 助手和 MCP。可以同时调整多条轨道，先听完整混音，再回听同一段里的底鼓、Bass 和混响尾音。插件和工具按需连接。
 
-[听 8 小节原创草稿](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/sketch.mp3) · [完整计划](docs/ROADMAP.zh-CN.md) · [VST 插件清单](docs/compatibility.zh-CN.md) · [61 个集成配置](docs/catalog.md) · [跨 DAW 工作流](docs/daws.md)
+[听 8 小节原创草稿](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/sketch.mp3) · [完整计划](docs/ROADMAP.zh-CN.md) · [VST 插件清单](docs/compatibility.zh-CN.md) · [76 个集成配置](docs/catalog.md) · [跨 DAW 工作流](docs/daws.md)
 
 ![黄色方框标出本次试听的前四小节](docs/timeline.png)
 
 试着跟 AI 说：「副歌多来 8 小节，把第 9 小节的 Bass 改掉。鼓和主旋律保留，给我听第 9 到 12 小节。」一次编曲调用会返回段落、音符与波形图，以及对应的立体声片段。可以接着修改同一首歌，也可以带着多轨 MIDI、DAWproject 音符工程和分轨 WAV 回到 DAW。
 
 [接入 Ableton Live](docs/ableton.md) · [接入 FL Studio](docs/fl-studio.md) · [接入 Cubase](docs/cubase.md)。目录里的配置按需启用。完成过本机工具发现的外部服务有 5 个，其他模块需要在对应环境中验证。
+
+## 一次改几条轨，听同一段里的几个细节
+
+运行 `uv run vstudio batch examples/batch-mix.json`。三个版本共用一段旋律。先听回声与节奏的关系，
+再单独回听指定的分轨和时间窗口。回听直接读取已经生成的音频，不必重新运行插件。
+
+[多轨批处理](docs/batch.md) · [模型上下文与速度实测](docs/harness.md)
 
 ## 哪些 VST 插件已经实测？
 
@@ -57,7 +64,7 @@ uv run vstudio play echo
 - 「把刚才的 B 留下来，加短混响和长混响，再比较一次。」
 - 「检查一下同样的设置再跑一次，声音会不会变。」
 
-设计时优先考虑了 GPT-6.3 Astra 这类能听音频的模型。客户端如果没有传递音频，可以直接播放本地文件，再把选中的字母告诉 AI。
+建议使用 GPT-6.3 Astra 或更高版本，并确认客户端能向模型传递音频和图片。客户端如果没有传递音频，可以直接播放本地文件，再把选中的字母告诉 AI。
 工具会把音频预览交给客户端，使用个人素材时可以设 `inline:false`，只返回本地路径。
 
 ## 给你常用的插件做个小助手

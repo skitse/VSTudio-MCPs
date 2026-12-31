@@ -98,10 +98,22 @@ class Session(Model):
         return round(self.seconds * RATE)
 
     def events(self):
-        out = []
-        for n, b, d, v in self.notes or phrase():
-            start = b * 60 / self.bpm
-            end = min((b + d) * 60 / self.bpm, self.seconds - 1 / RATE)
-            if start < end:
-                out.extend([([144, n, v], start), ([128, n, 0], end)])
-        return sorted(out, key=lambda x: (x[1], x[0][0]))
+        return note_events(self.notes, self.bpm, self.seconds)
+
+
+def note_events(notes, bpm, seconds):
+    out = []
+    for pitch, beat, duration, velocity in notes or phrase():
+        if notes and not (
+            0 <= pitch <= 127
+            and 0 <= beat
+            and duration > 0
+            and 1 <= velocity <= 127
+            and (beat + duration) * 60 / bpm <= seconds + 1e-8
+        ):
+            raise ValueError("MIDI notes must be valid and fit in the requested window")
+        start = beat * 60 / bpm
+        end = min((beat + duration) * 60 / bpm, seconds - 1 / RATE)
+        if start < end:
+            out.extend([([144, pitch, velocity], start), ([128, pitch, 0], end)])
+    return sorted(out, key=lambda x: (x[1], x[0][0]))

@@ -13,7 +13,7 @@ import soundfile as sf
 
 from . import audio, host
 from .config import RATE, run_dir, workspace
-from .plan import Session
+from .plan import Session, note_events
 
 
 def digest(data):
@@ -26,22 +26,32 @@ def process(takes, plan, engine, fresh):
     inputs = {}
     errors = {}
     calls = hits = shared = 0
-    events = plan.events()
+    paths = {}
+    performances = {}
     for i, take in enumerate(takes):
         src = take.source
         try:
-            if src not in inputs:
-                if src == "midi":
-                    inputs[src] = (digest(json.dumps([events, plan.frames]).encode()), None)
-                else:
-                    x = audio.source(src, plan.frames, plan.bpm, plan.offset)
-                    inputs[src] = (digest(x.tobytes()), x)
-            key, x = inputs[src]
+            if src == "midi":
+                events = note_events(
+                    getattr(take, "notes", None) or getattr(plan, "notes", None),
+                    plan.bpm,
+                    plan.seconds,
+                )
+                key = digest(json.dumps([events, plan.frames]).encode())
+                performances[key] = events
+                x = None
+            else:
+                offset = getattr(take, "offset", None)
+                offset = offset if offset is not None else plan.offset
+                if (src, offset) not in inputs:
+                    x = audio.source(src, plan.frames, plan.bpm, offset)
+                    inputs[(src, offset)] = (digest(x.tobytes()), x)
+                key, x = inputs[(src, offset)]
             states.append([key, x, []])
         except Exception as exc:
             errors[i] = str(exc)
             states.append(None)
-    for depth in range(max(len(t.chain) for t in takes)):
+    for depth in range(max((len(t.chain) for t in takes), default=0)):
         jobs = {}
         routes = {}
         for i, t in enumerate(takes):
@@ -50,7 +60,9 @@ def process(takes, plan, engine, fresh):
             stage = t.chain[depth]
             parent, x, _ = states[i]
             try:
-                plugin = host.resolve(stage.plugin)
+                if stage.plugin not in paths:
+                    paths[stage.plugin] = host.resolve(stage.plugin)
+                plugin = paths[stage.plugin]
             except ValueError as exc:
                 errors[i] = str(exc)
                 continue
@@ -63,19 +75,20 @@ def process(takes, plan, engine, fresh):
                 member=stage.member,
                 params=stage.params,
                 input=x,
-                events=events,
+                events=performances.get(parent, []),
                 frames=plan.frames,
             )
         results, failed, cached = engine.render(jobs, fresh=fresh)
         calls += len(jobs) - cached
         hits += cached
         shared += len(routes) - len(jobs)
+        output_keys = {k: digest(x.tobytes()) for k, (x, _) in results.items()}
         for i, k in routes.items():
             if k in failed:
                 errors[i] = failed[k]
             else:
                 y, values = results[k]
-                states[i] = [digest(y.tobytes()), y, states[i][2] + [values]]
+                states[i] = [output_keys[k], y, states[i][2] + [values]]
     return states, errors, dict(plugin_calls=calls, cache_hits=hits, prefix_reuses=shared)
 
 
@@ -197,11 +210,18 @@ def decide(run, winner=None, ratings=None, note=""):
         ratings.keys() != slots.keys() or any(not 0 <= v <= 10 for v in ratings.values())
     ):
         raise ValueError("Rate every letter 0..10, excluding ref")
-    result = dict(slots=slots, failures=record["failed"], manifest=str(folder / "run.json"))
+    result = dict(slots=slots, failures=record.get("failed", {}), manifest=str(folder / "run.json"))
     if winner is not None:
         if winner not in slots:
             raise ValueError("Unknown letter")
         result.update(source=f"{run}:{winner}", raw_wav=str(folder / f"{winner}.wav"))
+        if "tracks" in record:
+            # A large project should not return every parameter on every track.
+            result["slots"] = {
+                code: {"name": row["name"], "metrics": row["metrics"]}
+                for code, row in slots.items()
+            }
+            result["selection"] = slots[winner]["changes"]
     if ratings or winner or note:
         path = folder / f"decision-{secrets.token_hex(5)}.json"
         path.write_text(

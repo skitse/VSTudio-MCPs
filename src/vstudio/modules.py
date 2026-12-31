@@ -1,4 +1,4 @@
-"""Opt-in local providers. A batch shares one session, then releases the provider."""
+"""User-enabled providers with bounded descriptions and strict operation allowlists."""
 
 import asyncio
 import base64
@@ -8,11 +8,33 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from mcp import ClientSession, StdioServerParameters, stdio_client
+from mcp import ClientSession, StdioServerParameters, stdio_client, types
 from mcp.client.streamable_http import streamable_http_client
 
 from .config import settings, workspace
+from .providers import ordered, transport
 from .registry import registry, resolve
+
+
+class Upstream:
+    def __init__(self):
+        self.client = None
+        self.tools = None
+        self.version = 0
+
+    async def receive(self, message):
+        if isinstance(getattr(message, "root", None), types.ToolListChangedNotification):
+            self.tools = None
+            self.version += 1
+
+    async def catalog(self, refresh=False):
+        if self.tools is None or refresh:
+            version = self.version
+            tools = await list_upstream(self.client)
+            if self.version == version:
+                self.tools = tools
+            return tools
+        return self.tools
 
 
 @asynccontextmanager
@@ -30,9 +52,14 @@ async def mcp_client(cfg):
             cwd=cfg.get("cwd"),
         )
         transport = stdio_client(params)
-    async with transport as channels, ClientSession(*channels[:2]) as client:
+    peer = Upstream()
+    async with (
+        transport as channels,
+        ClientSession(*channels[:2], message_handler=peer.receive) as client,
+    ):
         await client.initialize()
-        yield client
+        peer.client = client
+        yield peer
 
 
 def substitute(value, out):
@@ -91,44 +118,116 @@ def compact(text, limit):
         return text
 
 
-async def batch(name, calls=None, describe=None, chars=2400, *, raw_notes=False):
-    config = settings().get("modules", {})
-    if not calls and name not in config and name in registry():
-        return dict(configured=False, **registry()[name])
+def active_daw(conf):
+    if conf.get("active_daw"):
+        return conf["active_daw"]
+    known = registry()
+    choices = [k for k in conf.get("modules", {}) if known.get(k, {}).get("family") == "daw"]
+    return choices[0] if len(choices) == 1 else None
+
+
+def resource(name, cfg):
+    daw = registry().get(name, {}).get("family") == "daw" or name == settings().get("active_daw")
+    return cfg.get("resource", "daw" if daw else name)
+
+
+def prepare(name, calls=None, describe=None, chars=2400):
+    """Resolve aliases and permissions before any provider is launched."""
+    conf = settings()
+    config = conf.get("modules", {})
+    if name == "daw":
+        name = active_daw(conf)
+        if not name:
+            raise ValueError("Set active_daw to one configured module ID")
+    name = conf.get("aliases", {}).get(name, name)
     if name not in config:
         raise ValueError(f"Module is not configured. Choose from {list(config)}")
     cfg = config[name]
     allowed = cfg.get("allow", [])
-    if not 200 <= chars <= 12000 or (calls is not None and not 1 <= len(calls) <= 12):
-        raise ValueError("Use 1..12 operations and 200..12000 output characters")
-    describe = resolve(name, describe)
+    if not isinstance(allowed, list) or not all(isinstance(x, str) for x in allowed):
+        raise ValueError("Provider allow must be a list of exact tool names")
+    if not 200 <= chars <= 120000 or (calls is not None and not 1 <= len(calls) <= 128):
+        raise ValueError("Use 1..128 operations and 200..120000 output characters")
+    if describe:
+        tool, _, pointer = describe.partition("#")
+        describe = (resolve(name, tool), pointer)
     if calls:
         calls = [dict(c, tool=resolve(name, c.get("tool"))) for c in calls]
     for c in calls or []:
         if c.get("tool") not in allowed or not isinstance(c.get("args", {}), dict):
             raise ValueError(f"Expected an allowed tool and argument object. Allowed: {allowed}")
+    return name, cfg, calls, describe
+
+
+def describe_schema(schema, pointer, limit):
+    node = schema
+    if pointer:
+        if not pointer.startswith("/"):
+            raise ValueError("Use a JSON pointer such as #/properties")
+        for part in pointer[1:].split("/"):
+            key = part.replace("~1", "/").replace("~0", "~")
+            node = node[int(key)] if isinstance(node, list) else node[key]
+    text = json.dumps(node, ensure_ascii=False, separators=(",", ":"))
+    if len(text) <= limit:
+        return node
+    if isinstance(node, dict):
+        summary = dict(
+            truncated=True,
+            characters=len(text),
+            keys=list(node)[:60],
+            properties=list(node.get("properties", {}))[:45],
+            required=node.get("required", [])[:45],
+            definitions=list(node.get("$defs", {}))[:45],
+        )
+        if len(json.dumps(summary)) < limit:
+            return summary
+    return compact(text, limit)
+
+
+async def list_upstream(client):
+    result = await client.list_tools()
+    items = list(result.tools)
+    seen = set()
+    while result.nextCursor:
+        if result.nextCursor in seen or len(seen) >= 100:
+            raise ValueError("Invalid tools/list pagination")
+        seen.add(result.nextCursor)
+        result = await client.list_tools(cursor=result.nextCursor)
+        items.extend(result.tools)
+    return items
+
+
+async def batch(name, calls=None, describe=None, chars=2400, *, raw_notes=False):
+    if not calls and name not in settings().get("modules", {}) and name in registry():
+        return dict(configured=False, **registry()[name])
+    resolved = prepare(name, calls, describe, chars)
+    return await execute(*resolved, chars=chars, raw_notes=raw_notes)
+
+
+async def execute(name, cfg, calls, describe, *, chars, raw_notes=False):
+    allowed = cfg.get("allow", [])
     native = cfg.get("type", "mcp") == "mcp"
     if not calls and not native:
         return {"tools": allowed, "type": cfg["type"]}
-    async with asyncio.timeout(cfg.get("timeout", 90)):
+    async with asyncio.timeout(cfg.get("timeout", 90)), ordered(resource(name, cfg)):
         if not native:
             return await perform(None, cfg, calls, chars)
-        async with mcp_client(cfg) as client:
+        async with transport(name, cfg, mcp_client) as peer:
+            # Keep discovery scoped to this provider, never forward its entire catalog.
+            tools = await peer.catalog(refresh=not calls)
+            reported = {t.name for t in tools}
             if not calls:
-                tools = (await client.list_tools()).tools
                 if describe:
-                    target = next(
-                        (t for t in tools if t.name == describe and t.name in allowed), None
-                    )
+                    tool, pointer = describe
+                    target = next((t for t in tools if t.name == tool and t.name in allowed), None)
                     if not target:
                         return {"error": "Unknown or disabled tool"}
-                    return compact(json.dumps(target.inputSchema), chars)
+                    return describe_schema(target.inputSchema, pointer, chars)
                 return {
                     "reported": len(tools),
                     "allowed": [t.name for t in tools if t.name in allowed],
-                    "missing": sorted(set(allowed) - {t.name for t in tools}),
+                    "missing": sorted(set(allowed) - reported),
                 }
-            reported = {t.name for t in (await client.list_tools()).tools}
             missing = {call["tool"] for call in calls} - reported
             if missing:
                 return [
@@ -139,7 +238,7 @@ async def batch(name, calls=None, describe=None, chars=2400, *, raw_notes=False)
                         "sources": [],
                     }
                 ]
-            return await perform(client, cfg, calls, chars, raw_notes)
+            return await perform(peer.client, cfg, calls, chars, raw_notes)
 
 
 async def perform(client, cfg, calls, chars, raw_notes=False):

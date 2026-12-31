@@ -3,8 +3,7 @@ import asyncio
 import json
 from pathlib import Path
 
-from . import compatibility, modules, profiles, registry
-from .session import decide, render
+from . import registry
 
 
 def main():
@@ -30,8 +29,18 @@ def main():
     cmd.add_parser("verify", help="Locally render a trusted card twice").add_argument("profile")
     cmd.add_parser("directory")
     cmd.add_parser("arrange").add_argument("--plan", type=Path)
+    cmd.add_parser("batch").add_argument("plan", type=Path)
     a = parser.parse_args()
-    if a.op == "verify":
+    if a.op in {"play", "draft", "schema", "check", "verify"}:
+        from . import profiles
+    if a.op in {"verify", "plugins"}:
+        from . import compatibility
+    if a.op == "batch":
+        from . import mixes
+
+        spec = mixes.Batch.model_validate(json.loads(a.plan.read_text()) | {"inline": False})
+        item = asyncio.run(mixes.run(spec))[0]
+    elif a.op == "verify":
         item = compatibility.verify(profiles.cards()[a.profile])
     elif a.op == "plugins":
         if a.table:
@@ -49,13 +58,19 @@ def main():
     elif a.op == "config":
         return print(registry.template(a.module))
     elif a.op == "play":
+        from .session import render
+
         args = json.loads(a.plan.read_text()) if a.plan else {"profile": a.profile}
         item = render(profiles.session(**(args | {"inline": False})))[0]
     elif a.op == "choose":
+        from .session import decide
+
         item = decide(a.run, a.letter)
     elif a.op == "draft":
         return print(profiles.scaffold(a.plugin))
     elif a.op == "probe":
+        from . import modules
+
         item = asyncio.run(modules.batch(a.module))
     elif a.op == "schema":
         item = profiles.Card.model_json_schema()

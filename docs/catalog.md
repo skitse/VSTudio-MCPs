@@ -48,7 +48,7 @@ Module | Target and upstream | Type | Capability → tool
 `serum-core` | [Serum 2 editor](https://github.com/Celian-mrc/serum-mcp) | synth | `@search` → `find_reference_presets`, `@inspect` → `describe_preset`
 `vital` | [Vital](https://github.com/mard4/vital-mcp) | synth | `@render` → `render_preset`, `@presets` → `list_presets`, `@inspect` → `describe_preset`, `@params` → `get_preset_parameters`
 `surge` | [Surge XT](https://github.com/RandyNorthrup/surge-xt-mcp) | synth | `@inspect` → `describe_patch`, `@presets` → `list_patches`, `@params` → `get_parameter`, `@effects` → `list_effects`
-`uhe` | [u-he preset libraries](https://github.com/Fannon/u-he-preset-randomizer) | synth | `@instruments` → `list_synths`, `@presets` → `list_presets`, `@search` → `search_presets`, `@inspect` → `explain_preset`
+`uhe` | [u-he Diva, Repro, Bazille and Zebra preset libraries](https://github.com/Fannon/u-he-preset-randomizer) | synth | `@instruments` → `list_synths`, `@presets` → `list_presets`, `@search` → `search_presets`, `@inspect` → `explain_preset`
 `erra` | [ErraSynth](https://github.com/Erraticer/errasynth) | synth | `@instruments` → `list_instances`
 `cardinal` | [Cardinal VCV Rack](https://github.com/minimaltek/cardinal-mcp-server) | synth | `@inspect` → `analyze_patch`
 `vcv` | [VCV Rack 2 patch cards](https://github.com/sandraschi/vcv-rack-mcp) | synth | `@inspect` → `show_patch_card`, `@catalog` → `show_catalog_card`
@@ -67,3 +67,18 @@ Module | Target and upstream | Type | Capability → tool
 `fm1` | [M-VAVE FM-1](https://github.com/elyal2/synthfm1-mcp) | midi | `@ports` → `list_midi_ports`
 `elektron` | [Digitakt Digitone](https://github.com/jamiew/digitakt-digitone-mcp) | midi | `@patterns` → `list_patterns`, `@params` → `list_parameters`, `@samples` → `list_sample_slots`
 `rekordbox` | [rekordbox 7 DJ Setbox](https://github.com/tgf-between-your-legs/dj-setbox) | dj | `@tracks` → `search_tracks`, `@inspect` → `get_track`, `@playlists` → `list_playlists`, `@grid` → `get_beat_grid`
+`pazo` | [Pazo • Arturia instruments, Vital, Surge XT, Trado, Reza, Casal](https://github.com/valongo-audio/pazo) | synth | `@catalog` → `list_catalog`, `@instruments` → `arturia_instruments`, `@presets` → `arturia_presets`, `@params` → `list_arturia_parameters`, `@inspect` → `describe_arturia_preset`, `@compare` → `compare_preset_audio`
+`konisynth` | [KoniSynth VST3 and CLAP](https://github.com/k0n1m4k1/KoniSynth) | synth | `@instances` → `list_instances`, `@params` → `get_parameters`, `@presets` → `list_presets`, `@status` → `control_status`
+`vital-harness` | [Vital source build and patch search](https://github.com/romanbelaire/vital-synth-harness) | synth | `@inspect` → `describe_patch`, `@params` → `list_parameters`, `@render` → `render_patch`, `@search` → `search_patch_library`
+`amorph` | [Artists in DSP Amorph Instrument, FX and MIDI](https://github.com/Artists-in-DSP/amorph-for-agents) | host | `@status` → `get_host_status`, `@measure` → `run_qa_probe`
+`analyzer` | [AI Audio Analyzer VST3](https://github.com/DebuNeko233/AI-Audio-Analyzer.vst3) | analysis | `@status` → `audio_project_status`, `@tracks` → `audio_list_tracks`, `@references` → `audio_list_references`, `@compare` → `audio_compare_reference`
+`scythe` | [REAPER Scythe guitar tone and FX](https://github.com/Sezergumus/scythe-mcp) | daw | `@status` → `reaper_ping_and_status`, `@song` → `get_project_state`, `@devices` → `get_track_fx_chain`, `@params` → `inspect_fx_parameters`, `@measure` → `analyze_track_audio`
+`cubase-15` | [Cubase Pro 15](https://github.com/XDSK-Phase/cubase-mcp) | daw | `@song` → `project_overview`, `@arrangement` → `arrangement_read`, `@search` → `media_search`
+`fl-mcp` | [FL Studio controller and audio](https://github.com/Rtur2003/FL-MCP) | daw | `@status` → `fl_status`, `@catalog` → `fl_list`, `@audio` → `fl_audio`
+`producer-pal` | [Ableton Live Max for Live Producer Pal](https://github.com/adamjmurray/producer-pal) | daw | discover
+`cavi` | [Ableton Live Cavi](https://github.com/cavi-ai/ableton-mcp) | daw | `@song` → `get_live_state`, `@overview` → `get_session_orientation`
+`magda` | [MAGDA ComposerBench](https://github.com/newmattock/ComposerBench) | daw | `@status` → `music_status`, `@capabilities` → `music_capabilities`, `@inspect` → `music_project_inspect`, `@plugins` → `music_device_catalog`, `@presets` → `music_presets`
+`synthv-pipe` | [Synthesizer V Studio 2 Lua bridge](https://github.com/MetaMikuAI/SynthV-MCP) | vocal | `@status` → `get_host_info`, `@song` → `get_project_overview`, `@tracks` → `list_tracks`, `@notes` → `get_track_notes`
+`synthv-copilot` | [Synthesizer V Studio Agent Bridge](https://github.com/SynthVCopilot/synthv-agent-bridge) | vocal | discover
+`jam` | [AI Jam Sessions • piano and guitar](https://github.com/mcp-tool-shop-org/ai-jam-sessions) | midi | `@measure` → `analyze_audio`, `@songs` → `list_songs`, `@presets` → `list_guitar_voices`, `@inspect` → `get_events_in_measure`
+`apc` | [Audio plugin development and validation](https://github.com/sgm-audio/apc-mcp) | tools | discover

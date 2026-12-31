@@ -1,9 +1,9 @@
 # **VSTudio MCP**s
 
-**One song, many tools.** VSTudio MCPs connects a listening AI to DAWs, VST3
-instruments, Audio Units and independent music MCP servers. Write an arrangement in
-beats, hear a passage while looking at the matching timeline, revise one bar and
-take the score and stems to another workstation. Local, GPL-3.0, built for making music together.
+**One MCP for your DAW and your plugins.** Keep working in the DAW you know.
+Connect VST3 instruments, effects, macOS Audio Units and independent music MCPs
+through community modules. A listening AI can change several tracks together, compare
+complete stereo mixes and zoom into a specific beat without rendering again.
 
 [中文](README.zh-CN.md) · [Hear this sketch](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/sketch.mp3) · [Arrange a song](docs/arrange.md) · [VST compatibility](docs/compatibility.md) · [Module directory](docs/catalog.md) · [Contribute a plugin](CONTRIBUTING.md)
 
@@ -24,10 +24,20 @@ by eight bars, replace just the bass at bar 9, then play that passage.
 
 **Connect your studio** · [Ableton Live](docs/ableton.md) · [FL Studio](docs/fl-studio.md) · [Cubase](docs/cubase.md) · [Other DAWs](docs/daws.md) · [Helper MCPs](docs/modules.md)
 
-The catalog has 61 integration profiles. Each gives upstream instructions, a local
+The catalog has 76 integration profiles. Each gives upstream instructions, a local
 connection template and, where documented, capability aliases. Five external MCP
 servers were probed locally. The others are starting points for community testing.
 A profile is not an installation or a live compatibility guarantee.
+
+## One call, several mixes, many things to listen for
+
+```sh
+uv run vstudio batch examples/batch-mix.json
+```
+
+Hear the full mix first. Follow the kick, the bass entry and the echo tail in the
+same recording. Recall a point or solo the relevant tracks. Only the proposed combinations
+are rendered. [Try a joint mix](docs/batch.md) · [How we keep the tool catalog small](docs/harness.md)
 
 ## Which VST plugins can I use with MCP?
 
@@ -86,7 +96,7 @@ path from the checkout. Keep the server running to reuse plugin instances.
 Try asking: **“Play the echo profile over the backing, hide a repeat and tell me
 which delay leaves room for the next note. Let me choose before revealing.”**
 
-The interface is designed around listening models such as GPT-6.3 Astra.
+For listening, we recommend GPT-6.3 Astra or a newer model with audio and image input.
 Your client must deliver MCP audio blocks to the model for it to hear the reel.
 If it only shows text, use the local WAV and give the assistant your favorite letter.
 No model API key goes into this server.
@@ -95,6 +105,7 @@ No model API key goes into this server.
 |---|---|
 | `arrange` | Start a song, read MIDI/FLP/ALS excerpts, branch a revision, punch in notes and export tracks |
 | `discover` | Find installed plugins, inspect knobs in native units, read a community recipe or find connected providers |
+| `batch` | Run independent plugin MCP jobs, change multiple tracks together and listen at selected points |
 | `play` | Supply MIDI notes or audio, sweep effects across chains, compare a reference, hide a repeat or check a fresh render |
 | `choose` | Reveal settings, log listening notes, check repeat ratings and keep the selected stem |
 | `module` | Run an allowlisted batch on another local provider and turn its WAVs into a single audition |

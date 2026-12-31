@@ -9,7 +9,6 @@ from itertools import combinations
 from pathlib import Path
 
 import numpy as np
-import pedalboard
 
 from . import audio, host
 from .config import settings
@@ -59,6 +58,8 @@ def measure(card, engine):
 
 
 def verify(card: Card):
+    import pedalboard
+
     version = None if card.plugin.startswith("@") else version_of(host.resolve(card.plugin))
     timeout = float(settings().get("timeout", 60))
     if not 1 <= timeout <= 180:

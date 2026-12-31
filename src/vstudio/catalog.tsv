@@ -41,7 +41,7 @@ serum	synth	Serum 2	skitse/serum-mcp	serum-mcp	render=audition search=find_refer
 serum-core	synth	Serum 2 editor	Celian-mrc/serum-mcp	serum-mcp	search=find_reference_presets inspect=describe_preset
 vital	synth	Vital	mard4/vital-mcp	vital-mcp	render=render_preset presets=list_presets inspect=describe_preset params=get_preset_parameters
 surge	synth	Surge XT	RandyNorthrup/surge-xt-mcp	surge-xt-mcp	inspect=describe_patch presets=list_patches params=get_parameter effects=list_effects
-uhe	synth	u-he preset libraries	Fannon/u-he-preset-randomizer	u-he-mcp-server	instruments=list_synths presets=list_presets search=search_presets inspect=explain_preset
+uhe	synth	u-he Diva, Repro, Bazille and Zebra preset libraries	Fannon/u-he-preset-randomizer	u-he-mcp-server	instruments=list_synths presets=list_presets search=search_presets inspect=explain_preset
 erra	synth	ErraSynth	Erraticer/errasynth	LOCAL /path/to/tools/errasynth_mcp.py	instruments=list_instances
 cardinal	synth	Cardinal VCV Rack	minimaltek/cardinal-mcp-server	node /path/to/cardinal-mcp-server/dist/index.js	inspect=analyze_patch
 vcv	synth	VCV Rack 2 patch cards	sandraschi/vcv-rack-mcp	vcv-rack-mcp	inspect=show_patch_card catalog=show_catalog_card
@@ -60,3 +60,18 @@ muse	midi	MCP Muse	alextrzyna/mcp-muse	mcp-muse	patterns=list_patterns presets=l
 fm1	midi	M-VAVE FM-1	elyal2/synthfm1-mcp	LOCAL	ports=list_midi_ports
 elektron	midi	Digitakt Digitone	jamiew/digitakt-digitone-mcp	LOCAL	patterns=list_patterns params=list_parameters samples=list_sample_slots
 rekordbox	dj	rekordbox 7 DJ Setbox	tgf-between-your-legs/dj-setbox	LOCAL	tracks=search_tracks inspect=get_track playlists=list_playlists grid=get_beat_grid
+pazo	synth	Pazo • Arturia instruments, Vital, Surge XT, Trado, Reza, Casal	valongo-audio/pazo	pazo-mcp	catalog=list_catalog instruments=arturia_instruments presets=arturia_presets params=list_arturia_parameters inspect=describe_arturia_preset compare=compare_preset_audio
+konisynth	synth	KoniSynth VST3 and CLAP	k0n1m4k1/KoniSynth	LOCAL /path/to/konisynth_mcp.py	instances=list_instances params=get_parameters presets=list_presets status=control_status
+vital-harness	synth	Vital source build and patch search	romanbelaire/vital-synth-harness	LOCAL -m flexmem_mcp.server	inspect=describe_patch params=list_parameters render=render_patch search=search_patch_library
+amorph	host	Artists in DSP Amorph Instrument, FX and MIDI	Artists-in-DSP/amorph-for-agents	http://127.0.0.1:7330/mcp	status=get_host_status measure=run_qa_probe
+analyzer	analysis	AI Audio Analyzer VST3	DebuNeko233/AI-Audio-Analyzer.vst3	LOCAL /path/to/mcp/server.py	status=audio_project_status tracks=audio_list_tracks references=audio_list_references compare=audio_compare_reference
+scythe	daw	REAPER Scythe guitar tone and FX	Sezergumus/scythe-mcp	LOCAL	status=reaper_ping_and_status song=get_project_state devices=get_track_fx_chain params=inspect_fx_parameters measure=analyze_track_audio
+cubase-15	daw	Cubase Pro 15	XDSK-Phase/cubase-mcp	LOCAL -I -m cubase_mcp --profile core	song=project_overview arrangement=arrangement_read search=media_search
+fl-mcp	daw	FL Studio controller and audio	Rtur2003/FL-MCP	fl-mcp	status=fl_status catalog=fl_list audio=fl_audio
+producer-pal	daw	Ableton Live Max for Live Producer Pal	adamjmurray/producer-pal	producer-pal	-
+cavi	daw	Ableton Live Cavi	cavi-ai/ableton-mcp	ableton-mcp serve	song=get_live_state overview=get_session_orientation
+magda	daw	MAGDA ComposerBench	newmattock/ComposerBench	LOCAL -m composerbench.mcp.server	status=music_status capabilities=music_capabilities inspect=music_project_inspect plugins=music_device_catalog presets=music_presets
+synthv-pipe	vocal	Synthesizer V Studio 2 Lua bridge	MetaMikuAI/SynthV-MCP	LOCAL /path/to/python_pipe_mcp_server.py	status=get_host_info song=get_project_overview tracks=list_tracks notes=get_track_notes
+synthv-copilot	vocal	Synthesizer V Studio Agent Bridge	SynthVCopilot/synthv-agent-bridge	node /path/to/dist/src/cli.js	-
+jam	midi	AI Jam Sessions • piano and guitar	mcp-tool-shop-org/ai-jam-sessions	ai-jam-sessions-mcp	measure=analyze_audio songs=list_songs presets=list_guitar_voices inspect=get_events_in_measure
+apc	tools	Audio plugin development and validation	sgm-audio/apc-mcp	LOCAL	-

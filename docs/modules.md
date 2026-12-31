@@ -1,8 +1,7 @@
 # Connecting plugin helpers and DAWs
 
-VSTudio MCPs is a local **MCP client and server**. A listening assistant sees five tools.
-Only the selected module starts when needed. A batch of up to 12 operations shares a
-session. Keep load, edit and render together. The next batch starts a new client.
+VSTudio MCPs is a local **MCP client and server**. A listening assistant sees six tools.
+Only the selected module starts when needed. A batch of up to 128 operations shares a session. Keep stateful calls together.
 The wrapper reports errors and stops at the first failed MCP operation. There is no rollback.
 
 Copy selected sections from [providers.toml](../examples/providers.toml) into
@@ -12,6 +11,21 @@ and missing names. Use `module(name="muser", describe="audition")` to read one s
 Results are capped by `chars` (default 2400). Set an explicit local executable path,
 fixed arguments and a list of allowed tools. Use `url = "http://127.0.0.1:PORT/mcp"`
 instead of command for MCP Streamable HTTP. PlugShell and PlugProbe use separate adapters.
+
+## One DAW with many modules
+
+Set top-level `active_daw = "ableton"` or another configured provider. If exactly one
+configured ID belongs to the DAW catalog family it is inferred. Address it with
+`module(name="daw",calls=[{"tool":"@song"}])`. Choose a provider that exposes that
+alias. Use `[aliases]` for friendly mappings such as `lead = "serum"`. Configuring a
+module does not start it. A running server keeps up to three warm MCP sessions by default.
+Set `idle_seconds = 0` in a module to close it after every batch, or change the 90-second
+default. Cache lifetime is a performance optimization, not storage. Use [batch](batch.md)
+for parallel jobs and multitrack listening.
+
+Describe one schema fragment with `describe="tool_name#/properties"` or a JSON Pointer
+into `$defs`. Tool-list discovery refreshes on explicit request. Use the provider's native
+tool name even if no alias exists. An alias never grants permission to run a tool.
 
 ## Give the listener real audio
 

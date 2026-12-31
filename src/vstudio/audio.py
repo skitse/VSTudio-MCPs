@@ -4,9 +4,7 @@ import io
 import math
 
 import numpy as np
-import pyloudnorm
 import soundfile as sf
-from scipy.signal import butter, resample_poly, sosfilt
 
 from .config import RATE, audio_path
 
@@ -31,6 +29,8 @@ def phrase():
 
 def demo(frames, bpm, part="demo"):
     """Original four-on-the-floor loop. The same seed and clock drive each stem."""
+    from scipy.signal import butter, sosfilt
+
     t = np.arange(frames) / RATE
     b = t * bpm / 60
     beat = (b % 1) * 60 / bpm
@@ -79,6 +79,8 @@ def demo(frames, bpm, part="demo"):
 
 
 def source(name, frames, bpm, offset=0):
+    from scipy.signal import resample_poly
+
     if name in ("demo", "drums", "lead", "bed"):
         return demo(frames, bpm, name)
     with sf.SoundFile(audio_path(name)) as f:
@@ -98,6 +100,8 @@ def source(name, frames, bpm, offset=0):
 
 
 def match(x):
+    import pyloudnorm
+
     if not np.isfinite(x).all():
         raise ValueError("Non-finite output")
     level = float(pyloudnorm.Meter(RATE).integrated_loudness(x.T))
@@ -158,6 +162,8 @@ def encode(x, rate):
 
 
 def reel(items):
+    from scipy.signal import resample_poly
+
     parts = []
     timeline = []
     offset = 0

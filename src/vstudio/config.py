@@ -7,7 +7,7 @@ from pathlib import Path
 
 RATE = 44100
 RUN = r"[0-9a-f]{16}"
-SLOT = r"[A-I]"
+SLOT = r"[A-Z]{1,2}"
 
 
 def settings():

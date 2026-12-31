@@ -12,7 +12,6 @@ import numpy as np
 import soundfile as sf
 from PIL import Image, ImageDraw, ImageFont
 from pydantic import Field, model_validator
-from scipy.signal import resample_poly
 
 from . import audio, host
 from .config import RATE, run_dir, workspace
@@ -412,6 +411,8 @@ def arrange(
     window = mix[
         :, round((first - 1) * 240 * RATE / song.bpm) : round(last * 240 * RATE / song.bpm)
     ]
+    from scipy.signal import resample_poly
+
     preview = resample_poly(window, 80, 147, axis=1)
     preview *= 0.95 / max(0.95, float(abs(preview).max()))
     key = secrets.token_hex(8)
