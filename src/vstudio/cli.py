@@ -3,7 +3,7 @@ import asyncio
 import json
 from pathlib import Path
 
-from . import modules, profiles
+from . import modules, profiles, registry
 from .session import decide, render
 
 
@@ -20,8 +20,23 @@ def main():
     cmd.add_parser("draft").add_argument("plugin")
     cmd.add_parser("probe").add_argument("module")
     cmd.add_parser("schema")
+    cmd.add_parser("catalog").add_argument("query", nargs="?", default="")
+    cmd.add_parser("config").add_argument("module")
+    cmd.add_parser("directory")
+    cmd.add_parser("arrange").add_argument("--plan", type=Path)
     a = parser.parse_args()
-    if a.op == "play":
+    if a.op == "arrange":
+        from .song import arrange
+
+        args = json.loads(a.plan.read_text()) if a.plan else {}
+        item = arrange(**(args | {"inline": False}))[0]
+    elif a.op == "catalog":
+        item = registry.routes(a.query)
+    elif a.op == "directory":
+        return print(registry.guide())
+    elif a.op == "config":
+        return print(registry.template(a.module))
+    elif a.op == "play":
         args = json.loads(a.plan.read_text()) if a.plan else {"profile": a.profile}
         item = render(profiles.session(**(args | {"inline": False})))[0]
     elif a.op == "choose":

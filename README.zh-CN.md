@@ -2,6 +2,18 @@
 
 [English](README.md) · [试听 13 秒的原创示例](https://raw.githubusercontent.com/skitse/vstudio-mcps/main/docs/echo.mp3) · [分享你的插件玩法](https://github.com/skitse/vstudio-mcps/issues/new?template=plugin.yml)
 
+我们想做一个让人和 AI 自由编曲的工作室。写歌时可以换 DAW、换音源、换助手，已经写好的音乐和听过的版本还能继续用。
+
+[听 8 小节原创草稿](https://raw.githubusercontent.com/skitse/vstudio-mcps/main/docs/sketch.mp3) · [完整计划](docs/ROADMAP.zh-CN.md) · [61 个集成配置](docs/catalog.md) · [跨 DAW 工作流](docs/daws.md)
+
+![黄色方框标出本次试听的前四小节](docs/timeline.png)
+
+试着跟 AI 说：「副歌多来 8 小节，把第 9 小节的 Bass 改掉。鼓和主旋律保留，给我听第 9 到 12 小节。」一次编曲调用会返回段落、音符与波形图，以及对应的立体声片段。可以接着修改同一首歌，也可以带着多轨 MIDI、DAWproject 音符工程和分轨 WAV 回到 DAW。
+
+[接入 Ableton Live](docs/ableton.md) · [接入 FL Studio](docs/fl-studio.md) · [接入 Cubase](docs/cubase.md)。目录里的配置按需启用。完成过本机工具发现的外部服务有 5 个，其他模块需要在对应环境中验证。
+
+## 猜猜哪两段相同
+
 把同一句旋律交给几条不同的效果链，音量拉齐，随机排好，听完再猜哪段开了什么。
 你可以自己听，也可以让支持音频输入的 AI 和你各选一版。
 
@@ -16,6 +28,7 @@
 git clone https://github.com/skitse/vstudio-mcps.git
 cd vstudio-mcps
 uv sync --locked
+uv run vstudio arrange
 uv run vstudio play echo
 ```
 

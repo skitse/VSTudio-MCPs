@@ -1,6 +1,6 @@
 # Connecting plugin helpers and DAWs
 
-VSTudio MCPs is a local **MCP client and server**. A listening assistant sees four tools.
+VSTudio MCPs is a local **MCP client and server**. A listening assistant sees five tools.
 Only the selected module starts when needed. A batch of up to 12 operations shares a
 session. Keep load, edit and render together. The next batch starts a new client.
 The wrapper reports errors and stops at the first failed MCP operation. There is no rollback.

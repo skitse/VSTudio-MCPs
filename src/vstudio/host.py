@@ -201,7 +201,7 @@ class Engine:
                 dict(path=resolve(name), member=member, search=search, start=start)
             )
 
-    def render(self, jobs, fresh=False):
+    def render(self, jobs, fresh=False, store=True):
         with self.lock:
             results = {}
             errors = {}
@@ -224,7 +224,7 @@ class Engine:
                 with ThreadPoolExecutor(max_workers=n) as threads:
                     list(threads.map(lane, range(n)))
             for k in keys:
-                if k in results:
+                if store and k in results:
                     self.cache[k] = results[k]
             while sum(a.nbytes for a, _ in self.cache.values()) > 64 * 1024**2:
                 self.cache.popitem(last=False)

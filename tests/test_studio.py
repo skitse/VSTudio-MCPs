@@ -183,7 +183,7 @@ def test_mcp_roundtrip(tmp_path):
         async with stdio_client(params) as streams, ClientSession(*streams) as s:
             await s.initialize()
             tools = (await s.list_tools()).tools
-            assert {t.name for t in tools} == {"play", "choose", "module", "discover"}
+            assert {t.name for t in tools} == {"play", "choose", "module", "discover", "arrange"}
             r = await s.call_tool("play", dict(profile="echo", seconds=1))
             assert not r.isError and [b.type for b in r.content] == ["text", "audio"]
             a = json.loads(r.content[0].text)

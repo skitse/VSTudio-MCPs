@@ -45,3 +45,22 @@ a reproducible test and observed failure cases. Keep executable providers opt-in
 Never submit commercial plugin binaries, keys, third-party sound banks, extracted samples,
 private sessions or absolute paths from your machine. Contributions here are GPL-3.0-only.
 Independent tools keep their own licenses.
+
+## Add a DAW or another MCP server
+
+Add one tab-separated row to [the catalog](src/vstudio/catalog.tsv). Use a unique lowercase
+ID, family, product, owner/repository, launcher and space-separated alias=tool pairs.
+Use LOCAL for a user-supplied program, and a single dash for discovery only.
+No commands are executed from this table. `vstudio config ID` only prints a template.
+Keep write operations opt-in. Document the provider's permission model, actual units,
+host version and where to verify its tool names. Generate the directory and run tests:
+
+```sh
+uv run vstudio directory > docs/catalog.md
+uv run pytest -q
+```
+
+For typed note import, add a reader with an anonymized fixture in
+[bridges.py](src/vstudio/bridges.py). Check timing, pitch convention, velocity, channel,
+muted events and the absence of stale selections. Include an example of a rejected
+response. Please distinguish an MCP handshake from an actual successful DAW operation.

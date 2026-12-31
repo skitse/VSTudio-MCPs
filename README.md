@@ -1,15 +1,37 @@
 # **VSTudio MCP**s
 
-**Play with your plugins, your DAW and a listening AI.** VSTudio MCPs is a local
-Model Context Protocol server for VST3 instruments, audio effects and macOS Audio Units.
-Try several sounds in one call, hear a loudness-matched blind comparison, then build on
-your favorite take. Anyone can share a plugin trick with one JSON file.
+**One song, many tools.** VSTudio MCPs connects a listening AI to DAWs, VST3
+instruments, Audio Units and independent music MCP servers. Write an arrangement in
+beats, hear a passage while looking at the matching timeline, revise one bar and
+take the score and stems to another workstation. Local, GPL-3.0, built for making music together.
 
-[中文](README.zh-CN.md) · [Listen to the 13-second demo](https://raw.githubusercontent.com/skitse/vstudio-mcps/main/docs/echo.mp3) · [Share a plugin](CONTRIBUTING.md) · [Connect other MCPs](docs/modules.md)
+[中文](README.zh-CN.md) · [Hear this sketch](https://raw.githubusercontent.com/skitse/vstudio-mcps/main/docs/sketch.mp3) · [Arrange a song](docs/arrange.md) · [Module directory](docs/catalog.md) · [Contribute a plugin](CONTRIBUTING.md)
+
+![Three-track arrangement with the audible first four bars highlighted](docs/timeline.png)
+
+**Try it** with [uv](https://docs.astral.sh/uv/), no plugin or DAW required.
+
+```sh
+git clone https://github.com/skitse/vstudio-mcps.git
+cd vstudio-mcps
+uv sync --locked
+uv run vstudio arrange
+```
+
+The output folder includes a mix, aligned stems, timeline, multi-track MIDI,
+DAWproject notes and a revision ID. Try asking your assistant to extend the hook
+by eight bars, replace just the bass at bar 9, then play that passage.
+
+**Connect your studio** · [Ableton Live](docs/ableton.md) · [FL Studio](docs/fl-studio.md) · [Cubase](docs/cubase.md) · [Other DAWs](docs/daws.md) · [Helper MCPs](docs/modules.md)
+
+The catalog has 61 integration profiles. Each gives upstream instructions, a local
+connection template and, where documented, capability aliases. Five external MCP
+servers were probed locally. The others are starting points for community testing.
+A profile is not an installation or a live compatibility guarantee.
 
 ## Which echo belongs on this melody?
 
-One original lead, two delay times, two wet levels and the original sound.
+[Listen to the blind demo](https://raw.githubusercontent.com/skitse/vstudio-mcps/main/docs/echo.mp3) · One original lead, two delay times, two wet levels and the original sound.
 There is also one hidden repeat. Can you hear it? Pick a favorite before opening the answer.
 
 | A | B | C | D | E | F |
@@ -24,15 +46,9 @@ D uses 321 ms at 52%, E is the original lead, F uses 321 ms at 32%.
 Labels are shuffled again on every new run. The demo uses the built-in synth loop and delay.
 </details>
 
-## Try it locally
-
-With [uv](https://docs.astral.sh/uv/) and Git, you can play the first example
-without a DAW, a model account or a commercial plugin.
+To try the blind experiment with a fresh shuffle:
 
 ```sh
-git clone https://github.com/skitse/vstudio-mcps.git
-cd vstudio-mcps
-uv sync --locked
 uv run vstudio play echo
 uv run vstudio play --plan examples/chain.json
 ```
@@ -66,6 +82,7 @@ No model API key goes into this server.
 
 | Tool | What you can do |
 |---|---|
+| `arrange` | Start a song, read MIDI/FLP/ALS excerpts, branch a revision, punch in notes and export tracks |
 | `discover` | Find installed plugins, inspect knobs in native units, read a community recipe or find connected providers |
 | `play` | Supply MIDI notes or audio, sweep effects across chains, compare a reference, hide a repeat or check a fresh render |
 | `choose` | Reveal settings, log listening notes, check repeat ratings and keep the selected stem |
@@ -81,6 +98,8 @@ compressor, distortion or effect that deserves to be heard, **teach us to hear i
 - [Suggest a plugin or report a silent render](https://github.com/skitse/vstudio-mcps/issues/new?template=plugin.yml). No code required.
 - [Send one plugin card](CONTRIBUTING.md). A recipe describes knobs, values and a listening question.
 - [Connect your own helper](docs/modules.md). Keep your preset editor, sequencer or patch browser independent.
+
+[Read the full roadmap (中文)](docs/ROADMAP.zh-CN.md) · [Share a DAW adapter](docs/daws.md)
 
 The native host uses [Pedalboard](https://github.com/spotify/pedalboard).
 [See the cards](src/vstudio/cards) for OTT, Serum 2, Magical 8bit Plug 2 and a free delay demo.

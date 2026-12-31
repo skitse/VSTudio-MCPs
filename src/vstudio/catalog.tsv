@@ -1,0 +1,62 @@
+id	family	product	repository	launcher	bindings
+ableton	daw	Ableton Live	ahujasid/ableton-mcp	ableton-mcp	song=get_session_info tracks=get_track_info notes=get_clip_notes params=get_device_parameters arrangement=get_arrangement_clips version=get_remote_script_info
+live-ear	daw	Ableton Live Ear	buntec/live-mcp	live-mcp serve	song=session notes=read_clip params=device_parameters measure=analyze_file
+live-extension	daw	Ableton Live Extension	ulm0/ableton-live-mcp	http://127.0.0.1:8722/mcp	tracks=track_get render=render_track_audio
+live-vital	daw	Ableton Live + Vital	ok2ju/ableton-mcp	LOCAL	song=get_set_overview notes=read_notes params=read_device samples=list_samples
+live-extended	daw	Ableton Live Extended	staminna/ableton-mcp-extended	LOCAL	tracks=get_track_info mixer=get_mixer version=get_remote_script_info
+fl	daw	FL Studio live	DylanCop/fl-studio-mcp	fl-studio-mcp serve	song=fl_status tracks=fl_playlist_tracks mixer=fl_mixer_overview plugins=fl_plugins_overview params=fl_plugin_params notes=fl_read_piano_roll channels=fl_channels_overview patterns=fl_patterns_overview
+fl-files	daw	FL Studio FLP offline + live	dawhubapp/flstudio-mcp	flstudio-mcp	offline=offline_execute live=live_execute
+cubase	daw	Cubase 16 Project Plug-in	johannhartmann/cubase-mcp	http://127.0.0.1:7720/mcp	song=project_overview tracks=find_tracks notes=get_notes params=get_plugin_params chords=get_chords_and_keys devices=get_inserts plugins=list_plugins
+cubase-mcu	daw	Cubase and Live MIDI Remote	yokadeeds-dev/yoka-cubase-mcp	LOCAL	song=get_daw_state tracks=list_tracks plugins=get_active_plugin
+logic	daw	Logic Pro Conductor	ion-cascade/conductor	LOCAL	presets=list_alchemy_presets
+logic-pro	daw	Logic Pro	koltyj/logic-pro-mcp	LogicProMCP	tracks=logic_tracks
+reaper	daw	REAPER	shiehn/total-reaper-mcp	LOCAL	song=get_project_snapshot notes=midi_read_notes plugins=list_installed_fx devices=inspect_track_fx
+reaper-fx	daw	REAPER FX	T-Rzeznik/reaper-mcp	LOCAL	status=reaper_ping plugins=reaper_list_installed_fx
+reaper-mix	daw	REAPER mixing	mthines/reaper-mcp	LOCAL	catalog=list_tool_categories
+bitwig	daw	Bitwig Studio 6	LogicCuteGuy/bitwig-mcp	bitwig-mcp	song=bitwig_snapshot catalog=bitwig_describe
+pro-tools	daw	Avid Pro Tools	BlueElevatorProductions/protools-mcp	LOCAL server.py	song=get_session_info tracks=get_track_list markers=get_markers clips=get_clips_in_range
+studio-one	daw	PreSonus Studio One	NeanderthalMan/studio-one-mcp	LOCAL	status=live_status projects=song_list song=song_read
+fender	daw	Fender Studio Pro	dev-universe/fender-studio-pro-mcp	fender-studio-pro-mcp serve	song=host_status tracks=tracks_list catalog=operations_list
+garageband	daw	GarageBand macOS	garageband-mcp/garageband-mcp	node /path/to/garageband-mcp/dist/index.js	projects=list_documents inspect=inspect_file
+cakewalk	daw	Cakewalk Next	x7-u/cakewalk-next-mcp	LOCAL -m cakewalk_next_mcp	projects=next_list_projects song=next_read_project ports=next_list_midi_ports
+renoise	daw	Renoise OSC	zakhap/renoise-mcp	renoise-mcp	write=set_note tempo=set_bpm
+ardour	daw	Ardour	raibid-entertainment/ardour-mcp	ardour-mcp	-
+lmms	daw	LMMS	ZipseLu/lmms-mcp	LOCAL -m lmms_mcp	song=get_project tracks=get_track notes=get_notes plugins=plugin_inventory_status presets=list_presets
+audacity	daw	Audacity 4	xDarkzx/Audacity4-MCP	audacity4-mcp	presets=list_effect_presets
+resolve	daw	DaVinci Resolve timeline	au-yong/davinci-resolve-mcp	LOCAL	status=get_resolve_status projects=list_projects tracks=get_track_items timeline=get_timeline_info
+bandlab	daw	BandLab cloud	BerkantACUN/bandlab-mcp	node /path/to/bandlab-mcp/dist/index.js	mixer=bandlab_get_mix
+tsov	daw	TSOV	luolianst/tsov	LOCAL	song=project_context
+droplets	daw	Simply Droplets	simply-audio/droplets	http://localhost:9999/mcp	song=get_project_state transport=get_transport instruments=list_instances
+muser	host	muser	muser-audio/muser	muser-mcp	render=audition instruments=list_instruments effects=list_effects params=list_plugin_params inspect=plugin_info
+hph	host	Headless Plugin Host	cyrillsemenov/headless-plugin-host	hph mcp	render=hph_render inspect=hph_inspect plugins=hph_list sweep=hph_sweep
+nexus	host	Simply Nexus VST3 CLAP	simply-audio/nexus	nexus-mcp --stdio	render=render_audio plugins=list_plugins params=list_params
+sidechain	host	Sidechain VST3 AU	blackwell-systems/mcp-vst-sidechain	sidechain --plugin /path/to/plugin.vst3 --host-bin /path/to/sidechain-host	measure=render_and_measure tune=tune_params
+carla	host	Carla	agrathwohl/carla-mcp-server	LOCAL server.py	plugins=list_plugins inspect=get_plugin_info
+audioplugin	host	AudioPlugInMCP	Vybecode-LTD/AudioPlugInMCP	LOCAL server.py	render=batch_render plugins=scan_plugins compare=compare_audio
+vst3	host	AgentAudio VST3	joshuapointer/vst3-mcp	vst3-mcp-host	-
+plugshell	host	PlugShell	enkerewpo/plugshell	socket	inspect=state params=params render=render
+plugprobe	host	PlugProbe	lucianodato/plugprobe	cli	inspect=inspect render=render
+vst-presets	host	VST3 parameter snapshots	zapadiot/vstXpresets-mcp	LOCAL	params=vst_list_parameters
+serum	synth	Serum 2	skitse/serum-mcp	serum-mcp	render=audition search=find_reference_presets inspect=describe_preset
+serum-core	synth	Serum 2 editor	Celian-mrc/serum-mcp	serum-mcp	search=find_reference_presets inspect=describe_preset
+vital	synth	Vital	mard4/vital-mcp	vital-mcp	render=render_preset presets=list_presets inspect=describe_preset params=get_preset_parameters
+surge	synth	Surge XT	RandyNorthrup/surge-xt-mcp	surge-xt-mcp	inspect=describe_patch presets=list_patches params=get_parameter effects=list_effects
+uhe	synth	u-he preset libraries	Fannon/u-he-preset-randomizer	u-he-mcp-server	instruments=list_synths presets=list_presets search=search_presets inspect=explain_preset
+erra	synth	ErraSynth	Erraticer/errasynth	LOCAL /path/to/tools/errasynth_mcp.py	instruments=list_instances
+cardinal	synth	Cardinal VCV Rack	minimaltek/cardinal-mcp-server	node /path/to/cardinal-mcp-server/dist/index.js	inspect=analyze_patch
+vcv	synth	VCV Rack 2 patch cards	sandraschi/vcv-rack-mcp	vcv-rack-mcp	inspect=show_patch_card catalog=show_catalog_card
+vcv-live	synth	VCV Rack 2 live	kevleyski/vcv-rack-plugin-mcp-server	http://127.0.0.1:2600/mcp	-
+synthlab	synth	SynthLab modular patches	j0KZ/synthlab-mcp-server	LOCAL	inspect=analyze_patch catalog=list_vcv_modules
+synth-v	vocal	Synthesizer V Studio 2	shotarokawade/SV-MCP	LOCAL	status=get_server_status song=get_project_info tracks=list_tracks notes=get_notes phonemes=get_phonemes
+synth-v1	vocal	Synthesizer V 1 bridge	alichicken/sv1-agent-bridge	LOCAL	-
+superduper	fx	SuperDuper DSP	fortunto2/superduper-dsp	LOCAL	tracks=bus_list spectrum=track_spectrum params=plugin_params
+chroma	fx	Chroma Audio catalog	haidood/chroma-audio-mcp	LOCAL	search=search_chroma_plugins inspect=get_plugin_details
+phantom	analysis	Phantom mixing	fadelabs/phantom	phantom-mcp	spectrum=analyze_spectrum loudness=analyze_loudness stereo=analyze_stereo masking=analyze_masking
+stems	analysis	HTDemucs stems	sandraschi/stems-mcp	LOCAL	separate=stems_separate
+digr	samples	Digr sample library	sentinel-protocol-lab/digr	LOCAL	search=search_samples tempo=search_samples_by_bpm libraries=list_libraries inspect=analyze_sample
+music21	midi	music21 harmony	SimonsonM/music21-mcp	music21-mcp	key=detect_key chords=analyze_chord_progression inspect=analyze_score_file render=render_audio
+midi-control	midi	MIDI control	TheAndrewStaker/mcp-midi-control	LOCAL	ports=list_midi_ports inspect=describe_device
+muse	midi	MCP Muse	alextrzyna/mcp-muse	mcp-muse	patterns=list_patterns presets=list_sounds
+fm1	midi	M-VAVE FM-1	elyal2/synthfm1-mcp	LOCAL	ports=list_midi_ports
+elektron	midi	Digitakt Digitone	jamiew/digitakt-digitone-mcp	LOCAL	patterns=list_patterns params=list_parameters samples=list_sample_slots
+rekordbox	dj	rekordbox 7 DJ Setbox	tgf-between-your-legs/dj-setbox	LOCAL	tracks=search_tracks inspect=get_track playlists=list_playlists grid=get_beat_grid
