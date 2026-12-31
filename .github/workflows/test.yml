@@ -19,5 +19,9 @@ jobs:
       - run: .venv/bin/ruff check .
       - run: .venv/bin/ruff format --check .
       - run: .venv/bin/vstudio check
+      - run: .venv/bin/python scripts/styles.py --check
+      - run: .venv/bin/python scripts/support.py --check
+      - run: .venv/bin/python scripts/explorer.py --check
+      - run: node --check docs/explore.js && node --check docs/explore-data.js
       - run: .venv/bin/pytest -q
       - run: uv build --wheel

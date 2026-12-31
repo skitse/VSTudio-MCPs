@@ -29,7 +29,8 @@ def run_dir(run):
 
 def audio_path(value):
     if re.fullmatch(RUN + ":" + SLOT, value):
-        value = run_dir(value[:-2]) / (value[-1] + ".wav")
+        run, letter = value.split(":")
+        value = run_dir(run) / (letter + ".wav")
     p = Path(value).expanduser().resolve()
     roots = [
         workspace(),

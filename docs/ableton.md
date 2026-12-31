@@ -24,6 +24,11 @@ locally before the parameter list reaches the model. Indices are zero-based.
 A clip flagged as inconsistent with the UI is rejected. For a saved set, use
 `{"project":"/absolute/path/to/song.als","number":1}` with configured project roots.
 
+To follow the current Detail clip and selected MIDI notes, inspect automation or read
+sidechain routing, see [the optional PR stack and VSTudio selection extension](upstream.md).
+Its staged surface is separate from your installed Remote Script. A
+[map of 83 upstream proposals](ableton-prs.md) records what each proposal concerns.
+
 Use [Live Ear](https://github.com/buntec/live-mcp) for independent measurement or
 [Live Extension](https://github.com/ulm0/ableton-live-mcp) for an alternative local HTTP provider.
 Check versions and port availability before enabling them. The original upstream stays

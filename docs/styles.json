@@ -1,0 +1,876 @@
+[
+  {
+    "category": "Pop & bands · 流行和乐队",
+    "id": "pop",
+    "title": "Pop",
+    "tags": [
+      "流行",
+      "radio pop",
+      "hook"
+    ],
+    "tempo": 106.0,
+    "key": "C major",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead"
+    ],
+    "listen_for": "Can the pickup still be heard on a phone speaker when the piano comes in?",
+    "skill": "../src/vstudio/skills/vstudio-pop/SKILL.md",
+    "audio": "audio/pop.mp3"
+  },
+  {
+    "category": "Pop & bands · 流行和乐队",
+    "id": "mandopop",
+    "title": "Mandopop",
+    "tags": [
+      "华语流行",
+      "华语抒情",
+      "中文流行",
+      "ballad"
+    ],
+    "tempo": 78.0,
+    "key": "G major",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "piano"
+    ],
+    "listen_for": "Can the line end naturally before the piano replies, without rushing the final word?",
+    "skill": "../src/vstudio/skills/vstudio-mandopop/SKILL.md",
+    "audio": "audio/mandopop.mp3"
+  },
+  {
+    "category": "Pop & bands · 流行和乐队",
+    "id": "j-pop",
+    "title": "J-Pop",
+    "tags": [
+      "日系流行",
+      "日流",
+      "anime pop",
+      "JPop"
+    ],
+    "tempo": 164.0,
+    "key": "C major",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "ghost",
+      "chords",
+      "bass",
+      "lead",
+      "guitar"
+    ],
+    "listen_for": "Does the leap into the second bar feel supported by the moving bass rather than crowded?",
+    "skill": "../src/vstudio/skills/vstudio-j-pop/SKILL.md",
+    "audio": "audio/j-pop.mp3"
+  },
+  {
+    "category": "Pop & bands · 流行和乐队",
+    "id": "k-pop",
+    "title": "K-Pop",
+    "tags": [
+      "韩流",
+      "韩语流行",
+      "KPop",
+      "dance break"
+    ],
+    "tempo": 118.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "reply"
+    ],
+    "listen_for": "Does the unison stop leave enough space to hear the answer arrive?",
+    "skill": "../src/vstudio/skills/vstudio-k-pop/SKILL.md",
+    "audio": "audio/k-pop.mp3"
+  },
+  {
+    "category": "Pop & bands · 流行和乐队",
+    "id": "synth-pop",
+    "title": "Synth-Pop",
+    "tags": [
+      "合成器流行",
+      "synthwave",
+      "retro"
+    ],
+    "tempo": 114.0,
+    "key": "A minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "arp"
+    ],
+    "listen_for": "Can the held melody sit above the eighth-note bass without a second lead layer?",
+    "skill": "../src/vstudio/skills/vstudio-synth-pop/SKILL.md",
+    "audio": "audio/synth-pop.mp3"
+  },
+  {
+    "category": "Pop & bands · 流行和乐队",
+    "id": "dance-pop",
+    "title": "Dance Pop",
+    "tags": [
+      "舞曲流行",
+      "dance",
+      "radio dance"
+    ],
+    "tempo": 121.0,
+    "key": "A minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "shake"
+    ],
+    "listen_for": "Does the chorus sound bigger even with the lead at exactly the same level?",
+    "skill": "../src/vstudio/skills/vstudio-dance-pop/SKILL.md",
+    "audio": "audio/dance-pop.mp3"
+  },
+  {
+    "category": "Pop & bands · 流行和乐队",
+    "id": "pop-rock",
+    "title": "Pop Rock",
+    "tags": [
+      "流行摇滚",
+      "band",
+      "rock"
+    ],
+    "tempo": 128.0,
+    "key": "G major",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "ghost",
+      "chords",
+      "bass",
+      "lead",
+      "crash",
+      "guitar"
+    ],
+    "listen_for": "Does the band leave clear room in the middle for the singer?",
+    "skill": "../src/vstudio/skills/vstudio-pop-rock/SKILL.md",
+    "audio": "audio/pop-rock.mp3"
+  },
+  {
+    "category": "Pop & bands · 流行和乐队",
+    "id": "pop-punk",
+    "title": "Pop Punk",
+    "tags": [
+      "流行朋克",
+      "punk rock",
+      "power chords"
+    ],
+    "tempo": 176.0,
+    "key": "C major",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "ghost",
+      "bass",
+      "lead",
+      "guitar",
+      "tom",
+      "crash"
+    ],
+    "listen_for": "Is the change from choked attacks to the open chord still obvious with the drums?",
+    "skill": "../src/vstudio/skills/vstudio-pop-punk/SKILL.md",
+    "audio": "audio/pop-punk.mp3"
+  },
+  {
+    "category": "Club · 舞曲",
+    "id": "house",
+    "title": "House",
+    "tags": [
+      "芝加哥浩室",
+      "浩室",
+      "piano house",
+      "four on the floor"
+    ],
+    "tempo": 124.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "open"
+    ],
+    "listen_for": "Does the piano answer the bass or obscure the clap?",
+    "skill": "../src/vstudio/skills/vstudio-house/SKILL.md",
+    "audio": "audio/house.mp3"
+  },
+  {
+    "category": "Club · 舞曲",
+    "id": "deep-house",
+    "title": "Deep House",
+    "tags": [
+      "深浩室",
+      "deep groove",
+      "深度浩室"
+    ],
+    "tempo": 121.0,
+    "key": "C minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "brush"
+    ],
+    "listen_for": "Is the last chord tail audible without clouding the next bass entrance?",
+    "skill": "../src/vstudio/skills/vstudio-deep-house/SKILL.md",
+    "audio": "audio/deep-house.mp3"
+  },
+  {
+    "category": "Club · 舞曲",
+    "id": "tech-house",
+    "title": "Tech House",
+    "tags": [
+      "科技浩室",
+      "techhouse",
+      "minimal house"
+    ],
+    "tempo": 128.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "ghost",
+      "bass",
+      "lead",
+      "rim",
+      "open"
+    ],
+    "listen_for": "Can you pick out the changed last bass note when all percussion is playing?",
+    "skill": "../src/vstudio/skills/vstudio-tech-house/SKILL.md",
+    "audio": "audio/tech-house.mp3"
+  },
+  {
+    "category": "Club · 舞曲",
+    "id": "progressive-house",
+    "title": "Progressive House",
+    "tags": [
+      "渐进浩室",
+      "前卫浩室",
+      "festival house"
+    ],
+    "tempo": 128.0,
+    "key": "A minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "arp"
+    ],
+    "listen_for": "Does the arpeggio carry the lift without masking the first note of each chord?",
+    "skill": "../src/vstudio/skills/vstudio-progressive-house/SKILL.md",
+    "audio": "audio/progressive-house.mp3"
+  },
+  {
+    "category": "Club · 舞曲",
+    "id": "big-room",
+    "title": "Big Room",
+    "tags": [
+      "大房间",
+      "festival EDM",
+      "EDM"
+    ],
+    "tempo": 130.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "bass",
+      "lead",
+      "impact",
+      "turn"
+    ],
+    "listen_for": "Is the rhythm of the hook obvious before you hear the second bar?",
+    "skill": "../src/vstudio/skills/vstudio-big-room/SKILL.md",
+    "audio": "audio/big-room.mp3"
+  },
+  {
+    "category": "Club · 舞曲",
+    "id": "techno",
+    "title": "Techno",
+    "tags": [
+      "工业电子",
+      "hypnotic techno",
+      "warehouse"
+    ],
+    "tempo": 136.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "bass",
+      "lead",
+      "metal",
+      "open"
+    ],
+    "listen_for": "Can you hear a new percussion accent on the return without moving the main pulse?",
+    "skill": "../src/vstudio/skills/vstudio-techno/SKILL.md",
+    "audio": "audio/techno.mp3"
+  },
+  {
+    "category": "Club · 舞曲",
+    "id": "melodic-techno",
+    "title": "Melodic Techno",
+    "tags": [
+      "旋律科技舞曲",
+      "旋律科技",
+      "melodic"
+    ],
+    "tempo": 126.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "bass",
+      "arp",
+      "pad",
+      "ride"
+    ],
+    "listen_for": "Does the short arp sound like forward motion over the kick or does it obscure the downbeat?",
+    "skill": "../src/vstudio/skills/vstudio-melodic-techno/SKILL.md",
+    "audio": "audio/melodic-techno.mp3"
+  },
+  {
+    "category": "Club · 舞曲",
+    "id": "trance",
+    "title": "Trance",
+    "tags": [
+      "出神",
+      "uplifting trance",
+      "trance arp"
+    ],
+    "tempo": 138.0,
+    "key": "A minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "arp"
+    ],
+    "listen_for": "Can the bass and kick be followed individually underneath the upper arpeggio?",
+    "skill": "../src/vstudio/skills/vstudio-trance/SKILL.md",
+    "audio": "audio/trance.mp3"
+  },
+  {
+    "category": "Club · 舞曲",
+    "id": "psytrance",
+    "title": "Psytrance",
+    "tags": [
+      "psychedelic trance",
+      "迷幻出神"
+    ],
+    "tempo": 145.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "bass",
+      "perc",
+      "lead"
+    ],
+    "listen_for": "Listen for a separate attack on each bass note, especially the first one after a kick.",
+    "skill": "../src/vstudio/skills/vstudio-psytrance/SKILL.md",
+    "audio": "audio/psytrance.mp3"
+  },
+  {
+    "category": "Club · 舞曲",
+    "id": "hardstyle",
+    "title": "Hardstyle",
+    "tags": [
+      "硬派",
+      "硬派舞曲"
+    ],
+    "tempo": 154.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "tail",
+      "lead",
+      "upbeat"
+    ],
+    "listen_for": "Can you follow the kick pitch through the chord change? Check for doubling at each transient.",
+    "skill": "../src/vstudio/skills/vstudio-hardstyle/SKILL.md",
+    "audio": "audio/hardstyle.mp3"
+  },
+  {
+    "category": "Bass & breaks · 低音和碎拍",
+    "id": "uk-garage",
+    "title": "UK Garage",
+    "tags": [
+      "UKG",
+      "two-step",
+      "2-step",
+      "英式车库",
+      "英式车库舞曲"
+    ],
+    "tempo": 134.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "ghost",
+      "rim",
+      "bass",
+      "chords",
+      "lead"
+    ],
+    "listen_for": "Can you still tap the backbeat when the kick disappears? Listen for the last hat leading into the next bar.",
+    "skill": "../src/vstudio/skills/vstudio-uk-garage/SKILL.md",
+    "audio": "audio/uk-garage.mp3"
+  },
+  {
+    "category": "Bass & breaks · 低音和碎拍",
+    "id": "drum-and-bass",
+    "title": "Drum and Bass",
+    "tags": [
+      "DnB",
+      "D&B",
+      "鼓打贝斯",
+      "鼓与贝斯",
+      "Drum & Bass"
+    ],
+    "tempo": 172.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "ghost",
+      "ride",
+      "bass",
+      "answer",
+      "chords"
+    ],
+    "listen_for": "Does the second kick stay legible under the bass answer? Can the ghost hits stay quieter than the main snare?",
+    "skill": "../src/vstudio/skills/vstudio-drum-and-bass/SKILL.md",
+    "audio": "audio/drum-and-bass.mp3"
+  },
+  {
+    "category": "Bass & breaks · 低音和碎拍",
+    "id": "dubstep",
+    "title": "Dubstep",
+    "tags": [
+      "Dubstep",
+      "回响贝斯",
+      "回响重拍"
+    ],
+    "tempo": 140.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "sub",
+      "call",
+      "response"
+    ],
+    "listen_for": "Does the response sound distinct from the call even when the two layers play at similar levels?",
+    "skill": "../src/vstudio/skills/vstudio-dubstep/SKILL.md",
+    "audio": "audio/dubstep.mp3"
+  },
+  {
+    "category": "Bass & breaks · 低音和碎拍",
+    "id": "breakcore",
+    "title": "Breakcore",
+    "tags": [
+      "碎核",
+      "碎拍核"
+    ],
+    "tempo": 182.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "ghost",
+      "fill",
+      "ride",
+      "bass",
+      "pad"
+    ],
+    "listen_for": "Does the last flurry lead into the next kick, or consume its attack?",
+    "skill": "../src/vstudio/skills/vstudio-breakcore/SKILL.md",
+    "audio": "audio/breakcore.mp3"
+  },
+  {
+    "category": "Bass & breaks · 低音和碎拍",
+    "id": "future-bass",
+    "title": "Future Bass",
+    "tags": [
+      "未来贝斯",
+      "Futurebass"
+    ],
+    "tempo": 150.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "bass",
+      "chords",
+      "lead"
+    ],
+    "listen_for": "Does each chord have a clear top note, and can the kick come through at the front of the swell?",
+    "skill": "../src/vstudio/skills/vstudio-future-bass/SKILL.md",
+    "audio": "audio/future-bass.mp3"
+  },
+  {
+    "category": "Bass & breaks · 低音和碎拍",
+    "id": "hyperflip",
+    "title": "Hyperflip",
+    "tags": [
+      "flip",
+      "dariacore",
+      "高能切片",
+      "拼贴"
+    ],
+    "tempo": 168.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "bass",
+      "lead",
+      "flip",
+      "chords"
+    ],
+    "listen_for": "Can you sing the hook after the edits? Does the cut before beat four feel intentional?",
+    "skill": "../src/vstudio/skills/vstudio-hyperflip/SKILL.md",
+    "audio": "audio/hyperflip.mp3"
+  },
+  {
+    "category": "Bass & breaks · 低音和碎拍",
+    "id": "hi-tech",
+    "title": "Hi-Tech",
+    "tags": [
+      "hitech",
+      "hi tech",
+      "高速电子",
+      "节奏游戏"
+    ],
+    "tempo": 174.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "ghost",
+      "bass",
+      "arp",
+      "laser",
+      "fill"
+    ],
+    "listen_for": "Is the low line still a sequence of separate notes? Check the tiny rest before the downbeat at half listening level.",
+    "skill": "../src/vstudio/skills/vstudio-hi-tech/SKILL.md",
+    "audio": "audio/hi-tech.mp3"
+  },
+  {
+    "category": "Bass & breaks · 低音和碎拍",
+    "id": "jersey-club",
+    "title": "Jersey Club",
+    "tags": [
+      "jersey",
+      "club music",
+      "泽西俱乐部"
+    ],
+    "tempo": 138.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "bass",
+      "lead",
+      "cut"
+    ],
+    "listen_for": "Do the three kick pickups sound separate at the end of each bar?",
+    "skill": "../src/vstudio/skills/vstudio-jersey-club/SKILL.md",
+    "audio": "audio/jersey-club.mp3"
+  },
+  {
+    "category": "Beats · 节拍",
+    "id": "trap",
+    "title": "Trap",
+    "tags": [
+      "808",
+      "说唱",
+      "trap beat"
+    ],
+    "tempo": 144.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "open"
+    ],
+    "listen_for": "Can the 808 be followed after the kick without covering the next syllable?",
+    "skill": "../src/vstudio/skills/vstudio-trap/SKILL.md",
+    "audio": "audio/trap.mp3"
+  },
+  {
+    "category": "Beats · 节拍",
+    "id": "boom-bap",
+    "title": "Boom Bap",
+    "tags": [
+      "hip hop",
+      "Hip-Hop",
+      "嘻哈",
+      "sample flip"
+    ],
+    "tempo": 92.0,
+    "key": "C minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "ghost",
+      "chords",
+      "bass",
+      "brass"
+    ],
+    "listen_for": "Does the groove still feel intentional once the hats are muted?",
+    "skill": "../src/vstudio/skills/vstudio-boom-bap/SKILL.md",
+    "audio": "audio/boom-bap.mp3"
+  },
+  {
+    "category": "Beats · 节拍",
+    "id": "lofi-hip-hop",
+    "title": "Lo-fi Hip-Hop",
+    "tags": [
+      "lofi",
+      "chillhop",
+      "低保真",
+      "study beats"
+    ],
+    "tempo": 79.0,
+    "key": "C major",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead"
+    ],
+    "listen_for": "Does the delayed chord support the snare or sound like a timing mistake?",
+    "skill": "../src/vstudio/skills/vstudio-lofi-hip-hop/SKILL.md",
+    "audio": "audio/lofi-hip-hop.mp3"
+  },
+  {
+    "category": "Beats · 节拍",
+    "id": "drift-phonk",
+    "title": "Drift Phonk",
+    "tags": [
+      "phonk",
+      "cowbell",
+      "漂移冯克"
+    ],
+    "tempo": 156.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "bass",
+      "lead",
+      "rim"
+    ],
+    "listen_for": "Can you follow the cowbell contour while the distorted bass is loud?",
+    "skill": "../src/vstudio/skills/vstudio-drift-phonk/SKILL.md",
+    "audio": "audio/drift-phonk.mp3"
+  },
+  {
+    "category": "Groove · 律动",
+    "id": "rnb",
+    "title": "Contemporary R&B",
+    "tags": [
+      "R&B",
+      "节奏布鲁斯",
+      "neo soul",
+      "慢歌"
+    ],
+    "tempo": 84.0,
+    "key": "C major",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "reply"
+    ],
+    "listen_for": "Do the bass and electric keys leave the vocalist a clear entrance on beat two?",
+    "skill": "../src/vstudio/skills/vstudio-rnb/SKILL.md",
+    "audio": "audio/rnb.mp3"
+  },
+  {
+    "category": "Groove · 律动",
+    "id": "funk",
+    "title": "Funk",
+    "tags": [
+      "放克",
+      "funk guitar",
+      "syncopation"
+    ],
+    "tempo": 110.0,
+    "key": "C minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "ghost",
+      "chords",
+      "bass",
+      "lead"
+    ],
+    "listen_for": "Can the groove be understood from just the bass and muted guitar?",
+    "skill": "../src/vstudio/skills/vstudio-funk/SKILL.md",
+    "audio": "audio/funk.mp3"
+  },
+  {
+    "category": "Groove · 律动",
+    "id": "disco",
+    "title": "Disco",
+    "tags": [
+      "迪斯科",
+      "nu disco",
+      "orchestral disco"
+    ],
+    "tempo": 119.0,
+    "key": "A minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "open"
+    ],
+    "listen_for": "Does the moving bass make the offbeat feel lighter without losing the downbeat?",
+    "skill": "../src/vstudio/skills/vstudio-disco/SKILL.md",
+    "audio": "audio/disco.mp3"
+  },
+  {
+    "category": "Groove · 律动",
+    "id": "afrobeats",
+    "title": "Afrobeats",
+    "tags": [
+      "Afropop",
+      "非洲流行",
+      "guitar pop"
+    ],
+    "tempo": 103.0,
+    "key": "G major",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "bell"
+    ],
+    "listen_for": "Does the guitar phrase answer the rim without hiding the low-end bounce?",
+    "skill": "../src/vstudio/skills/vstudio-afrobeats/SKILL.md",
+    "audio": "audio/afrobeats.mp3"
+  },
+  {
+    "category": "Groove · 律动",
+    "id": "amapiano",
+    "title": "Amapiano",
+    "tags": [
+      "log drum",
+      "南非钢琴",
+      "piano house"
+    ],
+    "tempo": 112.0,
+    "key": "F minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "lead",
+      "log"
+    ],
+    "listen_for": "Can the log-drum response stay melodic while leaving a clean hole for the kick?",
+    "skill": "../src/vstudio/skills/vstudio-amapiano/SKILL.md",
+    "audio": "audio/amapiano.mp3"
+  },
+  {
+    "category": "Groove · 律动",
+    "id": "reggaeton",
+    "title": "Reggaeton",
+    "tags": [
+      "雷鬼顿",
+      "dembow",
+      "拉丁流行"
+    ],
+    "tempo": 94.0,
+    "key": "C minor",
+    "roles": [
+      "kick",
+      "snare",
+      "hats",
+      "chords",
+      "bass",
+      "lead",
+      "rim"
+    ],
+    "listen_for": "Is the recurring snare pickup identifiable even beneath the hook?",
+    "skill": "../src/vstudio/skills/vstudio-reggaeton/SKILL.md",
+    "audio": "audio/reggaeton.mp3"
+  }
+]

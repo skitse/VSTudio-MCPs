@@ -1,0 +1,161 @@
+id	channel	query	status	pages	hits
+github-1	github	"site:github.com ""MCP"" ""VST3"" plugin host audio parameters DAW control"	found		14
+github-2	github	site:github.com MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		14
+github-3	github	"site:github.com ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+github-4	github	"site:github.com ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		14
+github-5	github	"site:github.com VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		14
+gitlab-1	gitlab	"site:gitlab.com ""MCP"" ""VST3"" plugin host audio parameters DAW control"	found		14
+gitlab-2	gitlab	site:gitlab.com MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		14
+gitlab-3	gitlab	"site:gitlab.com ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+gitlab-4	gitlab	"site:gitlab.com ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		14
+gitlab-5	gitlab	"site:gitlab.com VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		14
+codeberg-1	codeberg	"site:codeberg.org ""MCP"" ""VST3"" plugin host audio parameters DAW control"	robots-blocked		0
+codeberg-2	codeberg	site:codeberg.org MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		12
+codeberg-3	codeberg	"site:codeberg.org ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	robots-blocked		0
+codeberg-4	codeberg	"site:codeberg.org ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	robots-blocked		0
+codeberg-5	codeberg	"site:codeberg.org VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	robots-blocked		0
+gitee-1	gitee	site:gitee.com MCP VST3 音乐插件 调参 工具 宿主	found		10
+gitee-2	gitee	site:gitee.com AI 编曲 MCP 音色合成器 Serum Vital 预设	found		10
+gitee-3	gitee	site:gitee.com MCP 连接 宿主 Ableton FL Studio Cubase Logic 编曲教程	found		7
+gitee-4	gitee	site:gitee.com MCP 批量 AI 混音 分轨 编曲 插件 实时监听	found		6
+gitee-5	gitee	site:gitee.com 模型上下文协议 乐器 效果器 音频工程 AI 代理	found		5
+mcp-registry-1	mcp-registry	"site:registry.modelcontextprotocol.io ""MCP"" ""VST3"" plugin host audio parameters DAW control"	empty		0
+mcp-registry-2	mcp-registry	site:registry.modelcontextprotocol.io MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		14
+mcp-registry-3	mcp-registry	"site:registry.modelcontextprotocol.io ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+mcp-registry-4	mcp-registry	"site:registry.modelcontextprotocol.io ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		14
+mcp-registry-5	mcp-registry	"site:registry.modelcontextprotocol.io VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		14
+glama-1	glama	"site:glama.ai/mcp ""MCP"" ""VST3"" plugin host audio parameters DAW control"	found		14
+glama-2	glama	site:glama.ai/mcp MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		13
+glama-3	glama	"site:glama.ai/mcp ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+glama-4	glama	"site:glama.ai/mcp ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		14
+glama-5	glama	"site:glama.ai/mcp VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		14
+smithery-1	smithery	"site:smithery.ai ""MCP"" ""VST3"" plugin host audio parameters DAW control"	empty		0
+smithery-2	smithery	site:smithery.ai MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		14
+smithery-3	smithery	"site:smithery.ai ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		11
+smithery-4	smithery	"site:smithery.ai ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		13
+smithery-5	smithery	"site:smithery.ai VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		12
+pulse-1	pulse	"site:pulsemcp.com ""MCP"" ""VST3"" plugin host audio parameters DAW control"	found		9
+pulse-2	pulse	site:pulsemcp.com MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		13
+pulse-3	pulse	"site:pulsemcp.com ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		12
+pulse-4	pulse	"site:pulsemcp.com ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		13
+pulse-5	pulse	"site:pulsemcp.com VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		12
+mcp-so-1	mcp-so	"site:mcp.so ""MCP"" ""VST3"" plugin host audio parameters DAW control"	found		1
+mcp-so-2	mcp-so	site:mcp.so MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		14
+mcp-so-3	mcp-so	"site:mcp.so ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+mcp-so-4	mcp-so	"site:mcp.so ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		12
+mcp-so-5	mcp-so	"site:mcp.so VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		14
+docker-1	docker	"site:hub.docker.com/mcp ""MCP"" ""VST3"" plugin host audio parameters DAW control"	empty		0
+docker-2	docker	site:hub.docker.com/mcp MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		12
+docker-3	docker	"site:hub.docker.com/mcp ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+docker-4	docker	"site:hub.docker.com/mcp ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		13
+docker-5	docker	"site:hub.docker.com/mcp VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		11
+npm-1	npm	"site:npmjs.com/package ""MCP"" ""VST3"" plugin host audio parameters DAW control"	found		14
+npm-2	npm	site:npmjs.com/package MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		14
+npm-3	npm	"site:npmjs.com/package ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+npm-4	npm	"site:npmjs.com/package ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		14
+npm-5	npm	"site:npmjs.com/package VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		14
+pypi-1	pypi	"site:pypi.org/project ""MCP"" ""VST3"" plugin host audio parameters DAW control"	found		11
+pypi-2	pypi	site:pypi.org/project MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		14
+pypi-3	pypi	"site:pypi.org/project ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+pypi-4	pypi	"site:pypi.org/project ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		14
+pypi-5	pypi	"site:pypi.org/project VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		14
+crates-1	crates	"site:crates.io/crates ""MCP"" ""VST3"" plugin host audio parameters DAW control"	found		3
+crates-2	crates	site:crates.io/crates MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		14
+crates-3	crates	"site:crates.io/crates ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+crates-4	crates	"site:crates.io/crates ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		14
+crates-5	crates	"site:crates.io/crates VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		13
+awesome-1	awesome	"site:github.com awesome mcp servers music ""MCP"" ""VST3"" plugin host audio parameters DAW control"	found		14
+awesome-2	awesome	site:github.com awesome mcp servers music MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		14
+awesome-3	awesome	"site:github.com awesome mcp servers music ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+awesome-4	awesome	"site:github.com awesome mcp servers music ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		14
+awesome-5	awesome	"site:github.com awesome mcp servers music VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		14
+vendor-1	vendor	"music production AI MCP -site:github.com -site:glama.ai -site:pulsemcp.com ""MCP"" ""VST3"" plugin host audio parameters DAW control"	found		14
+vendor-2	vendor	music production AI MCP -site:github.com -site:glama.ai -site:pulsemcp.com MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		14
+vendor-3	vendor	"music production AI MCP -site:github.com -site:glama.ai -site:pulsemcp.com ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+vendor-4	vendor	"music production AI MCP -site:github.com -site:glama.ai -site:pulsemcp.com ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		14
+vendor-5	vendor	"music production AI MCP -site:github.com -site:glama.ai -site:pulsemcp.com VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		14
+audio-forums-1	audio-forums	"(site:kvraudio.com OR site:forum.cockos.com OR site:forums.steinberg.net OR site:forum.ableton.com OR site:forum.image-line.com OR site:cycling74.com) ""MCP"" ""VST3"" plugin host audio parameters DAW control"	found		14
+audio-forums-2	audio-forums	(site:kvraudio.com OR site:forum.cockos.com OR site:forums.steinberg.net OR site:forum.ableton.com OR site:forum.image-line.com OR site:cycling74.com) MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		11
+audio-forums-3	audio-forums	"(site:kvraudio.com OR site:forum.cockos.com OR site:forums.steinberg.net OR site:forum.ableton.com OR site:forum.image-line.com OR site:cycling74.com) ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		14
+audio-forums-4	audio-forums	"(site:kvraudio.com OR site:forum.cockos.com OR site:forums.steinberg.net OR site:forum.ableton.com OR site:forum.image-line.com OR site:cycling74.com) ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		9
+audio-forums-5	audio-forums	"(site:kvraudio.com OR site:forum.cockos.com OR site:forums.steinberg.net OR site:forum.ableton.com OR site:forum.image-line.com OR site:cycling74.com) VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		9
+cn-1	cn	(site:bilibili.com OR site:zhihu.com OR site:juejin.cn OR site:linux.do) MCP VST3 音乐插件 调参 工具 宿主	found		12
+cn-2	cn	(site:bilibili.com OR site:zhihu.com OR site:juejin.cn OR site:linux.do) AI 编曲 MCP 音色合成器 Serum Vital 预设	found		11
+cn-3	cn	(site:bilibili.com OR site:zhihu.com OR site:juejin.cn OR site:linux.do) MCP 连接 宿主 Ableton FL Studio Cubase Logic 编曲教程	found		10
+cn-4	cn	(site:bilibili.com OR site:zhihu.com OR site:juejin.cn OR site:linux.do) MCP 批量 AI 混音 分轨 编曲 插件 实时监听	found		11
+cn-5	cn	(site:bilibili.com OR site:zhihu.com OR site:juejin.cn OR site:linux.do) 模型上下文协议 乐器 效果器 音频工程 AI 代理	found		11
+research-1	research	"site:arxiv.org ""MCP"" ""VST3"" plugin host audio parameters DAW control"	empty		0
+research-2	research	site:arxiv.org MCP music production synthesizer sound design presets plugin MIDI AI assistant	found		8
+research-3	research	"site:arxiv.org ""MCP"" music DAW integration Ableton Cubase Logic Pro FL Studio REAPER mixing tools"	found		9
+research-4	research	"site:arxiv.org ""MCP"" batch rendering stems audio effects plugin chains mixing music agent listening"	found		7
+research-5	research	"site:arxiv.org VST AU instrument assistant plugin sound control agent ""Model Context Protocol"""	found		6
+gh-1	gh	vst3 mcp	ok	1	93
+gh-2	gh	vst mcp	ok	1	37
+gh-3	gh	"""audio plugin"" mcp"	ok	1	14
+gh-4	gh	"""audio plugins"" mcp"	ok	1	14
+gh-5	gh	"""plugin host"" mcp"	ok	1	65
+gh-6	gh	daw mcp	ok	4	370
+gh-7	gh	"""DAWproject"" mcp"	ok	1	4
+gh-8	gh	synthesizer mcp	ok	3	219
+gh-9	gh	"""sound design"" mcp"	ok	1	20
+gh-10	gh	synth preset mcp	ok	1	9
+gh-11	gh	"""audio unit"" mcp"	ok	1	6
+gh-12	gh	clap mcp audio	ok	1	24
+gh-13	gh	ableton live mcp	ok	3	210
+gh-14	gh	serum mcp	ok	1	18
+gh-15	gh	vital mcp synth	ok	1	5
+gh-16	gh	kontakt mcp	ok	1	4
+gh-17	gh	mixing mcp music	ok	1	64
+gh-18	gh	daw agent music production	ok	1	12
+gh-19	gh	skills music production ableton	ok	1	0
+gh-20	gh	batch audio mixing mcp	ok	1	2
+gh-21	gh	"""music production"" mcp"	ok	1	57
+gh-22	gh	vst3 mcp fork:only	ok	1	16
+gh-23	gh	synth mcp patches	ok	1	13
+gh-24	gh	"""vst host"" agent"	ok	1	1
+gh-25	gh	"""audio effect"" mcp"	ok	1	1
+gh-26	gh	plugins music mcp	ok	2	105
+gh-27	gh	dawkey mcp audio	ok	1	1
+gh-28	gh	"MCP VST Plugin audition MIDI ""signal processing"""	ok	1	0
+gh-29	gh	"""VST3"" MCP ""audio plugin"" ""tool batching"""	ok	1	0
+gh-30	gh	"""VST3"" ""MCP server"" ""blind listening"""	ok	1	0
+reg-1	reg	ableton	ok	1	6
+reg-2	reg	vst	ok	1	37
+reg-3	reg	vst3	ok	1	1
+reg-4	reg	audio-unit	ok	1	0
+reg-5	reg	audio-plugin	ok	1	1
+reg-6	reg	daw	ok	1	88
+reg-7	reg	reaper	ok	1	12
+reg-8	reg	bitwig	ok	1	1
+reg-9	reg	cubase	ok	1	1
+reg-10	reg	fl-studio	ok	1	5
+reg-11	reg	flstudio	ok	1	2
+reg-12	reg	studio-one	ok	1	0
+reg-13	reg	seqtrak	ok	1	0
+reg-14	reg	renoise	ok	1	0
+reg-15	reg	protools	ok	1	0
+reg-16	reg	pro-tools	ok	1	0
+reg-17	reg	logic-pro	ok	1	2
+reg-18	reg	synth	ok	1	48
+reg-19	reg	serum	ok	1	3
+reg-20	reg	vital	ok	1	44
+reg-21	reg	midi	ok	1	17
+reg-22	reg	kontakt	ok	1	5
+reg-23	reg	pigments	ok	1	0
+reg-24	reg	mixing	ok	1	2
+reg-25	reg	soundfont	ok	1	0
+reg-26	reg	neutron	ok	1	6
+reg-27	reg	izotope	ok	1	0
+reg-28	reg	fabfilter	ok	1	0
+reg-29	reg	arturia	ok	1	0
+reg-30	reg	sylenth	ok	1	0
+reg-31	reg	massive-x	ok	1	0
+reg-32	reg	repro	ok	1	15
+reg-33	reg	wavetable	ok	1	1
+reg-34	reg	sound-design	ok	1	2
+reg-35	reg	vcv	ok	1	0
+reg-36	reg	modular-synth	ok	1	0
+reg-37	reg	dawproject	ok	1	0
+reg-38	reg	phase-plant	ok	1	0
+reg-39	reg	nexus-vst	ok	1	0
+reg-40	reg	vst-mcp	ok	1	0

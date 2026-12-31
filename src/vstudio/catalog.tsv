@@ -1,5 +1,6 @@
 id	family	product	repository	launcher	bindings
 ableton	daw	Ableton Live	ahujasid/ableton-mcp	ableton-mcp	song=get_session_info tracks=get_track_info notes=get_clip_notes params=get_device_parameters arrangement=get_arrangement_clips version=get_remote_script_info
+ableton-plus	daw	Ableton Live selection and envelopes (PR 212)	glassdimly/ableton-mcp	LOCAL -m MCP_Server.server	song=get_session_info status=get_remote_script_info tracks=get_tracks_overview focus=get_view clip=get_clip_info notes=get_notes params=get_device_parameters envelope=get_clip_envelope warp=get_warp_markers sidechain=get_device_routing devices=get_device_chain automation=get_automation_overrides mixer=get_mixer_state meters=get_track_meters path=get_signal_path undo_state=get_undo_state grooves=get_grooves takes=get_take_lanes rack=get_rack settings=get_transport scenes=get_scenes
 live-ear	daw	Ableton Live Ear	buntec/live-mcp	live-mcp serve	song=session notes=read_clip params=device_parameters measure=analyze_file
 live-extension	daw	Ableton Live Extension	ulm0/ableton-live-mcp	http://127.0.0.1:8722/mcp	tracks=track_get render=render_track_audio
 live-vital	daw	Ableton Live + Vital	ok2ju/ableton-mcp	LOCAL	song=get_set_overview notes=read_notes params=read_device samples=list_samples
@@ -39,7 +40,7 @@ plugprobe	host	PlugProbe	lucianodato/plugprobe	cli	inspect=inspect render=render
 vst-presets	host	VST3 parameter snapshots	zapadiot/vstXpresets-mcp	LOCAL	params=vst_list_parameters
 serum	synth	Serum 2	skitse/serum-mcp	serum-mcp	render=audition search=find_reference_presets inspect=describe_preset
 serum-core	synth	Serum 2 editor	Celian-mrc/serum-mcp	serum-mcp	search=find_reference_presets inspect=describe_preset
-vital	synth	Vital	mard4/vital-mcp	vital-mcp	render=render_preset presets=list_presets inspect=describe_preset params=get_preset_parameters
+vital	synth	Vital	mard4/vital-mcp	vital-mcp	render=render_preset presets=list_presets inspect=describe_preset params=get_preset_parameters compare=compare_presets
 surge	synth	Surge XT	RandyNorthrup/surge-xt-mcp	surge-xt-mcp	inspect=describe_patch presets=list_patches params=get_parameter effects=list_effects
 uhe	synth	u-he Diva, Repro, Bazille and Zebra preset libraries	Fannon/u-he-preset-randomizer	u-he-mcp-server	instruments=list_synths presets=list_presets search=search_presets inspect=explain_preset
 erra	synth	ErraSynth	Erraticer/errasynth	LOCAL /path/to/tools/errasynth_mcp.py	instruments=list_instances
@@ -75,3 +76,99 @@ synthv-pipe	vocal	Synthesizer V Studio 2 Lua bridge	MetaMikuAI/SynthV-MCP	LOCAL 
 synthv-copilot	vocal	Synthesizer V Studio Agent Bridge	SynthVCopilot/synthv-agent-bridge	node /path/to/dist/src/cli.js	-
 jam	midi	AI Jam Sessions • piano and guitar	mcp-tool-shop-org/ai-jam-sessions	ai-jam-sessions-mcp	measure=analyze_audio songs=list_songs presets=list_guitar_voices inspect=get_events_in_measure
 apc	tools	Audio plugin development and validation	sgm-audio/apc-mcp	LOCAL	-
+betterfl	daw	BetterFL MCP Bridge + plugin extensions	BetterInc/mcp-bridge-serum2	LOCAL	extensions=fl_extensions
+fl-serum	synth	Xfer Serum 2 in FL Studio	BetterInc/mcp-bridge-serum2	via:betterfl	params=fl_serum_params presets=fl_serum_presets inspect=fl_serum_state recipes=fl_serum_recipes
+fl-omnisphere	synth	Spectrasonics Omnisphere 2 in FL Studio	BetterInc/mcp-bridge-omnisphere	via:betterfl	search=fl_omnisphere_search params=fl_omnisphere_params inspect=fl_omnisphere_state
+fl-fabfilter	fx	FabFilter Pro-Q 3/4, Pro-C 2, Pro-L 2, Pro-R, Pro-MB, Pro-DS, Pro-G, Saturn 2, Timeless 3, Volcano 3, Twin in FL Studio	BetterInc/mcp-bridge-fabfilter2	via:betterfl	plugins=fl_fabfilter_list params=fl_fabfilter_params presets=fl_fabfilter_presets inspect=fl_fabfilter_state
+fl-playbox	synth	Native Instruments Playbox in FL Studio	BetterInc/mcp-bridge-playbox	via:betterfl	search=fl_playbox_search chords=fl_playbox_chords inspect=fl_playbox_state
+fl-newtone	vocal	Image-Line Newtone in FL Studio	BetterInc/mcp-bridge-newtone	via:betterfl	notes=fl_newtone_notes inspect=fl_newtone_state render=fl_newtone_render
+fl-toxic	synth	Image-Line Toxic Biohazard in FL Studio	BetterInc/mcp-bridge-toxic-biohazard	via:betterfl	presets=fl_toxic_presets inspect=fl_toxic_state
+mcpsynth	synth	McpSynth VST3 and CLAP	MomoPewpew/McpSynth	LOCAL -m mcpsynth.server	presets=list_presets validate=validate_patch render=render_batch match=match_audio
+zederia	synth	Zederia wavetable synth	LesToqz/zederia	zederia-mcp	-
+smelter	synth	Smelter VST3 and CLAP	smeltersynth/smelter	smelter-agent	-
+noryn	synth	Noryn synth and drum kits	stevenmcsorley/noryn	LOCAL	drums=drums studio=studio
+midimcp	synth	MidiMCP • Serum 2 and FL Studio	vladvrx/MidiMCP	LOCAL	inspect=serum_describe_preset notes=midi_inspect compare=audio_compare
+soko	tools	Audio Plugin Soko-kun VST3, CLAP, LV2 and AU search	AllegroMoltoV/audio-plugin-soko-kun	LOCAL	search=search_plugins inspect=get_plugin
+vst-view	host	VST View native plugin editors	TLBtianhu/vst-view	vst-view serve	plugins=vst_list_plugins effects=vst_list_fx render=vst_render
+plugindyno	analysis	Plugin Dyno	asterix-sh/plugindyno	dyno mcp	plugins=list_plugins inspect=describe_plugin report=read_report
+analyzer-cli	analysis	Plugin Analyzer VST3 AU AAX	Hikari-Tsai/plugin-analyzer	plugin-analyzer-cli mcp	measure=instance_measure
+clearing	fx	CLEARING EQ for Logic Pro AU	robcawley/clearing	clearing-mcp	tracks=list_tracks roles=list_roles suggestions=get_suggestions
+piapro	vocal	Piapro Studio V4X VSQX (archived experiment)	Parumezatizu/piapro-v4x-mcp	node /path/to/dist/src/index.js	instruments=list_instruments presets=list_instrument_presets voices=list_voicebanks render=render_vocal
+waveform	daw	Tracktion Waveform 13	jarmstrong158/waveform-MCP	waveform-mcp	inspect=edit_inspect clips=clip_list
+studio-pro	daw	Studio Pro 8 and Studio One snapshot bridge	luvdoping/studio-pro-mcp	LOCAL	song=live_mix_snapshot compare=audio_compare_windows
+dada-vibe	daw	Dada Vibe Connector (commercial native companion)	dadavibe/dada-vibe-connector	LOCAL	-
+bitwig-agent	daw	Bitwig Studio 6 agent bridge	zkyron-de/agent-bridge-for-bitwig	LOCAL	status=bitwig_status notes=bitwig_read_clip search=bitwig_browser_search
+mixbridge	analysis	MixBridge VST3 in Bitwig and Ableton	rkkmkkfx/MixBridge	LOCAL	-
+livebridge	daw	LiveBridge for Ableton Live	valentijnh/livebridge-ableton-mcp	LOCAL	status=live_status catalog=live_discover params=live_plugin_param_map presets=live_plugin_preset_files
+live-ears	analysis	Live Ears for Max for Live	o0509daiki-jpg/live-ears	LOCAL	catalog=live_ears_list
+live-monitor	analysis	Ableton audio monitor	hongye489/ableton-audio-monitor-mcp	LOCAL	status=monitor_status
+live-studio	daw	Ableton Studio	cedrati/ableton-studio-mcp	ableton-studio-mcp	song=get_session_info snapshot=get_session_snapshot tracks=get_track_info
+live-mind	daw	Ableton Mind	Pantani/ableton-mind	ableton-mind	song=session_snapshot compare=session_diff
+live-notation	daw	Ableton Live notation and A/B	wstierhout/ableton-live-mcp	LOCAL	notes=read_clip_notation compare=compare_audio_files measure=analyze_audio_file
+live-rack	daw	Ultimate Ableton MCP • Serum 2 and racks	nafianjaaay/ultimate-ableton-mcp	ultimate-ableton-mcp serve	search=search_sample_index inspect=analyze_serum2_patch
+syncfl	daw	SyncFL for FL Studio	ALX-CODE/SyncFL-MCP	LOCAL	status=fl_connection_status song=fl_session_inspect tempo=fl_audio_bpm
+fl-mix	daw	FL Studio mix diagnostics	rosasynthesiz/flstudio-mcp	LOCAL	tempo=fl_get_tempo song=fl_get_project_state mixer=fl_get_mixer_state
+reaper-plugins	daw	REAPER plugin inventory	xDarkzx/Reaper-MCP	reaper-mcp	song=project_get_overview plugins=fx_list_installed instruments=get_track_instruments
+logic-bridge	daw	Logic Pro project and plug-in inspector	MongLong0214/logic-pro-mcp	LogicProMCP	plugins=logic_plugins
+aura	daw	AURA headless DAW	knobo/aura-daw	LOCAL	song=get_project_state meters=read_meters status=get_job_status
+kabelsalat	host	Kabelsalat live audio and MIDI wiring	ssalentin/kabelsalat	kabelsalat mcp --attach	listen=listen_master
+snappysnap	host	SnappySnap snapshots and hosted plugin control	https://electricsmudge.com/mcp-guide	http://127.0.0.1:3001/mcp	inspect=get_loaded_plugin_info snapshots=list_snapshots
+pam	synth	MAP Audio PAM	https://map.audio/developers	map-mcp	-
+mfx	fx	MAP Audio MFX	https://map.audio/developers	map-mcp --product=mfx	-
+space-dust	synth	Space Dust Synthesizer	jwang47/Space_Dust_Synthesizer_MCP	spacedust-mcp	params=list_parameters presets=list_presets inspect=read_preset current=read_current_sound
+valis	synth	Valis virtual analog editor	danja/valis	http://localhost:7676/mcp	-
+band-drums	midi	Drummer • EZdrummer 3 or GM	erodriguez-studio/music-production-mcp	node /path/to/music-production-mcp/mcps/drummer/server.ts	map=drums_map
+band-bass	midi	Bassist • EZbass and bass instrument ranges	erodriguez-studio/music-production-mcp	node /path/to/music-production-mcp/mcps/bassist/server.ts	map=bass_map
+band-keys	midi	Keyboardist • EZkeys and piano parts	erodriguez-studio/music-production-mcp	node /path/to/music-production-mcp/mcps/keyboardist/server.ts	map=keys_map perform=keys_perform
+band-guitar	midi	Guitarist • tunings and tab	erodriguez-studio/music-production-mcp	node /path/to/music-production-mcp/mcps/guitarist/server.ts	map=guitar_map
+band-vocals	midi	Vocalist • harmony and vocal melody parts	erodriguez-studio/music-production-mcp	node /path/to/music-production-mcp/mcps/vocalist/server.ts	map=vocal_map
+band-analyze	analysis	Single-instrument audio to MIDI	erodriguez-studio/music-production-mcp	node /path/to/music-production-mcp/mcps/audio-analysis/server.ts	measure=audio_analyze
+band-studio	daw	Music Production Toolkit • Studio Pro 8	erodriguez-studio/music-production-mcp	node /path/to/music-production-mcp/mcps/studio-pro/server.ts	notes=fender_read_midi
+fm1-lab	midi	FM-1 Workbench hardware editor	thegiantsnail/fm1-workbench-public	python /path/to/mcp_server/fm1_mcp.py	status=fm1_status inspect=fm1_read_voice preset=fm1_read_preset
+powerwave	host	PowerWave macOS vocal chain and mixer	kitze/powerwave	powerwave-mcp	-
+daw-agent	host	DAW Agent MCP plugin shell for Logic Pro	Jest-Test-Team/DAW-Plugin-MCP	daw-mcp --host=logic	-
+soundbed	synth	Soundbed ambient synthesis	shimco/soundbed	soundbed mcp	presets=list_presets inspect=get_preset render=render_soundbed
+pluginbridge	host	PluginBridge wrapper (check instance port)	MadeByAdi/pluginbridge	http://127.0.0.1:16620/mcp	plugins=list_plugins instances=list_instances search=search_param params=get_params measure=get_analysis
+canwesynth	synth	CanWeSynth instrument files	Zacxxx/canwesynth	node /path/to/plugins/canwesynth/dist/canwesynth-mcp.js	instruments=instrument_list inspect=instrument_read check=instrument_validate
+pedaleira	fx	Pedaleira guitar tones	TheIcarusWings/pedaleira	node /path/to/pedaleira/mcp/dist/src/index.js	catalog=tone_describe_capabilities render=tone_render
+vocalsynth	vocal	VocalSynth with DiffSinger and RVC	edukmx/vocal-synth	vocalsynth-mcp	status=vocalsynth_status voices=vocalsynth_list_voices
+silverwave	synth	SilverWave live coding and patterns	jxoesneon/silverwave	silverwave mcp	check=validate_syntax inspect=query_pattern_arc
+ghostwrite	midi	GhostWrite drum sequencer	DimosAndronoudis/GhostWrite	python /path/to/tools/mcp/drumvst_mcp.py	song=get_state styles=list_styles grid=grid_language
+berry	vocal	Berry vocal plugin companion	ottiwroteit/berry-plugin	python /path/to/berry-plugin/companion/mcp_server.py	song=get_berry_session_state library=list_sonic_memories
+meierduo	vocal	Meierduo Tune (Windows VST3 capture or Cubase ARA)	meierduo1/Meierduo-Tune	LOCAL	instances=list_instances clips=list_clips notes=read_notes pitch=read_f0 status=clip_status
+sso-kiwi-3p	midi	Smooth Synth Operator • Kiwi-3P hardware	Helge666/smooth-synth-operator	http://127.0.0.1:47831/mcp	inspect=synth_info presets=list_presets sound=get_sound
+sso-kiwisix	midi	Smooth Synth Operator • KiwiSix hardware	Helge666/smooth-synth-operator	http://127.0.0.1:47832/mcp	inspect=synth_info presets=list_presets sound=get_sound
+sso-hawk-800	midi	Smooth Synth Operator • Hawk-800 hardware	Helge666/smooth-synth-operator	http://127.0.0.1:47833/mcp	inspect=synth_info presets=list_presets sound=get_sound
+acid-circuit	synth	Acid Circuit standalone app only (requires MCP 2026-07-28)	Shuichi346/Techno-music-plugins	AcidCircuit --mcp	-
+audiorouter	tools	AudioRouter for Windows • local client permissions	MrDesjardins/audiorouter	LOCAL	sessions=list_sessions devices=list_devices
+soon-link	tools	Soon Link Pro routing for Windows	akamstsu/Soon-Link-Pro	SoonLinkProMcp.exe	routing=get_routing_state
+svix	vocal	SVIXAGENT for Synthesizer V and Instrument X	Akunda123/SVIXAGENT	node /path/to/resources/server/dist/index.js	score=sv_omr_image
+vwa	vocal	Better Vocaloid Workflow Assistant • score tools	Transilent/Better-Vocaloid-Workflow-Assistant	vwa-mcp	status=get_diagnostics projects=list_projects song=get_project_summary
+vcv-models	synth	VCV Rack MCP live models and patches	ColonelKernel/vcv-rack-mcp	node /path/to/apps/mcp-server/dist/index.js	instances=list_rack_instances status=get_rack_status catalog=list_installed_models inspect=describe_patch
+sv-sharp	vocal	Synthesizer V Sharp • SVP files	HertaTeam/Synthesizer-V-Sharp-MCP	node /path/to/server.mjs	voices=list_voices song=read_song status=app_status
+cardinal-osc	synth	Cardinal modular via OSC	akx/cardinal-mcp	http://127.0.0.1:9109/mcp	catalog=get_available_modules devices=get_modules inputs=get_module_inputs outputs=get_module_outputs
+juce-osc	synth	MCP Synth Controller for JUCE and OSC	TYLERSFOSTER/MCPSynthController	python /path/to/src/server/mcp_server.py	-
+surge-print	synth	Surge XT headless render and VST presets	redsquidleader/surge-xt-mcp	python -m surge_mcp.server	params=list_parameters inspect=get_parameter info=get_plugin_info cc=list_cc_names render=render_note chord=render_chord
+sv-mac	vocal	Synthesizer V Studio 2 Pro macOS Lua server	miyabisun/synthv-server	http://127.0.0.1:5019/mcp	status=synthv_status song=synthv_get_project tracks=synthv_list_tracks notes=synthv_get_notes params=synthv_get_parameter
+sv-copilot	vocal	SVCopilot • local Lua execution, review scripts first	Criogaid/SVCopilot	http://127.0.0.1:28765/mcp	-
+sv-lhai	vocal	LHai Synthesizer V live Lua bridge	ppzbr/lh-synthv-mcp	lhai-mcp	status=synthv_live_status version=synthv_live_version song=synthv_live_state
+sv-akd	vocal	AKDAgent for Synthesizer V	littleclock2/AKDAgent-Plugin	node /path/to/scripts/server.mjs	status=akdagent_status skill=akdagent_read_workflow reference=akdagent_read_reference
+sv-assistant	vocal	Synthesizer V 2 Pro tuning assistant	blockshy/synthv-assistant	python -m synthv_assistant mcp	status=status song=get_project focus=get_selection params=get_parameter_catalog
+bespoke	synth	Bespoke Synth patch and plugin inspection	adamribaudo/bespoke-mcp	python /path/to/bespoke-mcp/server/server.py	status=ping inspect=dump_patch devices=list_modules plugins=list_plugins params=get_plugin_parameters
+postfader	daw	FL Studio PostFader • configure its MIDI endpoint	synopsys0/postfader-fl-studio-mcp	python -m fl_studio_mcp.mcp_server	status=session_get_capabilities song=project_get_summary tracks=mixer_list_tracks plugins=plugin_list_loaded params=plugin_list_parameters notes=piano_roll_read_notes
+logician	daw	Logician for Logic Pro • health check creates MIDI ports	BanneBanning/logician-mcp	LOCAL	-
+reaper-twelve	daw	TwelveTake REAPER • groups and stem rendering	TwelveTake-Studios/reaper-mcp	twelvetake-reaper-mcp	song=get_project_summary tracks=get_all_tracks params=get_fx_params presets=get_fx_presets meter=get_track_peak render=render_stems
+unidaw	daw	UniDAW Linux VST3 and LV2	unihad/unidaw	python3 /path/to/unidaw/mcp/unidaw_mcp.py	catalog=unidaw_ops
+soniq	host	Soniq Max for Live VST wrapper	enkerewpo/soniq	soniq-mcp	inspect=read_vst_schema params=read_vst_params
+live-jt	daw	Ableton Live project and workflow checks	jterratsdev/ableton-live-mcp	LOCAL	status=ableton_get_status song=ableton_get_project risk=ableton_list_risk_policy plans=ableton_list_workflow_plans
+reaper-ab	daw	REAPER offline projects and live mixing	SarutobiSasuke8/reaper-mcp	LOCAL	catalog=reaper_describe inspect=reaper_get measure=reaper_analyze
+cubase-tw	daw	Trackwright MIDI Remote for Cubase 15+	impalah/trackwright	trackwright	status=cubase_status song=cubase_get_project tracks=cubase_list_tracks focus=cubase_get_selected_channel plugins=cubase_list_available_plugins params=cubase_list_parameters
+live-worm	daw	Gabriel Worm Ableton MCP Server for Windows	ntworm/ableton-mcp-server	ableton-mcp-server.exe	song=get_session_overview tracks=get_track_list devices=get_device_list params=list_device_params notes=get_clip_notes
+air	synth	Planetary air VST3 • Windows companion	https://air.planetary.music/manual	LOCAL --mcp-stdio	instances=list_instances
+rackwright	host	Rackwright offline VST3 effects (paid, Windows)	https://tavlas.xyz/rackwright	LOCAL	status=rack_status plugins=find_plugins params=plugin_controls measure=measure_audio compare=compare_audio render=process_audio
+fl-tw	daw	Trackwright FLP inspector (paid, Windows)	https://tavlas.xyz/trackwright	LOCAL	status=flp_status song=read_project mixer=read_mixer arrangement=read_arrangement notes=read_notes
+pw-serum-1	synth	Presetwright Serum 1 (paid, Windows)	https://tavlas.xyz/serum-1	LOCAL	status=serum_status params=list_parameters inspect=read_preset search=search_presets tables=list_wavetables render=preview_preset
+pw-serum-2	synth	Presetwright Serum 2 (paid, Windows)	https://tavlas.xyz/	LOCAL	status=serum_status params=list_parameters inspect=read_preset search=search_presets tables=list_wavetables render=preview_preset
+pw-vital	synth	Presetwright Vital (paid, Windows)	https://tavlas.xyz/vital	LOCAL	status=vital_status params=list_controls inspect=read_preset search=search_library compare=compare_presets render=preview_preset
+groovewright	midi	Groovewright for Serum and Vital (paid, Windows)	https://tavlas.xyz/groovewright	LOCAL	status=midi_status notes=read_midi song=show_song search=find_sounds
+midiflow	host	midiflow pro • MIDI to VST3 and AU on Mac	https://www.midiflow.pro/	LOCAL	-

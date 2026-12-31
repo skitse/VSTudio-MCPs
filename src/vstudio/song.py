@@ -1,6 +1,5 @@
 """Versioned arrangements in beats. Render tracks on the same sample clock."""
 
-import io
 import json
 import math
 import secrets
@@ -8,21 +7,20 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import Literal
 
-import numpy as np
-import soundfile as sf
-from PIL import Image, ImageDraw, ImageFont
 from pydantic import Field, model_validator
 
-from . import audio, host
+from . import audio, host, production, styles
 from .config import RATE, run_dir, workspace
 from .exchange import project_path, read_music, write_score
 from .plan import Model, Stage
+from .timeline import draw_timeline
+from .voices import Voice
 
 Note = tuple[int, float, float, int]
 
 
 class Part(Model):
-    beats: float = Field(gt=0, le=512)
+    beats: float = Field(gt=0, le=16384)
     notes: list[Note] = Field(max_length=8192)
 
     @model_validator(mode="after")
@@ -37,31 +35,85 @@ class Part(Model):
         return self
 
 
-class Track(Model):
-    parts: dict[str, Part] = Field(max_length=32)
-    voice: Literal["keys", "bass", "kit", "pluck", "plugin"] = "keys"
-    chain: list[Stage] = Field(default_factory=list, max_length=6)
-    db: float = Field(-9, ge=-60, le=6)
+class Duck(Model):
+    source: str
+    depth_db: float = Field(5, ge=0, le=60)
+    release: float = Field(0.65, ge=0.01, le=16)
+    pitch: int | None = Field(None, ge=0, le=127)
+
+
+class Sample(Model):
+    path: str
+    root: int = Field(60, ge=0, le=127)
+    seconds: float = Field(8, gt=0, le=60)
+    offset: float = Field(0, ge=0, le=7200)
+    gated: bool = False
+
+
+class Strip(Model):
+    gain: list[tuple[float, float]] = Field(default_factory=list, max_length=4096)
+    duck: Duck | None = None
+    db: float = Field(0, ge=-100, le=12)
     pan: float = Field(0, ge=-1, le=1)
     mute: bool = False
+
+    @model_validator(mode="after")
+    def validate_curve(self):
+        prev = -1
+        for t, db in self.gain:
+            if t < 0 or t <= prev or not -120 <= db <= 24:
+                raise ValueError("Use increasing gain points [beat, dB], -120..24 dB")
+            prev = t
+        return self
+
+
+class Return(Strip):
+    sends: dict[str, float] = Field(min_length=1, max_length=256)
+    chain: list[Stage] = Field(min_length=1, max_length=32)
+
+
+class Track(Strip):
+    db: float = Field(-9, ge=-100, le=12)
+    parts: dict[str, Part] = Field(max_length=256)
+    group: str | None = None
+    voice: Voice | Literal["plugin", "sample"] = "keys"
+    chain: list[Stage] = Field(default_factory=list, max_length=32)
+    sample: Sample | None = None
     transpose: int = Field(0, ge=-48, le=48)
 
 
 class Song(Model):
+    meter: tuple[int, int] = (4, 4)
+    groups: dict[str, Strip] = Field(default_factory=dict, max_length=256)
+    returns: dict[str, Return] = Field(default_factory=dict, max_length=32)
     bpm: float = Field(140, ge=40, le=300)
-    sections: dict[str, int] = Field(min_length=1, max_length=32)
-    tracks: dict[str, Track] = Field(min_length=1, max_length=16)
+    sections: dict[str, int] = Field(min_length=1, max_length=256)
+    tracks: dict[str, Track] = Field(min_length=1, max_length=256)
 
     @model_validator(mode="after")
     def check(self):
-        if any(n < 1 for n in self.sections.values()) or sum(self.sections.values()) > 128:
-            raise ValueError("Use 1..128 bars total")
-        if self.seconds > 180 or self.seconds * len(self.tracks) > 720:
-            raise ValueError("Use <=180 seconds and <=720 track-seconds per sketch")
-        for name in [*self.sections, *self.tracks]:
+        if any(n < 1 for n in self.sections.values()) or sum(self.sections.values()) > 1024:
+            raise ValueError("Use 1..1024 bars total")
+        if not 1 <= self.meter[0] <= 16 or self.meter[1] not in (2, 4, 8, 16):
+            raise ValueError("Use a meter such as [4,4] or [7,8]")
+        if self.returns.keys() & self.tracks.keys():
+            raise ValueError("Use unique return names")
+        for bus in self.returns.values():
+            if bus.sends.keys() - self.tracks.keys() or any(
+                not -120 <= db <= 6 for db in bus.sends.values()
+            ):
+                raise ValueError("Send from an existing track at -120..6 dB")
+            if any(stage.sweep for stage in bus.chain):
+                raise ValueError("Use fixed return parameters")
+        for ctrl in [*self.tracks.values(), *self.groups.values(), *self.returns.values()]:
+            if ctrl.duck and ctrl.duck.source not in self.tracks:
+                raise ValueError("Unknown duck key track")
+        for name in [*self.sections, *self.tracks, *self.groups, *self.returns]:
             if not name.strip() or len(name) > 70 or not name.isprintable():
                 raise ValueError("Use printable track and section names (1..70 characters)")
         for track in self.tracks.values():
+            if bool(track.sample) != (track.voice == "sample"):
+                raise ValueError("Sample voice requires sample.path")
             if track.parts.keys() - self.sections.keys():
                 raise ValueError("Part refers to a missing section")
             if track.voice == "plugin" and not track.chain:
@@ -71,14 +123,22 @@ class Song(Model):
         return self
 
     @property
+    def beats_per_bar(self):
+        return self.meter[0] * 4 / self.meter[1]
+
+    @property
+    def bar_seconds(self):
+        return self.beats_per_bar * 60 / self.bpm
+
+    @property
     def seconds(self):
-        return sum(self.sections.values()) * 240 / self.bpm
+        return sum(self.sections.values()) * self.bar_seconds
 
     def offsets(self):
         beat = 0
         for label, bars in self.sections.items():
             yield label, beat
-            beat += bars * 4
+            beat += bars * self.beats_per_bar
 
     def expand(self, track):
         rows = []
@@ -86,7 +146,7 @@ class Song(Model):
             if label not in track.parts or track.mute:
                 continue
             part = track.parts[label]
-            end = self.sections[label] * 4
+            end = self.sections[label] * self.beats_per_bar
             for i in range(math.ceil(end / part.beats)):
                 for key, at, length, velocity in part.notes:
                     t = at + i * part.beats
@@ -147,14 +207,17 @@ def imported(path, number):
     end = max((n[1] + n[2] for notes in tracks.values() for n in notes), default=0)
     if end <= 0:
         raise ValueError("No playable notes")
-    bars = math.ceil(end / 4)
+    meter = meta.get("meter", [4, 4])
+    beats_per_bar = meter[0] * 4 / meter[1]
+    bars = math.ceil(max(end, meta.get("length_beats", 0)) / beats_per_bar)
     return dict(
         bpm=bpm or 120,
+        meter=meter,
         sections={"Import": bars},
         tracks={
             label: dict(
                 voice="kit" if label.endswith(" ch10") else "keys",
-                parts={"Import": dict(beats=bars * 4, notes=notes)},
+                parts={"Import": dict(beats=bars * beats_per_bar, notes=notes)},
             )
             for label, notes in tracks.items()
             if notes
@@ -177,171 +240,10 @@ def patch(base, changes):
     return result
 
 
-def synth(voice, events, frames, bpm):
-    y = np.zeros(frames, dtype=np.float32)
-    rng = np.random.default_rng(141)
-    for key, at, d, velocity in events:
-        start = round(at * 60 / bpm * RATE)
-        hold = min(d * 60 / bpm, 0.34 if voice == "kit" else frames / RATE)
-        x = np.arange(min(frames - start, round((hold + 0.12) * RATE))) / RATE
-        phase = 2 * np.pi * 440 * 2 ** ((key - 69) / 12) * x
-        if voice == "kit":
-            if key in (35, 36):
-                sound = np.sin(2 * np.pi * (50 * x + 3 * (1 - np.exp(-57 * x)))) * np.exp(-14 * x)
-            elif key in (38, 39, 40):
-                sound = (
-                    rng.normal(size=len(x)) * 0.4 + 0.3 * np.sin(2 * np.pi * 188 * x)
-                ) * np.exp(-18 * x)
-            else:
-                sound = np.diff(rng.normal(size=len(x)), prepend=0) * 0.24 * np.exp(-55 * x)
-        elif voice == "bass":
-            sound = 0.85 * np.tanh(1.5 * np.sin(phase) + 0.42 * np.sin(2 * phase))
-        elif voice == "pluck":
-            sound = np.sin(phase + 1.45 * np.sin(phase * 2) * np.exp(-22 * x)) * np.exp(-6 * x)
-        else:
-            sound = (
-                0.68 * np.sin(phase) + 0.21 * np.sin(phase * 2) + 0.08 * np.sin(phase * 3)
-            ) * np.exp(-1.4 * x)
-        y[start : start + len(x)] += (
-            sound
-            * (velocity / 127)
-            * (1 - np.exp(-900 * x))
-            * np.exp(-42 * np.maximum(x - hold, 0))
-        )
-    return np.stack([y, y])
-
-
-def reuse(song, base, revision):
-    if (
-        not revision
-        or list(base["sections"].items()) != list(song.sections.items())
-        or base["bpm"] != song.bpm
-    ):
-        return {}
-    root = run_dir(revision)
-    manifest = json.loads((root / "manifest.json").read_text())
-    if manifest.get("fixed_trim") != 0.5:
-        return {}
-    saved = {}
-    for i, (name, t) in enumerate(base["tracks"].items(), 1):
-        if name in song.tracks and Track.model_validate(t) == song.tracks[name]:
-            file = root / f"stem-{i:02d}.wav"
-            if file.is_file():
-                with sf.SoundFile(file) as f:
-                    if (
-                        f.samplerate == RATE
-                        and f.channels == 2
-                        and len(f) == round(song.seconds * RATE)
-                    ):
-                        saved[name] = f.read(dtype="float32").T
-    return saved
-
-
-def perform(song, score, engine, saved):
-    frames = round(song.seconds * RATE)
-    stems = {}
-    events = {}
-    for name, notes, voice, _ in score:
-        if name in saved:
-            stems[name] = saved[name]
-        elif voice == "plugin" and notes:
-            events[name] = sorted(
-                [
-                    ([cmd, k, vel], min((t + off) * 60 / song.bpm, (frames - 1) / RATE))
-                    for k, t, d, v in notes
-                    for cmd, vel, off in ((144, v, 0), (128, 0, d))
-                ],
-                key=lambda pair: (pair[1], pair[0][0]),
-            )
-            stems[name] = None
-        else:
-            stems[name] = synth(voice, notes, frames, song.bpm)
-    for depth in range(max(len(t.chain) for t in song.tracks.values())):
-        jobs = {}
-        for name, notes, _, _ in score:
-            track = song.tracks[name]
-            if name in saved or not notes or depth >= len(track.chain):
-                continue
-            stage = track.chain[depth]
-            jobs[name] = dict(
-                path=host.resolve(stage.plugin),
-                member=stage.member,
-                params=stage.params,
-                input=stems[name],
-                events=events.get(name),
-                frames=frames,
-            )
-        if jobs:
-            out, fail, _ = engine.render(jobs, fresh=True, store=False)
-            if fail:
-                raise ValueError(f"Track render failed: {fail}")
-            for name, (x, _) in out.items():
-                if abs(x).max() < 1e-7:
-                    raise ValueError(f"Silent instrument or effect on {name}")
-                stems[name] = x
-    mix = np.zeros((2, frames), dtype=np.float32)
-    for name, x in stems.items():
-        if name in saved:
-            mix += x
-            continue
-        tr = song.tracks[name]
-        x *= np.array([[min(1, 1 - tr.pan)], [min(1, 1 + tr.pan)]], dtype=np.float32) * 10 ** (
-            tr.db / 20
-        )
-        x *= 0.5
-        mix += x
-    return mix, stems
-
-
-def timeline(song, score, stems, first, last):
-
-    w, h = 1120, 104 + len(score) * 104
-    image = Image.new("RGB", (w, h), "#10171f")
-    draw = ImageDraw.Draw(image)
-
-    def label(x, y, text, color="#e2e9f0", size=15):
-        try:
-            font = ImageFont.truetype("DejaVuSans.ttf", size)
-        except OSError:
-            font = ImageFont.load_default(size)
-        draw.text((x, y), text, fill=color, font=font)
-
-    label(20, 13, f"VSTudio  /  {song.bpm:g} BPM    4/4    |    bars {first} - {last}", size=20)
-    bars = sum(song.sections.values())
-
-    def pos(beat):
-        return 160 + int(940 * beat / (4 * bars))
-
-    for i, (name, notes, voice, _) in enumerate(score):
-        y = 90 + i * 104
-        color = ["#5de5bd", "#ffb568", "#ab9bff", "#7ccaff"][i % 4]
-        label(18, y + 14, f"{i + 1}  {name[:14]}", color)
-        label(18, y + 42, voice, "#a6b5c0")
-        draw.rectangle((160, y, 1100, y + 94), fill="#182432")
-        for b in range(bars):
-            draw.line((pos(b * 4), y, pos(b * 4), y + 94), fill="#32404e")
-        bottom = min((a[0] for a in notes), default=36)
-        span = max(12, max((a[0] for a in notes), default=64) - bottom)
-        for k, t, d, _ in notes:
-            yy = y + 54 - int((k - bottom) * 46 / span)
-            draw.rectangle((pos(t), yy, max(pos(t) + 1, pos(t + d) - 1), yy + 3), fill=color)
-        env = abs(stems[name]).max(axis=0)
-        env /= max(1e-7, float(env.max()))
-        for j, chunk in enumerate(np.array_split(env, 470)):
-            v = int(chunk.max() * 12)
-            draw.line((160 + j * 2, y + 77 - v, 160 + j * 2, y + 77 + v), fill=color)
-    for section, beat in song.offsets():
-        label(pos(beat), 51, f"{int(beat // 4) + 1} {section[:14]}", "#d2dde7", 13)
-    draw.rectangle((pos((first - 1) * 4), 78, pos(last * 4), h - 10), outline="#f7e560", width=2)
-    buf = io.BytesIO()
-    image.save(buf, format="PNG")
-    return buf.getvalue()
-
-
 class Punch(Model):
     track: str
     first: int = Field(ge=1)
-    bars: int = Field(ge=1, le=128)
+    bars: int = Field(ge=1, le=1024)
     notes: list[Note] = Field(max_length=4096)
 
 
@@ -349,12 +251,12 @@ def punch(song, edit):
     if edit.track not in song.tracks or edit.first - 1 + edit.bars > sum(song.sections.values()):
         raise ValueError("Punch outside arrangement or unknown track")
     track = song.tracks[edit.track]
-    begin = (edit.first - 1) * 4
-    end = begin + edit.bars * 4
-    part = Part(beats=edit.bars * 4, notes=edit.notes)
+    begin = (edit.first - 1) * song.beats_per_bar
+    end = begin + edit.bars * song.beats_per_bar
+    part = Part(beats=edit.bars * song.beats_per_bar, notes=edit.notes)
     expanded = song.expand(track.model_copy(update={"transpose": 0, "mute": False}))
     for section, base in song.offsets():
-        duration = song.sections[section] * 4
+        duration = song.sections[section] * song.beats_per_bar
         if base >= end or base + duration <= begin:
             continue
         keep = [
@@ -370,6 +272,28 @@ def punch(song, edit):
         track.parts[section] = Part(beats=duration, notes=keep + add)
 
 
+def track_page(revision, query="", start=0):
+    """Address a large session without regenerating any notes, audio or preview."""
+    folder = run_dir(revision)
+    info = json.loads((folder / "manifest.json").read_text())
+    tracks = info["tracks"]
+    rows = [
+        [name, row.get("group"), row["notes"], row.get("stem")]
+        for name, row in tracks.items()
+        if query.casefold() in (name + " " + (row.get("group") or "")).casefold()
+    ]
+    return {
+        "revision": revision,
+        "bpm": info["bpm"],
+        "meter": info.get("meter", [4, 4]),
+        "mode": info.get("mode", "full"),
+        "preview_bars": info["preview_bars"],
+        "total": len(rows),
+        "columns": ["track", "group", "notes", "stem"],
+        "rows": rows[start : start + 16],
+    }
+
+
 def arrange(
     revision=None,
     changes=None,
@@ -379,6 +303,9 @@ def arrange(
     bars=4,
     inline=True,
     punches=None,
+    mode="auto",
+    focus=None,
+    layers=None,
 ):
     if revision and project:
         raise ValueError("Choose revision or project")
@@ -387,64 +314,96 @@ def arrange(
         base = json.loads((run_dir(revision) / "song.json").read_text())
     elif project:
         base, info = imported(project_path(project), number)
-    elif changes and {"sections", "tracks"} <= changes.keys():
+    elif layers or (changes and {"sections", "tracks"} <= changes.keys()):
         base = {}
     else:
         base = starter()
-    song = Song.model_validate(patch(base, changes or {}))
+    applied = []
+    draft = base
+    if layers:
+        sections = patch(base.get("sections", {}), (changes or {}).get("sections", {})) or {"A": 8}
+        draft, applied = styles.compose(base, layers, sections)
+        changes = {k: v for k, v in (changes or {}).items() if k != "sections"}
+    song = Song.model_validate(patch(draft, changes or {}))
     if punches and len(punches) > 32:
         raise ValueError("Up to 32 punch edits")
     for edit in punches or []:
         punch(song, Punch.model_validate(edit))
     total = sum(song.sections.values())
-    if not 1 <= first <= total or not 1 <= bars <= 16:
-        raise ValueError("Use a valid first bar and 1..16 preview bars")
+    if not 1 <= first <= total or not 1 <= bars <= 1024:
+        raise ValueError("Choose a valid first bar and positive length")
     last = min(first + bars - 1, total)
-    if (last - first + 1) * 240 / song.bpm > 36:
-        raise ValueError("Shorten preview to <=36s")
-    score = [(name, song.expand(t), t.voice, total * 4) for name, t in song.tracks.items()]
-    if sum(n[2] for _, notes, _, _ in score for n in notes) > 12000:
+    span = production.region(song, mode, first, last)
+    if (last - first + 1) * song.bar_seconds > 36 and inline and mode != "score":
+        raise ValueError("Use inline=false or shorten the listening window to 36s")
+    score = []
+    count = 0
+    for name, t in song.tracks.items():
+        events = song.expand(t)
+        count += len(events)
+        if count > 300000:
+            raise ValueError("Score exceeds 300000 MIDI notes")
+        score.append((name, events, t.voice, total * song.beats_per_bar))
+    if sum(n[2] for _, notes, _, _ in score for n in notes) > 100000:
         raise ValueError("Excessive polyphony")
-    saved = reuse(song, base, revision)
-    mix, stems = perform(song, score, host.engine(), saved)
-    image = timeline(song, score, stems, first, last)
-    window = mix[
-        :, round((first - 1) * 240 * RATE / song.bpm) : round(last * 240 * RATE / song.bpm)
-    ]
-    from scipy.signal import resample_poly
-
-    preview = resample_poly(window, 80, 147, axis=1)
-    preview *= 0.95 / max(0.95, float(abs(preview).max()))
     key = secrets.token_hex(8)
     root = run_dir(key)
-    details = dict(
-        revision=key,
-        parent=revision,
-        fixed_trim=0.5,
-        reused=list(saved),
-        mix_peak=float(np.max(abs(mix))),
-        bpm=song.bpm,
-        sections=song.sections,
-        tracks={
-            k: dict(notes=len(ns), stem=f"stem-{i + 1:02d}.wav")
-            for i, (k, ns, _, _) in enumerate(score)
-        },
-        preview_bars=[first, last],
-        folder=str(root),
-        import_info=info,
-        score="score.mid",
-        interchange="score.dawproject",
-        mix="mix.wav",
-        timeline="timeline.png",
-    )
+    saved = production.reusable(song, base, revision, span)
+    preview = None
     with TemporaryDirectory(dir=workspace()) as tmp:
         folder = Path(tmp)
+        mix, peaks = production.render(folder, song, score, host.engine(), span, saved)
+        window = None
+        if mix is not None:
+            left = round((first - 1) * song.bar_seconds * RATE) - span.start
+            right = round(last * song.bar_seconds * RATE) - span.start
+            window = mix[:, left:right]
+            if inline:
+                from scipy.signal import resample_poly
+
+                x = resample_poly(window, 80, 147, axis=1)
+                x *= 0.95 / max(0.95, float(abs(x).max()))
+                preview = audio.encode(x, 24000)
+        image = draw_timeline(song, score, first, last, focus, window)
+        names = [*song.tracks, *song.returns]
+        track_info = {
+            name: dict(
+                group=song.tracks[name].group if name in song.tracks else "Returns",
+                notes=len(score[i][1]) if i < len(score) else None,
+                peak=peaks.get(name),
+                stem=f"stem-{i + 1:02d}.wav" if mix is not None else None,
+            )
+            for i, name in enumerate(names)
+        }
+        details = dict(
+            revision=key,
+            parent=revision,
+            engine=3,
+            fixed_trim=0.5,
+            mode=span.mode,
+            start_frame=span.start,
+            frames=span.length,
+            reused=list(saved),
+            mix_peak=float(abs(mix).max()) if mix is not None else None,
+            bpm=song.bpm,
+            meter=song.meter,
+            sections=song.sections,
+            tracks=track_info,
+            notes=count,
+            preview_bars=[first, last],
+            styles=list(dict.fromkeys(item["style"] for item in applied)),
+            folder=str(root),
+            import_info=info,
+            score="score.mid",
+            interchange="score.dawproject",
+            mix="mix.wav" if mix is not None else None,
+            timeline="timeline.png",
+        )
         (folder / "song.json").write_text(song.model_dump_json(indent=2))
-        (folder / "manifest.json").write_text(json.dumps(details, indent=2))
+        (folder / "manifest.json").write_text(
+            json.dumps(details | {"layers": applied}, indent=2, allow_nan=False)
+        )
         (folder / "timeline.png").write_bytes(image)
-        write_score(folder, song.bpm, list(song.offsets()), score)
-        for i, x in enumerate(stems.values()):
-            sf.write(folder / f"stem-{i + 1:02d}.wav", x.T, RATE, subtype="FLOAT")
-        sf.write(folder / "mix.wav", mix.T, RATE, subtype="FLOAT")
+        write_score(folder, song.bpm, list(song.offsets()), score, song.meter)
         folder.rename(root)
-    return details, image, audio.encode(preview, 24000) if inline else None
+    return details, image, preview

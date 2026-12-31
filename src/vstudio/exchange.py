@@ -132,6 +132,9 @@ def midi_tracks(path):
     if midi.type == 2 or midi.ticks_per_beat <= 0:
         raise ValueError("Use synchronous PPQ MIDI")
     tempi = set()
+    meters = set()
+    meter_at_zero = False
+    length = 0
     tracks = defaultdict(list)
     for i, track in enumerate(midi.tracks):
         t = 0
@@ -140,8 +143,9 @@ def midi_tracks(path):
             t += msg.time
             if msg.type == "set_tempo":
                 tempi.add(msg.tempo)
-            if msg.type == "time_signature" and (msg.numerator, msg.denominator) != (4, 4):
-                raise ValueError("Only 4/4 import is supported")
+            if msg.type == "time_signature":
+                meters.add((msg.numerator, msg.denominator))
+                meter_at_zero |= t == 0
             if msg.type not in ("note_on", "note_off"):
                 continue
             key = (msg.channel, msg.note)
@@ -158,12 +162,22 @@ def midi_tracks(path):
                             vel,
                         ]
                     )
+        length = max(length, t)
+    meter = next(iter(meters), (4, 4))
+    if not meter_at_zero and meter != (4, 4):
+        raise ValueError("Specify a fixed MIDI meter from beat 0")
+    if len(meters) > 1 or not (1 <= meter[0] <= 16 and meter[1] in (2, 4, 8, 16)):
+        raise ValueError("Use a single supported MIDI meter")
     if len(tempi) > 1:
         raise ValueError("Tempo maps are not yet supported")
     return (
         mido.tempo2bpm(next(iter(tempi), 500000)),
         tracks,
-        {"scope": "Notes and one tempo. No CC, program or pitch bend."},
+        {
+            "meter": list(meter),
+            "length_beats": length / midi.ticks_per_beat,
+            "scope": "Notes, fixed meter and one tempo. No CC, program or pitch bend.",
+        },
     )
 
 
@@ -178,12 +192,12 @@ def read_music(path, number=None):
     raise ValueError("Choose .mid, .midi, .flp or .als")
 
 
-def write_score(folder, bpm, sections, tracks):
+def write_score(folder, bpm, sections, tracks, meter=(4, 4)):
     """Type-1 MIDI and a DAWproject 1.0 notes arrangement with matching beats."""
     midi = mido.MidiFile(type=1, ticks_per_beat=960)
     header = midi.add_track("Conductor")
     header.append(mido.MetaMessage("set_tempo", tempo=mido.bpm2tempo(bpm)))
-    header.append(mido.MetaMessage("time_signature", numerator=4, denominator=4))
+    header.append(mido.MetaMessage("time_signature", numerator=meter[0], denominator=meter[1]))
     previous = 0
     for label, start in sections:
         now = round(start * 960)
@@ -195,7 +209,7 @@ def write_score(folder, bpm, sections, tracks):
         previous = now
     el = ET.SubElement
     project = ET.Element("Project", version="1.0")
-    el(project, "Application", name="VSTudio MCPs", version="0.2")
+    el(project, "Application", name="VSTudio MCPs", version="0.3")
     transport = el(project, "Transport")
     el(
         transport,
@@ -207,14 +221,20 @@ def write_score(folder, bpm, sections, tracks):
         min="20",
         max="666",
     )
-    el(transport, "TimeSignature", id="sig", numerator="4", denominator="4")
+    el(transport, "TimeSignature", id="sig", numerator=str(meter[0]), denominator=str(meter[1]))
     structure = el(project, "Structure")
     arr = el(project, "Arrangement", id="arr")
     lanes = el(arr, "Lanes", id="lanes", timeUnit="beats")
-    channels = iter([*range(9), *range(10, 16)])
+    channels = [*range(9), *range(10, 16)]
+    melodic = 0
     for i, (name, notes, voice, beats) in enumerate(tracks):
-        channel = 9 if voice == "kit" else next(channels, i % 9)
+        port = melodic // 15 if voice != "kit" else i // 16
+        channel = 9 if voice == "kit" else channels[melodic % 15]
+        if voice != "kit":
+            melodic += 1
         track = midi.add_track(name.encode("ascii", "replace").decode())
+        if port:
+            track.append(mido.MetaMessage("midi_port", port=port))
         events = []
         tr = el(structure, "Track", id=f"t{i}", name=name, contentType="notes", loaded="true")
         el(tr, "Channel", id=f"c{i}", audioChannels="2", role="regular", destination="master")

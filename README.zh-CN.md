@@ -4,13 +4,39 @@
 
 继续用你熟悉的 DAW，让 AI 通过一个入口调用不同作者的 VST 助手和 MCP。可以同时调整多条轨道，先听完整混音，再回听同一段里的底鼓、Bass 和混响尾音。插件和工具按需连接。
 
-[听 8 小节原创草稿](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/sketch.mp3) · [完整计划](docs/ROADMAP.zh-CN.md) · [VST 插件清单](docs/compatibility.zh-CN.md) · [76 个集成配置](docs/catalog.md) · [跨 DAW 工作流](docs/daws.md)
+[中文支持表](docs/support.zh-CN.md) · [36 个曲风试听](docs/styles.md) · [完整计划](docs/ROADMAP.zh-CN.md) · [模块目录](docs/catalog.md) · [同类项目调研](docs/research/zh-CN.md)
 
-![黄色方框标出本次试听的前四小节](docs/timeline.png)
+**[听一首完整的《Relay Bloom》](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/relay-bloom.mp3)**。这首原创示例长约 3 分 21 秒，144 小节，28 条音轨和两条立体声效果返回。可以直接拿走 [MIDI](docs/relay-bloom.mid)、[DAWproject](docs/relay-bloom.dawproject) 或[完整编曲方案](examples/relay-bloom.json)。
+
+![第 25 到 28 小节的音符和混音波形](docs/relay-bloom.png)
 
 试着跟 AI 说：「副歌多来 8 小节，把第 9 小节的 Bass 改掉。鼓和主旋律保留，给我听第 9 到 12 小节。」一次编曲调用会返回段落、音符与波形图，以及对应的立体声片段。可以接着修改同一首歌，也可以带着多轨 MIDI、DAWproject 音符工程和分轨 WAV 回到 DAW。
 
-[接入 Ableton Live](docs/ableton.md) · [接入 FL Studio](docs/fl-studio.md) · [接入 Cubase](docs/cubase.md)。目录里的配置按需启用。完成过本机工具发现的外部服务有 5 个，其他模块需要在对应环境中验证。
+## 哪些 DAW 和插件有现成的接法？
+
+| 想查什么 | 去哪里看 |
+|---|---|
+| 我常用的插件能出声吗 | [实测版本和限制](docs/compatibility.zh-CN.md)。7 个 VST3 和 1 个 AU 的指定设置跑出了可区分的声音，另 5 项遇到问题 |
+| 我要继续用原来的 DAW | [Ableton Live](docs/ableton.md)、[FL Studio](docs/fl-studio.md)、[Cubase](docs/cubase.md)、[其他工作站](docs/daws.md) |
+| 还有哪些插件助手 | [173 个可选配置](docs/support.zh-CN.md)对应 167 个后端标识。其中 152 个有[工具映射](docs/catalog.md)，21 个只提供发现模板 |
+| 到底调用过哪些服务 | [本机检查](docs/modules.md)覆盖 7 个外部 MCP 进程，包含两个 Ableton 版本和一个私有助手。分别记录能列工具、能读数据和收到了音频的情况 |
+| 我能补哪个模块 | 查 [614 个候选标识](docs/research/leads.tsv)、[479 条工具名依据](docs/research/tool-sources.tsv)和 [83 个未合并的 Ableton PR](docs/ableton-prs.md) |
+
+下载仓库后直接在浏览器打开 [docs/index.html](docs/index.html)，就能搜索、筛选、复制配置命令和离线试听 38 个音频文件。GitHub 网页里可直接看[中文支持表](docs/support.zh-CN.md)。
+
+用 `uv run vstudio support serum` 就能同时看到 Serum 2 的发声实测和几条独立接入路径。配置需自行启用，安装在电脑上的 VST3 也可以直接走通用宿主。
+
+## 从不同曲风各借一部分
+
+「拿 UK Garage 的鼓，第二段换 Drum and Bass 的低音，过门切成 Hyperflip。只改音符，保留我的音色。」
+从[曲风库](docs/styles.md)里单独挑声部、选段落、挪到已有轨道。也可以写自己的曲风 Skill。
+
+```sh
+uv run vstudio styles --query UKG
+uv run vstudio arrange --plan examples/relay-bloom.json
+```
+
+这条命令只渲染第 25 到 28 小节，同时导出全曲乐谱。[听三版混音](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/relay-mixes.mp3) · [编曲方法](docs/layers.md) · [听 8 小节短示例](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/sketch.mp3)
 
 ## 一次改几条轨，听同一段里的几个细节
 
@@ -57,7 +83,7 @@ uv run vstudio play echo
 
 把仓库里 `.venv/bin/vstudio-mcps` 的绝对路径设为 MCP 启动命令。[配置示例](README.md#connect-an-ai-music-assistant)
 
-可以直接说：
+试试下面几句。
 
 - 「给这段旋律试几种回声，放在伴奏里听。我先挑，不要提前说参数。」
 - 「用 OTT 给鼓做三种压缩，再加原版。听听底鼓和踩镲之间的空隙。」
@@ -69,8 +95,8 @@ uv run vstudio play echo
 
 ## 给你常用的插件做个小助手
 
-欢迎中文 Issue 和 PR。只会调音色也能参与。告诉我们插件版本、用的旋钮、适合什么声音，以及听哪里最容易听出变化。
+欢迎[提交 DAW 或插件 MCP](https://github.com/skitse/VSTudio-MCPs/issues/new?template=module.yml)、[分享曲风和编曲玩法](https://github.com/skitse/VSTudio-MCPs/issues/new?template=study.yml)，中文 Issue 和 PR 都可以。只会调音色也能参与。告诉我们插件版本、用的旋钮、适合什么声音，以及听哪里最容易听出变化。
 会写 JSON 的话，照着 [OTT 示例](src/vstudio/cards/ott.json) 写一份，再运行 `uv run vstudio check`。
 更复杂的预设编辑器、插件专用知识库和编曲助手可以通过[独立 MCP 模块](docs/modules.md)连接。
 
-[贡献步骤](CONTRIBUTING.md) · [实测记录](docs/compatibility.zh-CN.md) · [试听参数](docs/listening.md) · [GPL-3.0](LICENSE)
+[贡献步骤](CONTRIBUTING.md) · [提供曲风 Skill](CONTRIBUTING.md#add-a-genre-study) · [实测记录](docs/compatibility.zh-CN.md) · [试听参数](docs/listening.md) · [GPL-3.0](LICENSE)

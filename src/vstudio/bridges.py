@@ -5,16 +5,22 @@ from typing import Literal
 
 from pydantic import Field
 
-from . import modules
+from . import ableton, modules
 from .plan import Model
 
-READERS = {"ableton": "get_clip_notes", "fl": "fl_read_piano_roll", "cubase": "get_notes"}
+READERS = {
+    "ableton-plus": "get_notes",
+    "ableton": "get_clip_notes",
+    "fl": "fl_read_piano_roll",
+    "cubase": "get_notes",
+}
 
 
 class Request(Model):
-    module: Literal["ableton", "fl", "cubase"]
+    module: Literal["ableton", "ableton-plus", "fl", "cubase"]
     name: str = Field(min_length=1, max_length=70)
     args: dict = Field(default_factory=dict)
+    selection: bool = False
 
 
 def notes(provider, payload):
@@ -35,7 +41,7 @@ def notes(provider, payload):
         key = n["pitch"]
         if isinstance(key, dict):
             key = key["number"]
-        if provider == "ableton":
+        if provider in ("ableton", "ableton-plus"):
             start, duration = n["start_time"], n["duration"]
         else:
             start, duration = n["start"], n["length"]
@@ -60,12 +66,20 @@ async def pull(items):
     tracks = {}
     for provider in dict.fromkeys(r.module for r in requests):
         group = [r for r in requests if r.module == provider]
-        calls = [{"tool": READERS[provider], "args": r.args} for r in group]
+        if any(r.selection and (provider != "ableton-plus" or r.args) for r in group):
+            raise ValueError("Selection requires ableton-plus and uses the current Detail clip")
+        calls = [
+            {"tool": "get_view" if r.selection else READERS[provider], "args": r.args}
+            for r in group
+        ]
         rows = await modules.batch(provider, calls, raw_notes=True)
         if any(row["error"] for row in rows):
             raise ValueError(f"{provider} note read failed")
         for r, row in zip(group, rows, strict=True):
-            tracks[r.name] = notes(provider, row["result"])
+            data = row["result"]
+            if r.selection:
+                data = ableton.focused_notes(data)
+            tracks[r.name] = notes(provider, data)
     bars = math.ceil(max(n[1] + n[2] for ns in tracks.values() for n in ns) / 4)
     return {
         "sections": {"Import": bars},

@@ -1,0 +1,2131 @@
+id	channel	category	source	key	mapped_profiles	queries
+gh:1424106785	gh	direct	Erraticer/errasynth	Erraticer/errasynth	erra	gh-1 gh-8 gh-15
+gh:1325479147	gh	adjacent	n1m21n/Infinite	n1m21n/Infinite		gh-1 gh-6 gh-8
+gh:1450395157	gh	direct	dev-universe/fender-studio-pro-mcp	dev-universe/fender-studio-pro-mcp	fender	gh-1 gh-6
+gh:1495289150	gh	direct	johannhartmann/cubase-mcp	johannhartmann/cubase-mcp	cubase	gh-1 gh-6
+gh:1339229451	gh	direct	miskibin/synkopa	miskibin/synkopa		gh-1 gh-6
+gh:1404057058	gh	direct	luolianst/tsov	luolianst/tsov	tsov	gh-1 gh-6
+gh:1240812394	gh	direct	fortunto2/superduper-dsp	fortunto2/superduper-dsp	superduper	gh-1 gh-3 gh-4 gh-8 gh-12
+gh:1357785427	gh	direct	xDarkzx/Audacity4-MCP	xDarkzx/Audacity4-MCP	audacity	gh-1
+gh:1432839320	gh	direct	muser-audio/muser	muser-audio/muser	muser	gh-1
+gh:1354296282	gh	direct	DebuNeko233/AI-Audio-Analyzer.vst3	DebuNeko233/AI-Audio-Analyzer.vst3	analyzer	gh-1 gh-2
+gh:1446913919	gh	adjacent	cyrillsemenov/headless-plugin-host	cyrillsemenov/headless-plugin-host	hph	gh-1 gh-2 gh-5 gh-6 gh-12
+gh:1435519317	gh	direct	nubgamerz/Oxide	nubgamerz/Oxide		gh-1 gh-6
+gh:1400622210	gh	direct	thegiantsnail/fm1-workbench-public	thegiantsnail/fm1-workbench-public	fm1-lab	gh-1
+gh:1158220070	gh	direct	joshuapointer/vst3-mcp	joshuapointer/vst3-mcp	vst3	gh-1 gh-2
+gh:1388622348	gh	direct	ryurikoneko/DAWLoop	ryurikoneko/DAWLoop		gh-1 gh-6 gh-26
+gh:1465663407	gh	irrelevant	QuestepUniverse53796/FL-25.-All-respocket-Plugins-DAW			gh-1 gh-6 gh-14 gh-26
+gh:1485890815	gh	direct	vacuum-collapse/supertracker	vacuum-collapse/supertracker		gh-1 gh-6
+gh:1089144541	gh	adjacent	itshellbound/juce-plugin-template	itshellbound/juce-plugin-template		gh-1
+gh:1362263384	gh	direct	momuandteasteam/aidaw	momuandteasteam/aidaw		gh-1 gh-6
+gh:1448024841	gh	direct	buntec/live-mcp	buntec/live-mcp	live-ear	gh-1 gh-13
+gh:1512801474	gh	direct	kitze/powerwave	kitze/powerwave	powerwave	gh-1
+gh:1407494651	gh	direct	Jest-Test-Team/DAW-Plugin-MCP	Jest-Test-Team/DAW-Plugin-MCP	daw-agent	gh-1 gh-6
+gh:1496025031	gh	direct	XDSK-Phase/cubase-mcp	XDSK-Phase/cubase-mcp	cubase-15	gh-1 gh-2 gh-6 gh-16 gh-23
+gh:1353115734	gh	direct	blackwell-systems/mcp-vst-sidechain	blackwell-systems/mcp-vst-sidechain	sidechain	gh-1 gh-2 gh-8
+gh:1514279618	gh	direct	luvdoping/studio-pro-mcp	luvdoping/studio-pro-mcp	studio-pro	gh-1 gh-6 gh-17
+gh:1424537757	gh	direct	luckyz-z/TStudio	luckyz-z/TStudio		gh-1 gh-6
+gh:1475785971	gh	direct	Link2theWorld/melorb-app	Link2theWorld/melorb-app		gh-1 gh-6
+gh:1517404499	gh	direct	Sezergumus/scythe-mcp	Sezergumus/scythe-mcp	scythe	gh-1 gh-6
+gh:1431263383	gh	direct	k0n1m4k1/KoniSynth	k0n1m4k1/KoniSynth	konisynth	gh-1 gh-6 gh-8
+gh:1349467862	gh	direct	danja/valis	danja/valis	valis	gh-1 gh-2
+gh:1506864387	gh	direct	nafianjaaay/ultimate-ableton-mcp	nafianjaaay/ultimate-ableton-mcp	live-rack	gh-1 gh-6 gh-13 gh-14
+gh:1465479457	gh	direct	LesToqz/zederia	LesToqz/zederia	zederia	gh-1 gh-8
+gh:1271889379	gh	adjacent	sgm-audio/apc-mcp	sgm-audio/apc-mcp	apc	gh-1 gh-3 gh-4 gh-12
+gh:1421501620	gh	direct	cristonj/VibeDAW	cristonj/VibeDAW		gh-1 gh-6 gh-17
+gh:1484120691	gh	direct	alge2402/OpenDAW	alge2402/OpenDAW		gh-1 gh-6
+gh:1499275385	gh	direct	gio-dev-bio/cubase-bridge	gio-dev-bio/cubase-bridge		gh-1
+gh:1493530493	gh	direct	justConf1ict/fl-studio-mcp-community	justConf1ict/fl-studio-mcp-community		gh-1
+gh:1404415272	gh	direct	gradetwo/yeban	gradetwo/yeban		gh-1 gh-6 gh-17
+gh:1490302447	gh	direct	Baccan-Audio/baccan-studio	Baccan-Audio/baccan-studio		gh-1 gh-6 gh-12
+gh:1499071756	gh	direct	LogicCuteGuy/bitwig-mcp	LogicCuteGuy/bitwig-mcp	bitwig	gh-1 gh-6 gh-14
+gh:1266254721	gh	direct	ALG-SIT/floatDAW	ALG-SIT/floatDAW		gh-1 gh-6 gh-12
+gh:1373850886	gh	direct	enkerewpo/plugshell	enkerewpo/plugshell	plugshell	gh-1 gh-3 gh-4
+gh:1496146097	gh	direct	Parumezatizu/piapro-v4x-mcp	Parumezatizu/piapro-v4x-mcp	piapro	gh-1 gh-2
+gh:1501604521	gh	direct	haidood/chroma-audio-mcp	haidood/chroma-audio-mcp	chroma	gh-1 gh-8
+gh:1421813370	gh	direct	kuanish-dev/sazDAW	kuanish-dev/sazDAW		gh-1 gh-6
+gh:1475937387	gh	adjacent	jakehukkanen/pluginchamber	jakehukkanen/pluginchamber		gh-1 gh-3 gh-4 gh-12
+gh:1428908411	gh	direct	quonic/dawkey	quonic/dawkey		gh-1 gh-6 gh-12 gh-27
+gh:1508156351	gh	direct	shimco/soundbed	shimco/soundbed	soundbed	gh-1
+gh:1241592015	gh	direct	MadeByAdi/pluginbridge	MadeByAdi/pluginbridge	pluginbridge	gh-1
+gh:1519838148	gh	self	skitse/VSTudio-MCPs	skitse/VSTudio-MCPs		gh-1 gh-2 gh-6 gh-7 gh-11 gh-13 gh-14 gh-17 gh-20 gh-21 gh-26
+gh:1313140250	gh	direct	Zacxxx/canwesynth	Zacxxx/canwesynth	canwesynth	gh-1 gh-8
+gh:1415918940	gh	direct	TheIcarusWings/pedaleira	TheIcarusWings/pedaleira	pedaleira	gh-1
+gh:1503110371	gh	direct	edukmx/vocal-synth	edukmx/vocal-synth	vocalsynth	gh-1 gh-8
+gh:1504573453	gh	direct	final-kk/humhum	final-kk/humhum		gh-1 gh-6
+gh:1469214697	gh	direct	nate-raubenheimer/sonic-portal	nate-raubenheimer/sonic-portal		gh-1 gh-6
+gh:1486151556	gh	direct	tt8iga/TBDA	tt8iga/TBDA		gh-1 gh-6 gh-21
+gh:1467294727	gh	direct	TrKeyboarder/tr-ai-daw	TrKeyboarder/tr-ai-daw		gh-1 gh-6
+gh:1461313969	gh	direct	radioman82/WaveBenchPro	radioman82/WaveBenchPro		gh-1 gh-6
+gh:1458519371	gh	direct	jxoesneon/silverwave	jxoesneon/silverwave	silverwave	gh-1 gh-6
+gh:1445833986	gh	direct	stevenmcsorley/noryn	stevenmcsorley/noryn	noryn	gh-1 gh-10
+gh:1515315478	gh	direct	xiaolizhezhiyu/rapsync-studio-community	xiaolizhezhiyu/rapsync-studio-community		gh-1 gh-6
+gh:1497339063	gh	direct	TLBtianhu/vst-view	TLBtianhu/vst-view	vst-view	gh-1 gh-2
+gh:1517961548	gh	direct	smeltersynth/smelter	smeltersynth/smelter	smelter	gh-1 gh-2 gh-8
+gh:1447886572	gh	direct	gextam/ableton-web	gextam/ableton-web		gh-1 gh-13
+gh:1512051469	gh	adjacent	fixstuff/FlowForge	fixstuff/FlowForge		gh-1 gh-8 gh-12
+gh:1479218036	gh	direct	hikaru1x7/reaper-api-bridge	hikaru1x7/reaper-api-bridge		gh-1 gh-6
+gh:1498017010	gh	direct	Vilenchik/ableton-dark-mcp	Vilenchik/ableton-dark-mcp		gh-1 gh-6 gh-13
+gh:1457934665	gh	direct	guyverphd/Synthient	guyverphd/Synthient		gh-1 gh-6
+gh:1422546902	gh	direct	DimosAndronoudis/GhostWrite	DimosAndronoudis/GhostWrite	ghostwrite	gh-1
+gh:1477366196	gh	adjacent	bitdepth-audio/bitdepth.audio	bitdepth-audio/bitdepth.audio		gh-1 gh-6 gh-12
+gh:1478179766	gh	direct	wong-aka-albert/motiflow	wong-aka-albert/motiflow		gh-1 gh-6
+gh:1442149352	gh	direct	h4ks-com/emerick	h4ks-com/emerick		gh-1 gh-6 gh-12
+gh:1429632880	gh	adjacent	lordillusions/sonora	lordillusions/sonora		gh-1 gh-6 gh-8 gh-17
+gh:1484291754	gh	direct	ottiwroteit/berry-plugin	ottiwroteit/berry-plugin	berry	gh-1
+gh:1434506723	gh	adjacent	cadeli/ordrumbox-v2-r	cadeli/ordrumbox-v2-r		gh-1 gh-2 gh-8
+gh:1249092804	gh	direct	DonutsDelivery/donutstudio	DonutsDelivery/donutstudio		gh-1 gh-6
+gh:1506571768	gh	direct	meierduo1/Meierduo-Tune	meierduo1/Meierduo-Tune	meierduo	gh-1
+gh:1454775855	gh	adjacent	Hikari-Tsai/plugin-analyzer	Hikari-Tsai/plugin-analyzer	analyzer-cli	gh-1 gh-3 gh-4
+gh:1462093508	gh	direct	dantejvar28/Klyntone	dantejvar28/Klyntone		gh-1 gh-6 gh-8
+gh:1476923488	gh	direct	ShahabSL/oktalith	ShahabSL/oktalith		gh-1 gh-6 gh-12
+gh:1508321518	gh	direct	proofstudio/proof-studio	proofstudio/proof-studio		gh-1 gh-6 gh-12
+gh:1439872503	gh	adjacent	sakan811/pantheon-suite	sakan811/pantheon-suite		gh-1 gh-6 gh-8
+gh:1442713746	gh	direct	Helge666/smooth-synth-operator	Helge666/smooth-synth-operator	sso-kiwi-3p sso-kiwisix sso-hawk-800	gh-1 gh-8 gh-23
+gh:1452130024	gh	direct	tanhtuscode/sfx-creator-tool	tanhtuscode/sfx-creator-tool		gh-1 gh-6
+gh:1511613314	gh	direct	Shiranuit/Kanade	Shiranuit/Kanade		gh-1 gh-2 gh-6 gh-8 gh-17
+gh:1493943852	gh	direct	Shuichi346/Techno-music-plugins	Shuichi346/Techno-music-plugins	acid-circuit	gh-1 gh-8 gh-26
+gh:1417324939	gh	direct	JavierBaal/four-hands-studio	JavierBaal/four-hands-studio		gh-1 gh-6 gh-17
+gh:1445957419	gh	irrelevant	Zovelik/QuickEdit			gh-1
+gh:1512682293	gh	adjacent	qtx-es/prodigee	qtx-es/prodigee		gh-1 gh-6 gh-8 gh-12
+gh:1435010281	gh	direct	bigclumsypanda/nodaw-app	bigclumsypanda/nodaw-app		gh-1 gh-6 gh-12
+gh:1487076794	gh	adjacent	8liam/featherdaw	8liam/featherdaw		gh-1 gh-6 gh-8 gh-12
+gh:1435699805	gh	adjacent	GNUbase/GNUbase	GNUbase/GNUbase		gh-1 gh-6 gh-12
+gh:1489457620	gh	adjacent	SnowCat6/radio-ker-o-sin	SnowCat6/radio-ker-o-sin		gh-1
+gh:1074965448	gh	direct	agrathwohl/carla-mcp-server	agrathwohl/carla-mcp-server	carla	gh-2 gh-3 gh-4 gh-5 gh-12
+gh:1358524702	gh	direct	MrDesjardins/audiorouter	MrDesjardins/audiorouter	audiorouter	gh-2
+gh:1468094645	gh	adjacent	Lswitch18/PitchNet-MCP	Lswitch18/PitchNet-MCP		gh-2
+gh:1464073656	gh	irrelevant	TestArshad/https-mcp.dev.azure.com-meijervsts			gh-2
+gh:1459059966	gh	direct	zapadiot/vstXpresets-mcp	zapadiot/vstXpresets-mcp	vst-presets	gh-2
+gh:1458169148	gh	direct	DylanCop/fl-studio-mcp	DylanCop/fl-studio-mcp	fl	gh-2
+gh:1494991636	gh	irrelevant	Antilopa1/vstat-mcp			gh-2
+gh:1192251705	gh	irrelevant	rharikrishnan84/vst-openproject-mcp			gh-2
+gh:1485877194	gh	irrelevant	viniciuscsouza/vstack			gh-2
+gh:1228693026	gh	direct	Tz-WIND/ATRI_AGENT	Tz-WIND/ATRI_AGENT		gh-2 gh-6
+gh:1519439930	gh	irrelevant	marcjazz/vstudio			gh-2
+gh:1496118370	gh	irrelevant	vstiago/vstiago			gh-2
+gh:1448347464	gh	direct	GPSstub/Cubase-MCP-for-claude	GPSstub/Cubase-MCP-for-claude		gh-2
+gh:1496118377	gh	irrelevant	vstiago/vstiago.github.io			gh-2
+gh:1333224509	gh	irrelevant	novolgit/vstok-agent-reviewer-sandbox			gh-2
+gh:1333224233	gh	irrelevant	novolgit/vstok-agent-plugins			gh-2
+gh:1332492973	gh	adjacent	Justinandjohnson/vst-installer-agent	Justinandjohnson/vst-installer-agent		gh-2 gh-3 gh-4
+gh:1225031977	gh	direct	Julalo/FLCreator	Julalo/FLCreator		gh-2
+gh:1252465968	gh	direct	enkerewpo/soniq	enkerewpo/soniq	soniq	gh-2 gh-6 gh-9 gh-13 gh-14 gh-18 gh-21
+gh:1447188317	gh	direct	WTdusk/GP-Bridge	WTdusk/GP-Bridge		gh-2 gh-16
+gh:1517316158	gh	direct	Lasty777/MasterLab	Lasty777/MasterLab		gh-2
+gh:1273520724	gh	direct	T-Rzeznik/reaper-composer	T-Rzeznik/reaper-composer		gh-2 gh-6
+gh:1457417788	gh	adjacent	AllegroMoltoV/audio-plugin-soko-kun	AllegroMoltoV/audio-plugin-soko-kun	soko	gh-2 gh-3 gh-4 gh-12
+gh:1502081702	gh	adjacent	dspmax/SurgeLab	dspmax/SurgeLab		gh-2
+gh:523492999	gh	irrelevant	Rokoman918/Rokoman918			gh-2
+gh:1421451697	gh	adjacent	Symbia-Labs/ruse	Symbia-Labs/ruse		gh-3 gh-4 gh-12
+gh:1376744016	gh	adjacent	AudiopodAI/audiopod-plugins	AudiopodAI/audiopod-plugins		gh-3 gh-4
+gh:1512799259	gh	adjacent	Cruz1122/agent-audio-plugins	Cruz1122/agent-audio-plugins		gh-3 gh-4
+gh:1272425596	gh	adjacent	Artists-in-DSP/amorph-for-agents	Artists-in-DSP/amorph-for-agents	amorph	gh-3 gh-4
+gh:1440381280	gh	adjacent	seabass223/StableSFX-Studio	seabass223/StableSFX-Studio		gh-3 gh-4
+gh:1490688303	gh	direct	asterix-sh/plugindyno	asterix-sh/plugindyno	plugindyno	gh-3 gh-4
+gh:1340202431	gh	irrelevant	anima-research/mcpl-cc-bridge			gh-5
+gh:1331612620	gh	irrelevant	mcpg-dev/mcpg-plugin-host			gh-5
+gh:1477060895	gh	irrelevant	hostedenv/plugin.hostedenv.com			gh-5
+gh:1286552329	gh	irrelevant	Astral-Agent/personhood-mcp			gh-5
+gh:1220839268	gh	irrelevant	jgwill/miadi-orchestration-kit			gh-5
+gh:1438340371	gh	irrelevant	ollav-app/ollav-mcp			gh-5
+gh:1323735456	gh	irrelevant	alpha-ai-labs/seoproai-mcp			gh-5
+gh:1421983669	gh	irrelevant	Zineps/cursor-plugin			gh-5
+gh:1217352956	gh	irrelevant	stefanobaghino/sublime-mcp			gh-5
+gh:1340676162	gh	irrelevant	memvara/grok-memvara			gh-5
+gh:1340676003	gh	irrelevant	memvara/codex-memvara			gh-5
+gh:1486055866	gh	irrelevant	everyai-com/boardandgo-plugin			gh-5
+gh:1340676085	gh	irrelevant	memvara/cursor-memvara			gh-5
+gh:1340676241	gh	irrelevant	memvara/vscode-memvara			gh-5
+gh:1419983228	gh	irrelevant	barneywohl/hugging-bay-plugin			gh-5
+gh:1463834233	gh	irrelevant	algorover/algorover-research-cursor			gh-5
+gh:1453845339	gh	irrelevant	mayarid/mayar-agent-plugin			gh-5
+gh:1404853108	gh	irrelevant	daocodotorg/daoco-plugin			gh-5
+gh:1278780930	gh	irrelevant	rubikc-company/rubikc-plugins			gh-5
+gh:1459926185	gh	irrelevant	andreasmyleus/ragokan-paseo-plugins			gh-5
+gh:1340664306	gh	irrelevant	memvara/claude-memvara			gh-5
+gh:1363769292	gh	irrelevant	savri-io/savri-plugin			gh-5
+gh:1335817576	gh	irrelevant	Imagine-That-Ai/openburnbar-cursor-plugin			gh-5
+gh:1515151376	gh	irrelevant	gmthis/barotrauma_mcp			gh-5
+gh:1423973583	gh	irrelevant	AceDataCloud/HappyHorseCodex			gh-5
+gh:1358200701	gh	irrelevant	schybo/marmunk-plugin			gh-5
+gh:1423973510	gh	irrelevant	AceDataCloud/SeedanceCodex			gh-5
+gh:1423594014	gh	adjacent	AceDataCloud/SunoCodex	AceDataCloud/SunoCodex		gh-5
+gh:1168149046	gh	irrelevant	orchestra-mcp/framework			gh-5
+gh:1423973649	gh	irrelevant	AceDataCloud/GPTImageCodex			gh-5
+gh:1423973727	gh	irrelevant	AceDataCloud/NanoBananaCodex			gh-5
+gh:1257018926	gh	irrelevant	vy-labs/canonical-mcp			gh-5
+gh:1432325761	gh	irrelevant	hnn22/lesgooo-grok-plugin			gh-5
+gh:1350295826	gh	irrelevant	lomiafrica/agent-plugin			gh-5
+gh:1352694397	gh	irrelevant	keystrokehq/keystroke-plugin			gh-5
+gh:1352488778	gh	irrelevant	mako-ai/mako-plugin			gh-5
+gh:1479736484	gh	irrelevant	9teams/claude-plugins			gh-5
+gh:1444212161	gh	irrelevant	badjilounes/sofia-cursor-plugin			gh-5
+gh:1240211379	gh	irrelevant	rashidazarang/webharness-public			gh-5
+gh:1431978846	gh	irrelevant	Sashank-Jaiswal/grawl-plugins			gh-5
+gh:1426988043	gh	irrelevant	poirotzheng/creohub			gh-5
+gh:1316120550	gh	irrelevant	appskyline/claude-plugin			gh-5
+gh:1419601535	gh	irrelevant	Super-Send/ranla-claude-plugin			gh-5
+gh:1302565932	gh	irrelevant	refusedguy/Harbor-Harness			gh-5
+gh:1377949879	gh	irrelevant	youetech/nova-room-plugin			gh-5
+gh:1421964644	gh	irrelevant	Dayalogs/dayalogs-plugin			gh-5
+gh:1253986244	gh	irrelevant	Particle-Academy/fancy-ui-plugin			gh-5
+gh:1380249835	gh	irrelevant	markbucky/bucky-plugin			gh-5
+gh:1458184084	gh	adjacent	ssalentin/kabelsalat	ssalentin/kabelsalat	kabelsalat	gh-5 gh-12
+gh:1470950697	gh	irrelevant	walkley/walkley-data-hermes-plugin			gh-5
+gh:1373463392	gh	irrelevant	luanAfons0/FirstMate			gh-5
+gh:1250805629	gh	irrelevant	Hei33enberg/mosADD-OS			gh-5
+gh:1466515781	gh	irrelevant	ludditenoti-maker/nameio-plugin			gh-5
+gh:1423858828	gh	irrelevant	soorgla/soorgla-plugin			gh-5
+gh:1507512170	gh	irrelevant	HongSon04/HarnessGo			gh-5
+gh:1490390460	gh	irrelevant	ihvou/subskills-plugin			gh-5
+gh:1296859341	gh	irrelevant	BlueWaterCorp/riskmodels-plugin			gh-5
+gh:1510986920	gh	irrelevant	Synter-Media-AI/synter-cline			gh-5
+gh:1378654206	gh	irrelevant	mellonis/flow-assist			gh-5
+gh:1519550268	gh	irrelevant	rock8-cloud/rock8cloud-plugin			gh-5
+gh:1494438157	gh	irrelevant	A-L-L-A-H/craft-zero			gh-5
+gh:1234790961	gh	irrelevant	lordmacu/nexo-rs-plugin-admin			gh-5
+gh:1440703827	gh	irrelevant	EinfachRuwen/memro-plugin			gh-5
+gh:951429064	gh	direct	ahujasid/ableton-mcp	ahujasid/ableton-mcp	ableton	gh-6 gh-13
+gh:1018622942	gh	direct	shiehn/total-reaper-mcp	shiehn/total-reaper-mcp	reaper	gh-6
+gh:1201314586	gh	direct	MongLong0214/logic-pro-mcp	MongLong0214/logic-pro-mcp	logic-bridge	gh-6
+gh:1159202394	gh	direct	koltyj/logic-pro-mcp	koltyj/logic-pro-mcp	logic-pro	gh-6
+gh:1212953179	gh	direct	xDarkzx/Reaper-MCP	xDarkzx/Reaper-MCP	reaper-plugins	gh-6 gh-17 gh-20 gh-21
+gh:1114543213	gh	direct	TwelveTake-Studios/reaper-mcp	TwelveTake-Studios/reaper-mcp	reaper-twelve	gh-6 gh-17 gh-21
+gh:1297571002	gh	direct	wstierhout/ableton-live-mcp	wstierhout/ableton-live-mcp	live-notation	gh-6 gh-13
+gh:1125853543	gh	direct	ptaczek/daw-mcp	ptaczek/daw-mcp		gh-6 gh-13
+gh:976725068	gh	direct	wegitor/reaper-reapy-mcp	wegitor/reaper-reapy-mcp		gh-6
+gh:1250009810	gh	direct	rosasynthesiz/flstudio-mcp	rosasynthesiz/flstudio-mcp	fl-mix	gh-6
+gh:1143513174	gh	direct	jpoindexter/ableton-mcp	jpoindexter/ableton-mcp		gh-6 gh-13
+gh:1503956344	gh	direct	DingoOz/helium-3d-composer-studio	DingoOz/helium-3d-composer-studio		gh-6
+gh:1187847970	gh	direct	mthines/reaper-mcp	mthines/reaper-mcp	reaper-mix	gh-6 gh-17
+gh:1391561990	gh	direct	NeanderthalMan/studio-one-mcp	NeanderthalMan/studio-one-mcp	studio-one	gh-6
+gh:1311645784	gh	direct	user1303836/kumi	user1303836/kumi		gh-6
+gh:1422996048	gh	direct	heshengtao/ai-daw	heshengtao/ai-daw		gh-6
+gh:1346544228	gh	direct	BanneBanning/logician-mcp	BanneBanning/logician-mcp	logician	gh-6
+gh:954602402	gh	direct	pyroqbit/ardour-mcp	pyroqbit/ardour-mcp		gh-6
+gh:1327057331	gh	direct	pajdarova/FenderStudioProMCP	pajdarova/FenderStudioProMCP		gh-6
+gh:1222788897	gh	direct	fadelabs/phantom	fadelabs/phantom	phantom	gh-6
+gh:1256742259	gh	irrelevant	kwakseongjae/dawn-cut			gh-6
+gh:1226118023	gh	direct	jarmstrong158/waveform-MCP	jarmstrong158/waveform-MCP	waveform	gh-6 gh-17
+gh:1477828057	gh	direct	8cheh/dsh-medit	8cheh/dsh-medit		gh-6 gh-26
+gh:1364346312	gh	direct	valentijnh/livebridge-ableton-mcp	valentijnh/livebridge-ableton-mcp	livebridge	gh-6 gh-13 gh-14 gh-17
+gh:1136451573	gh	adjacent	Conceptual-Machines/magda-core	Conceptual-Machines/magda-core		gh-6 gh-21
+gh:1261908097	gh	direct	yokadeeds-dev/yoka-cubase-mcp	yokadeeds-dev/yoka-cubase-mcp	cubase-mcu	gh-6
+gh:1271567250	gh	direct	wretcher207/reaper-daemon	wretcher207/reaper-daemon		gh-6
+gh:1093241392	gh	irrelevant	samvas-codes/dawshund_mcp			gh-6
+gh:1409452345	gh	direct	rosasynthesiz/logic-pro-mcp	rosasynthesiz/logic-pro-mcp		gh-6
+gh:1222125132	gh	adjacent	glincker/ableton-skills	glincker/ableton-skills		gh-6 gh-13
+gh:1331374720	gh	direct	synopsys0/postfader-fl-studio-mcp	synopsys0/postfader-fl-studio-mcp	postfader	gh-6
+gh:994304163	gh	direct	Aavishkar-Kolte/reaper-daw-mcp-server	Aavishkar-Kolte/reaper-daw-mcp-server		gh-6
+gh:1109741345	gh	adjacent	s2d01/daw-midi-generator-mcp	s2d01/daw-midi-generator-mcp		gh-6
+gh:1420384855	gh	direct	BANANASJIM/bitwig-agent	BANANASJIM/bitwig-agent		gh-6
+gh:1262397371	gh	direct	samarthmahendraneu/cadence-live	samarthmahendraneu/cadence-live		gh-6 gh-13
+gh:1463096809	gh	direct	shvaykovski/reaper-daw-mcp-server	shvaykovski/reaper-daw-mcp-server		gh-6
+gh:1143283601	gh	direct	wastee/REAPER-MCP-Skills-Example	wastee/REAPER-MCP-Skills-Example		gh-6
+gh:1183796109	gh	direct	dreamrec/LivePilot	dreamrec/LivePilot		gh-6 gh-13
+gh:1257675919	gh	direct	Axyom/openwig	Axyom/openwig		gh-6
+gh:1427599793	gh	direct	juancruzmunozalbelo/oxide-studio	juancruzmunozalbelo/oxide-studio		gh-6
+gh:1382305538	gh	direct	BerkantACUN/bandlab-mcp	BerkantACUN/bandlab-mcp	bandlab	gh-6 gh-17
+gh:1268158232	gh	direct	hrubiian/daw-ai	hrubiian/daw-ai		gh-6
+gh:1292424254	gh	direct	zhanghuisen/ReaperAI	zhanghuisen/ReaperAI		gh-6
+gh:1239824875	gh	irrelevant	MillenniumDawn/millennium-dawn-mcp			gh-6
+gh:1507444010	gh	adjacent	Vanuan/awesome-bitwig-mcp	Vanuan/awesome-bitwig-mcp		gh-6
+gh:1471434387	gh	direct	Tayhirro/fl-native-bridge	Tayhirro/fl-native-bridge		gh-6
+gh:1424496550	gh	direct	iltempe/openband	iltempe/openband		gh-6 gh-8 gh-26
+gh:985418283	gh	adjacent	PradeepaRW/project-nova	PradeepaRW/project-nova		gh-6
+gh:1497548825	gh	direct	Tobias2888/syntra	Tobias2888/syntra		gh-6
+gh:1332444747	gh	direct	knobo/aura-daw	knobo/aura-daw	aura	gh-6
+gh:1424266609	gh	direct	Open-Cosmic-Software/nyxmix	Open-Cosmic-Software/nyxmix		gh-6
+gh:1056321871	gh	direct	inin-zou/OpenDAW_MCP	inin-zou/OpenDAW_MCP		gh-6
+gh:1037555831	gh	direct	sandraschi/osc-mcp	sandraschi/osc-mcp		gh-6 gh-13
+gh:1389424110	gh	direct	newsbubbles/ismail	newsbubbles/ismail		gh-6 gh-8
+gh:1323021371	gh	direct	flujo-app/mcp-audio-studio-mcpapp	flujo-app/mcp-audio-studio-mcpapp		gh-6
+gh:1441769306	gh	direct	Rtur2003/FL-MCP	Rtur2003/FL-MCP	fl-mcp	gh-6
+gh:1257609811	gh	direct	OthmanAdi/loophole	OthmanAdi/loophole		gh-6 gh-13
+gh:1350108308	gh	direct	muhwagwa0112/cubase-complete-mcp	muhwagwa0112/cubase-complete-mcp		gh-6
+gh:1194716054	gh	direct	gpulga/ableton-dj-mcp	gpulga/ableton-dj-mcp		gh-6 gh-13 gh-18 gh-21
+gh:1267975062	gh	direct	AnqiPinku/reaper-mcp-v2	AnqiPinku/reaper-mcp-v2		gh-6
+gh:1463992637	gh	direct	cedrati/ableton-studio-mcp	cedrati/ableton-studio-mcp	live-studio	gh-6 gh-8 gh-13 gh-17 gh-21
+gh:1273472282	gh	direct	T-Rzeznik/reaper-mcp	T-Rzeznik/reaper-mcp	reaper-fx	gh-6
+gh:1456892908	gh	direct	impalah/trackwright	impalah/trackwright	cubase-tw	gh-6
+gh:1188345251	gh	direct	manueltarouca/fl-studio-web-daw	manueltarouca/fl-studio-web-daw		gh-6
+gh:1214182458	gh	direct	simply-audio/droplets	simply-audio/droplets	droplets	gh-6
+gh:1465220780	gh	direct	zmk5566/shallowgroove	zmk5566/shallowgroove		gh-6
+gh:1449716987	gh	irrelevant	LF-Labs-Inc/dawnmere			gh-6
+gh:1469903933	gh	direct	ramigb/ramiwebdaw	ramigb/ramiwebdaw		gh-6 gh-8
+gh:1295801794	gh	direct	Realynx/FL-Automation	Realynx/FL-Automation		gh-6
+gh:1482359016	gh	irrelevant	khattabhunter/dawn-of-war-iv-mcp			gh-6
+gh:1477682983	gh	direct	gabrielezed/kj-daw	gabrielezed/kj-daw		gh-6 gh-21
+gh:1484855532	gh	direct	JorikChase/3daw	JorikChase/3daw		gh-6
+gh:1336713840	gh	direct	remymazmanian/bitwig-control-deck	remymazmanian/bitwig-control-deck		gh-6
+gh:1321525483	gh	direct	HighVoltSound/ableton-auto-mix-mcp	HighVoltSound/ableton-auto-mix-mcp		gh-6 gh-13 gh-17
+gh:1465082168	gh	irrelevant	DawnlightLabs/dawnroom			gh-6
+gh:1297960428	gh	direct	sadoway7/flaik	sadoway7/flaik		gh-6
+gh:1437654935	gh	direct	nixblick/daw.woa	nixblick/daw.woa		gh-6
+gh:1511562616	gh	direct	romamuravey/AgentDAW	romamuravey/AgentDAW		gh-6
+gh:1351558047	gh	irrelevant	vi488234hd92/DawarichMCP			gh-6
+gh:1481575356	gh	adjacent	musbabaff/voxloom	musbabaff/voxloom		gh-6
+gh:1450416351	gh	adjacent	Xcodeeee/WeaveMusicMCP	Xcodeeee/WeaveMusicMCP		gh-6
+gh:1319067055	gh	irrelevant	dawnmcp/DawnMCP-1			gh-6
+gh:1440975445	gh	direct	marconardelli/ondina-daw	marconardelli/ondina-daw		gh-6
+gh:1239946634	gh	direct	dawhubapp/flstudio-mcp	dawhubapp/flstudio-mcp	fl-files	gh-6
+gh:1263599727	gh	direct	Pantani/ableton-mind	Pantani/ableton-mind	live-mind	gh-6 gh-13
+gh:1373367518	gh	adjacent	danja/jiggy	danja/jiggy		gh-6 gh-26
+gh:1201965143	gh	adjacent	rytho-ai/audiorective	rytho-ai/audiorective		gh-6 gh-8
+gh:1512993029	gh	adjacent	hunnerchristian4-rgb/daw-mcps	hunnerchristian4-rgb/daw-mcps		gh-6
+gh:1398247600	gh	direct	Make-Tech-ptyltd/mcp-daw	Make-Tech-ptyltd/mcp-daw		gh-6 gh-17
+gh:1160525240	gh	direct	gsburmaster/cleaper	gsburmaster/cleaper		gh-6
+gh:1432333237	gh	direct	HappyMonkeyAI/mcp-daw	HappyMonkeyAI/mcp-daw		gh-6
+gh:1498892902	gh	direct	lambdawalker/daw.mcp	lambdawalker/daw.mcp		gh-6
+gh:1514221939	gh	irrelevant	joseluisgs/mcp-daw			gh-6
+gh:1232134939	gh	direct	ruud0/daw-mcp	ruud0/daw-mcp		gh-6 gh-13
+gh:1517462191	gh	direct	JimmyLu69/WIRELUDE	JimmyLu69/WIRELUDE		gh-6
+gh:1494962132	gh	adjacent	Labsubs/DAWning	Labsubs/DAWning		gh-6 gh-8
+gh:1487326833	gh	direct	vovaflame/lofidaw-mcp	vovaflame/lofidaw-mcp		gh-6
+gh:1231640361	gh	irrelevant	itk-dev/mcp-dawa			gh-6
+gh:1469332257	gh	irrelevant	beecho01/dawarich-mcp			gh-6
+gh:1326424027	gh	irrelevant	xstb/dawarich-mcp			gh-6
+gh:1276125988	gh	irrelevant	dawgswarm/dawg-mcp			gh-6
+gh:1291481780	gh	irrelevant	SebastianWild/dawarich-mcp			gh-6
+gh:1518745880	gh	adjacent	dawgy-studio/dawgy-mcp	dawgy-studio/dawgy-mcp		gh-6
+gh:1221180876	gh	irrelevant	WillScott73/dawarich-mcp			gh-6
+gh:1001931756	gh	uncertain	lsliangshan/mcp-dawnia	lsliangshan/mcp-dawnia		gh-6
+gh:1282073648	gh	direct	philtzjp/live-connector	philtzjp/live-connector		gh-6 gh-13
+gh:1440659176	gh	direct	fordee/Ongaku	fordee/Ongaku		gh-6
+gh:1506478410	gh	direct	Fomosat-1/mixcraft-daw-mcp	Fomosat-1/mixcraft-daw-mcp		gh-6
+gh:1456687332	gh	adjacent	gabguerin/openenv-daw	gabguerin/openenv-daw		gh-6
+gh:1486127340	gh	direct	crumrine/ripx-mcp	crumrine/ripx-mcp		gh-6
+gh:1032722714	gh	direct	sandraschi/reaper-mcp	sandraschi/reaper-mcp		gh-6
+gh:1452691874	gh	direct	reeldemo/reeldemo-daw	reeldemo/reeldemo-daw		gh-6
+gh:1307985211	gh	irrelevant	3DawnRH/3dawn-mcp			gh-6
+gh:1449362147	gh	direct	ShokouP/daw-mcp-server	ShokouP/daw-mcp-server		gh-6 gh-7
+gh:1306352375	gh	irrelevant	toof-jp/dawarich-mcp-server			gh-6
+gh:1507456407	gh	adjacent	Vanuan/daw-mcp-specification	Vanuan/daw-mcp-specification		gh-6
+gh:1382792523	gh	direct	cavi-ai/ableton-mcp	cavi-ai/ableton-mcp	cavi	gh-6 gh-13
+gh:1496543022	gh	irrelevant	Umar-Raza/dawateislami-library-mcp			gh-6
+gh:1386813316	gh	direct	CerebroCanibalus/daw-heretic-mcp	CerebroCanibalus/daw-heretic-mcp		gh-6
+gh:1250020714	gh	irrelevant	gyebi/dawuro-ghananews-mcp			gh-6
+gh:1375455259	gh	irrelevant	dawillygene/dawillygene-laravel-mcp			gh-6
+gh:1408981789	gh	direct	LuigiElleBalotta/jad-daw	LuigiElleBalotta/jad-daw		gh-6
+gh:1483101421	gh	direct	ArritosRecords/nucleus-blast	ArritosRecords/nucleus-blast		gh-6
+gh:1512496388	gh	direct	elarmuzik1993/Lynx-Share-Daw-mcp	elarmuzik1993/Lynx-Share-Daw-mcp		gh-6 gh-17
+gh:1393492878	gh	irrelevant	hamidali1200898-lgtm/dawat-e-islami-mcp			gh-6
+gh:1296694137	gh	direct	vecnode/dawmcp	vecnode/dawmcp		gh-6
+gh:1102572108	gh	direct	yeeking/reaper-mcp-server	yeeking/reaper-mcp-server		gh-6
+gh:1192427758	gh	adjacent	Gleinkaa/td-mcp	Gleinkaa/td-mcp		gh-6
+gh:1363560100	gh	direct	newmattock/ComposerBench	newmattock/ComposerBench	magda	gh-6 gh-21
+gh:951144957	gh	irrelevant	gly0515/liujiaqi-dawang			gh-6
+gh:1477667215	gh	irrelevant	MoniVibe/Dawn-of-war-4-mcp			gh-6
+gh:1368378346	gh	direct	coder-crypt0/dawwny	coder-crypt0/dawwny		gh-6
+gh:1398488170	gh	irrelevant	PG-Refactor/Design-Dawn			gh-6
+gh:1203707508	gh	direct	aday1/The-DAW-Horsemen-of-the-apocalypse-MCP-survival-Pack	aday1/The-DAW-Horsemen-of-the-apocalypse-MCP-survival-Pack		gh-6
+gh:1476552042	gh	irrelevant	JavierCastroLopez/ejercicioMCP-DAIA-2DAW-JCL			gh-6
+gh:1413505275	gh	direct	McChaffee/beast-studio	McChaffee/beast-studio		gh-6
+gh:1489096368	gh	direct	Joliwood/agentic_daw	Joliwood/agentic_daw		gh-6
+gh:1467989623	gh	direct	OliHarding/reaper-mcp	OliHarding/reaper-mcp		gh-6
+gh:1442461352	gh	direct	calvinw/LemonStudioMCP	calvinw/LemonStudioMCP		gh-6
+gh:1146601599	gh	irrelevant	umarali/shopify-dawn-workflow			gh-6
+gh:1431157431	gh	direct	CursedWay-Audio/reaper-mcp-rs	CursedWay-Audio/reaper-mcp-rs		gh-6
+gh:1444867477	gh	fork	Clebmb/daw-test			gh-6
+gh:1238175682	gh	direct	hasanbadem1578-design/reaper-live-system	hasanbadem1578-design/reaper-live-system		gh-6
+gh:1494884070	gh	direct	hiro5791/TekutekuDaw	hiro5791/TekutekuDaw		gh-6
+gh:1253417226	gh	adjacent	JonoGitty/claude-composer-reaper	JonoGitty/claude-composer-reaper		gh-6
+gh:1267888421	gh	adjacent	AnqiPinku/reaper-producer-skill	AnqiPinku/reaper-producer-skill		gh-6 gh-21
+gh:1509502419	gh	direct	Noirmiles/FL-Studio-MCP-Tool	Noirmiles/FL-Studio-MCP-Tool		gh-6
+gh:1457751579	gh	direct	hackpro8000/headless-daw	hackpro8000/headless-daw		gh-6 gh-26
+gh:1504687213	gh	direct	felipemmax/MaxDaw	felipemmax/MaxDaw		gh-6
+gh:1507063631	gh	direct	archydre/agent-daw	archydre/agent-daw		gh-6
+gh:1416309944	gh	direct	ALX-CODE/SyncFL-MCP	ALX-CODE/SyncFL-MCP	syncfl	gh-6
+gh:1363232454	gh	direct	Spartan-Game-Studios/reaper-mcp-mac	Spartan-Game-Studios/reaper-mcp-mac		gh-6
+gh:1488381097	gh	direct	groovaloo/reaper-agent	groovaloo/reaper-agent		gh-6
+gh:1498327496	gh	direct	JAGUARAVI/dawgify	JAGUARAVI/dawgify		gh-6
+gh:1215124250	gh	adjacent	eduardoddddddd/music21-mcp	eduardoddddddd/music21-mcp		gh-6
+gh:1325936921	gh	direct	Fasping/livebrain-ableton-mcp	Fasping/livebrain-ableton-mcp		gh-6 gh-13 gh-21
+gh:1415432836	gh	direct	oziomaugochukwu78-ux/Meridian	oziomaugochukwu78-ux/Meridian		gh-6
+gh:1412649053	gh	direct	nickcapron/creaper	nickcapron/creaper		gh-6
+gh:1467381797	gh	adjacent	ljrseals-dev/DawChecker_Security	ljrseals-dev/DawChecker_Security		gh-6
+gh:1513152920	gh	adjacent	BumpIntoPresent/awesome-music-mcp	BumpIntoPresent/awesome-music-mcp		gh-6
+gh:1468489372	gh	direct	meloduo/meloduo-agent	meloduo/meloduo-agent		gh-6
+gh:1494733970	gh	direct	Avishai-Tsabari/audio-daw-ai-control	Avishai-Tsabari/audio-daw-ai-control		gh-6
+gh:1393600096	gh	direct	whybothercoding/ableton-mcp-server	whybothercoding/ableton-mcp-server		gh-6 gh-13
+gh:1412097444	gh	adjacent	attep/chordsmith-mcp	attep/chordsmith-mcp		gh-6
+gh:1517708895	gh	adjacent	Swight5/EarDAW	Swight5/EarDAW		gh-6
+gh:1466379644	gh	direct	zkyron-de/agent-bridge-for-bitwig	zkyron-de/agent-bridge-for-bitwig	bitwig-agent	gh-6
+gh:1359526024	gh	adjacent	kajisho5/astra-daw-guard	kajisho5/astra-daw-guard		gh-6
+gh:1324329134	gh	direct	rizesky/reaper-linux-mcp	rizesky/reaper-linux-mcp		gh-6
+gh:1504818115	gh	direct	secwork-hub/opendaw-mcp	secwork-hub/opendaw-mcp		gh-6
+gh:1483885181	gh	irrelevant	Billyye4/dawn-trader			gh-6
+gh:1494939241	gh	direct	lixvanran/daw-copilot	lixvanran/daw-copilot		gh-6
+gh:1236119707	gh	direct	hacchuwaa/Ableton-MCP-Server	hacchuwaa/Ableton-MCP-Server		gh-6 gh-13
+gh:1354957201	gh	direct	x7-u/cakewalk-next-mcp	x7-u/cakewalk-next-mcp	cakewalk	gh-6
+gh:1475781916	gh	direct	ScFamicom/suno-studio-mcp	ScFamicom/suno-studio-mcp		gh-6
+gh:1492314356	gh	direct	lamxjason/jx-studios-mcp	lamxjason/jx-studios-mcp		gh-6
+gh:1310424666	gh	irrelevant	D10100111001/dawat-plugin			gh-6
+gh:1255534151	gh	direct	kalashnikxvxiii/fl-studio-claude-mcp	kalashnikxvxiii/fl-studio-claude-mcp		gh-6
+gh:1469438029	gh	direct	thegdsks/composer-ai-daw	thegdsks/composer-ai-daw		gh-6
+gh:1403175151	gh	direct	vidux/GreanTeaDawy	vidux/GreanTeaDawy		gh-6
+gh:1512551892	gh	direct	remygui/nuendo-mcp	remygui/nuendo-mcp		gh-6
+gh:1462014286	gh	adjacent	blaze-apps/monody-mcp	blaze-apps/monody-mcp		gh-6 gh-9
+gh:1457288691	gh	irrelevant	HissingSpider/DeerDawn			gh-6
+gh:1474818304	gh	fork	drtranceypants/hypnomix-daw			gh-6
+gh:1455686335	gh	direct	akamstsu/Soon-Link-Pro	akamstsu/Soon-Link-Pro	soon-link	gh-6
+gh:1320644731	gh	direct	LeoLisena/pampa-pilot	LeoLisena/pampa-pilot		gh-6 gh-18 gh-21
+gh:1488768143	gh	direct	bsw0610/daw-agent-kit	bsw0610/daw-agent-kit		gh-6
+gh:1452274378	gh	irrelevant	LF-Labs-Inc/dawnmere-engine			gh-6
+gh:1231489540	gh	direct	fadnavismehul/abletonian	fadnavismehul/abletonian		gh-6 gh-13
+gh:1429034772	gh	fork	zorroukk/fls-pilot			gh-6
+gh:1515194451	gh	direct	greedychipmunk/lmms-mcp	greedychipmunk/lmms-mcp		gh-6 gh-8
+gh:1382644866	gh	adjacent	doseedo/skills	doseedo/skills		gh-6
+gh:1440759332	gh	direct	Uri-Rosen/livesession-mcp	Uri-Rosen/livesession-mcp		gh-6 gh-13
+gh:1518047732	gh	direct	Rayul0325/adaw	Rayul0325/adaw		gh-6
+gh:1285046155	gh	adjacent	AnqiPinku/music-perception-mcp	AnqiPinku/music-perception-mcp		gh-6
+gh:1248630200	gh	direct	ringo380/ableton-mcp-max	ringo380/ableton-mcp-max		gh-6 gh-13
+gh:1449348363	gh	direct	ProjectFlowmar/project5pi-midi-for-claude	ProjectFlowmar/project5pi-midi-for-claude		gh-6
+gh:1464632012	gh	direct	RiffMachine/dawai	RiffMachine/dawai		gh-6
+gh:1275782936	gh	adjacent	ope-olatunji/audio-mastering-mcp	ope-olatunji/audio-mastering-mcp		gh-6
+gh:1149258768	gh	direct	josefigueredo/ableton-mcp	josefigueredo/ableton-mcp		gh-6 gh-13 gh-21
+gh:1445765369	gh	adjacent	Maximus657/ableton-skin-lab	Maximus657/ableton-skin-lab		gh-6 gh-13
+gh:1445640769	gh	direct	brontosauri/brontosound-backline	brontosauri/brontosound-backline		gh-6
+gh:1136459191	gh	adjacent	PlumbMonkey/local-ai-agent	PlumbMonkey/local-ai-agent		gh-6
+gh:1465567152	gh	direct	Uncheese1Unko/rust-studio	Uncheese1Unko/rust-studio		gh-6
+gh:1433250289	gh	adjacent	wassertim/tonpult-skills	wassertim/tonpult-skills		gh-6
+gh:1506977429	gh	irrelevant	m7mdra/dawr			gh-6
+gh:1419139973	gh	direct	jhonsu01/soundcraft-mcp-server	jhonsu01/soundcraft-mcp-server		gh-6
+gh:1482433144	gh	direct	Pabsetchak/fl-studio-mcp	Pabsetchak/fl-studio-mcp		gh-6
+gh:1458550544	gh	adjacent	tuttidaw/tutticode	tuttidaw/tutticode		gh-6 gh-26
+gh:1478623612	gh	direct	thehamsti/faderrelay	thehamsti/faderrelay		gh-6
+gh:1486956171	gh	adjacent	Rouzzf/LumaForge	Rouzzf/LumaForge		gh-6
+gh:1499298871	gh	adjacent	gyopiazza/aeai	gyopiazza/aeai		gh-6 gh-26
+gh:1493935526	gh	irrelevant	SasoGH/DAWXE.Releases			gh-6
+gh:1265638833	gh	direct	Yurii201811/DeadCat	Yurii201811/DeadCat		gh-6
+gh:1467389326	gh	direct	altfabiozanchetta-cpu/essenza-base	altfabiozanchetta-cpu/essenza-base		gh-6
+gh:1393837169	gh	direct	nodemode-dev/formwav	nodemode-dev/formwav		gh-6 gh-17
+gh:1451989634	gh	direct	smouj/cocoloop	smouj/cocoloop		gh-6
+gh:1493527408	gh	adjacent	balacccpbule-ux/cakewalk-sonar-mcp-toolkit	balacccpbule-ux/cakewalk-sonar-mcp-toolkit		gh-6
+gh:1476333145	gh	direct	emirgms-creator/flstudio-agent-mcp	emirgms-creator/flstudio-agent-mcp		gh-6
+gh:1449247693	gh	direct	LOLXD-hub/music-studio	LOLXD-hub/music-studio		gh-6 gh-17
+gh:1498529331	gh	direct	kylerharris730-source/music-maker	kylerharris730-source/music-maker		gh-6
+gh:1507881503	gh	direct	wblazer/cadence	wblazer/cadence		gh-6
+gh:1512848503	gh	direct	dongyoun/hyperseven-studio-mcp	dongyoun/hyperseven-studio-mcp		gh-6 gh-26
+gh:1424514693	gh	irrelevant	nawka12/agentloops			gh-6
+gh:1177169524	gh	direct	Roska-x/FL-STUDIO-MCP	Roska-x/FL-STUDIO-MCP		gh-6
+gh:1514901931	gh	adjacent	Apothic-AI/honeydew-skill	Apothic-AI/honeydew-skill		gh-6
+gh:1441587166	gh	direct	Alexshl/rovox	Alexshl/rovox		gh-6
+gh:1420771350	gh	direct	CristianMoresi/DSParkStudio	CristianMoresi/DSParkStudio		gh-6 gh-8 gh-17 gh-18
+gh:1453182092	gh	direct	Pawnd180/Vireo	Pawnd180/Vireo		gh-6
+gh:1400806089	gh	adjacent	blaze-apps/monody-releases	blaze-apps/monody-releases		gh-6
+gh:1184256201	gh	direct	peterkolbe/ableton-for-ai	peterkolbe/ableton-for-ai		gh-6
+gh:1409865961	gh	direct	eidos-agi/harmonia	eidos-agi/harmonia		gh-6
+gh:1376912925	gh	direct	defoAI/mcp-ableton-music-maker	defoAI/mcp-ableton-music-maker		gh-6 gh-13 gh-17
+gh:1449895333	gh	adjacent	xt-ml/shadow-claw-daw	xt-ml/shadow-claw-daw		gh-6
+gh:1428639691	gh	fork	kovtun-oleksii/ableton-producer-mcp			gh-6 gh-13
+gh:1458071459	gh	direct	CristianAntVal85/Reaper-Copilot	CristianAntVal85/Reaper-Copilot		gh-6
+gh:1477414342	gh	adjacent	Mindhikers/mindhikers-music-director	Mindhikers/mindhikers-music-director		gh-6
+gh:1262489871	gh	direct	mal0ware/Orpheus	mal0ware/Orpheus		gh-6
+gh:1282972547	gh	direct	undistracted2cha/cadence	undistracted2cha/cadence		gh-6
+gh:1216097556	gh	direct	Griffisaurus/serenade	Griffisaurus/serenade		gh-6
+gh:1476285918	gh	direct	shogo-yanuma/sdfx-music-maker	shogo-yanuma/sdfx-music-maker		gh-6
+gh:1475818791	gh	adjacent	Adri-7/reaper-assistant	Adri-7/reaper-assistant		gh-6
+gh:1512406598	gh	direct	nikolaus018/Composr	nikolaus018/Composr		gh-6
+gh:1488170762	gh	direct	jurusmonyetngemil-bit/audicee	jurusmonyetngemil-bit/audicee		gh-6
+gh:1472538763	gh	direct	xoxoFaith1993/claude-fl-studio-bridge	xoxoFaith1993/claude-fl-studio-bridge		gh-6
+gh:1472854212	gh	direct	metiutek/editormusic-ai	metiutek/editormusic-ai		gh-6 gh-8 gh-17
+gh:1504453790	gh	adjacent	abradburne/moonmix	abradburne/moonmix		gh-6
+gh:1502449463	gh	direct	umair13adil/booth_ai_song_creator	umair13adil/booth_ai_song_creator		gh-6
+gh:1475294500	gh	adjacent	eleMusicLabs/elemusic-studio-mcp	eleMusicLabs/elemusic-studio-mcp		gh-6
+gh:1279097062	gh	adjacent	Filelaunchingpad916/audio-studio-mcp	Filelaunchingpad916/audio-studio-mcp		gh-6
+gh:1504419208	gh	direct	WONHEEJANG/auditory-link	WONHEEJANG/auditory-link		gh-6
+gh:1466972305	gh	direct	ColdSimens78/l2t-copilot	ColdSimens78/l2t-copilot		gh-6
+gh:1312415897	gh	direct	bogard1/reamcp	bogard1/reamcp		gh-6
+gh:1417785714	gh	direct	sprkl/faulk	sprkl/faulk		gh-6
+gh:1290042372	gh	direct	CryptoJones/FL-Studio-MCP-Server	CryptoJones/FL-Studio-MCP-Server		gh-6
+gh:1135096820	gh	direct	rankinbc/AbletonAIAnalysis	rankinbc/AbletonAIAnalysis		gh-6 gh-13
+gh:1503921601	gh	direct	Calli-mathieu/sillon	Calli-mathieu/sillon		gh-6
+gh:1504024700	gh	direct	makongno733/Harmonia	makongno733/Harmonia		gh-6 gh-8
+gh:1484622575	gh	direct	AxelBeary/aimusic-studio	AxelBeary/aimusic-studio		gh-6
+gh:1203332110	gh	adjacent	reaclaw/reaclaw	reaclaw/reaclaw		gh-6
+gh:1462096596	gh	direct	dadavibe/dada-vibe-connector	dadavibe/dada-vibe-connector	dada-vibe	gh-6 gh-13
+gh:1449319676	gh	direct	Sovereign-Music-Lab/SovaFlow	Sovereign-Music-Lab/SovaFlow		gh-6 gh-21
+gh:1463339376	gh	direct	Felpes-Freitas/music-labs	Felpes-Freitas/music-labs		gh-6
+gh:1502676334	gh	direct	adam-classic/mcp-server-for-fl-studio	adam-classic/mcp-server-for-fl-studio		gh-6
+gh:1508923064	gh	direct	pabloagrafojo-dev/pianoman	pabloagrafojo-dev/pianoman		gh-6
+gh:1479120324	gh	direct	joyce5438/HelioVox	joyce5438/HelioVox		gh-6
+gh:1472499581	gh	direct	gitRasheed/kleos	gitRasheed/kleos		gh-6
+gh:1500909072	gh	direct	davetorbeck/ostinato	davetorbeck/ostinato		gh-6
+gh:1512504272	gh	direct	dededededededa/BarHandoff	dededededededa/BarHandoff		gh-6
+gh:1480926363	gh	direct	Minebot17/agent-music	Minebot17/agent-music		gh-6 gh-8 gh-17
+gh:1508379442	gh	direct	tubo233/Barline	tubo233/Barline		gh-6
+gh:1487573914	gh	direct	ALEVOLDON/reason-dub-controller	ALEVOLDON/reason-dub-controller		gh-6
+gh:1471220825	gh	direct	Aurtrack/Aurtrack	Aurtrack/Aurtrack		gh-6 gh-8 gh-12
+gh:1326595920	gh	direct	kroq86/fastmix-ai	kroq86/fastmix-ai		gh-6
+gh:1474424377	gh	direct	Leif-Rydenfalk/harmony	Leif-Rydenfalk/harmony		gh-6 gh-17
+gh:1512825833	gh	direct	dongyoun/hyperseven-studio	dongyoun/hyperseven-studio		gh-6 gh-18 gh-21
+gh:1405371129	gh	direct	CytrexSGR/cypher-dj	CytrexSGR/cypher-dj		gh-6 gh-10 gh-17
+gh:1410194113	gh	adjacent	Catharacta/powershell-music-maker	Catharacta/powershell-music-maker		gh-6
+gh:1506252710	gh	direct	jayzone80/AMDL-Studio	jayzone80/AMDL-Studio		gh-6
+gh:1468979880	gh	irrelevant	Dibaledesma/winematch			gh-6
+gh:1511505253	gh	direct	KrasimirKralev/krasibeats	KrasimirKralev/krasibeats		gh-6 gh-17
+gh:1244098656	gh	direct	RicaLongoBr/mosaic-live-vibe-coding	RicaLongoBr/mosaic-live-vibe-coding		gh-6
+gh:1495417529	gh	direct	valongo-audio/pazo	valongo-audio/pazo	pazo	gh-6 gh-10 gh-15
+gh:1462718788	gh	direct	marcushorndt/loopstudio	marcushorndt/loopstudio		gh-6 gh-11 gh-13
+gh:1438833872	gh	direct	MarkRoyal44/FL-Studio-Agent-Composer	MarkRoyal44/FL-Studio-Agent-Composer		gh-6
+gh:1518454371	gh	direct	yagofor/upstroke	yagofor/upstroke		gh-6
+gh:1462660452	gh	direct	Ezekeiel32/sotadaw	Ezekeiel32/sotadaw		gh-6
+gh:1452985488	gh	direct	zdhoward/abletonlivemcp	zdhoward/abletonlivemcp		gh-6 gh-13
+gh:1159270163	gh	direct	Izayauh/LivePilot	Izayauh/LivePilot		gh-6 gh-13
+gh:1404804332	gh	direct	overdubstudio/overdub	overdubstudio/overdub		gh-6 gh-8
+gh:1353749954	gh	direct	senolsahan037-oss/loom	senolsahan037-oss/loom		gh-6 gh-13
+gh:1335386715	gh	direct	watskybelfort/Orbit-Studio	watskybelfort/Orbit-Studio		gh-6 gh-8
+gh:1471168002	gh	adjacent	Gacky-Lab/AI-MUSIC-INTELLIGENCE-ENGINE	Gacky-Lab/AI-MUSIC-INTELLIGENCE-ENGINE		gh-6 gh-21
+gh:1253532439	gh	direct	IzzoSol/FL-STUDIO-AI	IzzoSol/FL-STUDIO-AI		gh-6 gh-8 gh-21
+gh:1423788801	gh	direct	lianbeast/FL-STUDIO-AI	lianbeast/FL-STUDIO-AI		gh-6 gh-21
+gh:1433817557	gh	direct	sertifex/fl-headless	sertifex/fl-headless		gh-6 gh-17
+gh:1475410383	gh	direct	AudialAI/audial-assist	AudialAI/audial-assist		gh-6 gh-13
+gh:1338693069	gh	direct	remymazmanian/ableton-control-deck	remymazmanian/ableton-control-deck		gh-6 gh-13
+gh:1472582151	gh	irrelevant	jhonsu01/craft-marketplace-antigravity			gh-6
+gh:1498176184	gh	direct	Themoyouknow13/ace-flash-studio	Themoyouknow13/ace-flash-studio		gh-6
+gh:1455636161	gh	direct	EmirhanEtem/BEAIT	EmirhanEtem/BEAIT		gh-6
+gh:1459344019	gh	adjacent	mohamed-amine-ben-mallessa/loop-haven	mohamed-amine-ben-mallessa/loop-haven		gh-6
+gh:1429245487	gh	direct	zvirox/audio-labs-pro	zvirox/audio-labs-pro		gh-6
+gh:1473093720	gh	direct	thecrystoria-svg/fl-studio-assistant	thecrystoria-svg/fl-studio-assistant		gh-6
+gh:1227116040	gh	adjacent	sandeepsj/octave	sandeepsj/octave		gh-6 gh-17
+gh:1473943209	gh	direct	HafizalJohari/vayessa-loop	HafizalJohari/vayessa-loop		gh-6
+gh:1329268261	gh	direct	AxidentDK/ai-bridge-for-ableton-live	AxidentDK/ai-bridge-for-ableton-live		gh-6 gh-13
+gh:1340984551	gh	adjacent	JumpManStudios/drummer-ai-public	JumpManStudios/drummer-ai-public		gh-6
+gh:1517313422	gh	direct	frudotz/wavedotz	frudotz/wavedotz		gh-6
+gh:1512961187	gh	direct	grandtashworth/sue-no-decks	grandtashworth/sue-no-decks		gh-6
+gh:1508857537	gh	direct	mikamika06/earful	mikamika06/earful		gh-6 gh-8
+gh:1517419316	gh	direct	OpenClawLinda/kumijay	OpenClawLinda/kumijay		gh-6 gh-13
+gh:1515865644	gh	adjacent	Bot-Gerald/djhades	Bot-Gerald/djhades		gh-6 gh-8
+gh:1501175268	gh	irrelevant	Markusdexter/Masterdexter			gh-6
+gh:1506883823	gh	direct	zsjs110110-cpu/cubase-mcp	zsjs110110-cpu/cubase-mcp		gh-7
+gh:1511811058	gh	adjacent	Senci/hermes-bitwig	Senci/hermes-bitwig		gh-7
+gh:1314309285	gh	direct	Celian-mrc/serum-mcp	Celian-mrc/serum-mcp	serum-core	gh-8 gh-14
+gh:1369913135	gh	direct	Akunda123/SVIXAGENT	Akunda123/SVIXAGENT	svix	gh-8
+gh:1248249886	gh	irrelevant	Laith0003/ux-skill			gh-8
+gh:1410082760	gh	direct	Transilent/Better-Vocaloid-Workflow-Assistant	Transilent/Better-Vocaloid-Workflow-Assistant	vwa	gh-8
+gh:972846464	gh	irrelevant	LoadingBFX/research-synth-mcp			gh-8
+gh:1098355123	gh	adjacent	nanassound/midi_ctrl	nanassound/midi_ctrl		gh-8
+gh:1353713668	gh	irrelevant	synthesizer-project/synthia			gh-8
+gh:1447062526	gh	direct	ok2ju/ableton-mcp	ok2ju/ableton-mcp	live-vital	gh-8 gh-10 gh-13 gh-15
+gh:1354279255	gh	direct	ColonelKernel/vcv-rack-mcp	ColonelKernel/vcv-rack-mcp	vcv-models	gh-8
+gh:1504496111	gh	adjacent	Oscilla-Sound/Oscilla	Oscilla-Sound/Oscilla		gh-8
+gh:1155651426	gh	direct	j0KZ/synthlab-mcp-server	j0KZ/synthlab-mcp-server	synthlab	gh-8 gh-23
+gh:1224740582	gh	irrelevant	LucaSforza/mcp-synthesizer			gh-8
+gh:1488671466	gh	direct	djgene01/ChipTuneStudio	djgene01/ChipTuneStudio		gh-8 gh-17
+gh:969196456	gh	uncertain	takumiyoshikawa/mcp-synthesizer-v	takumiyoshikawa/mcp-synthesizer-v		gh-8
+gh:1449884955	gh	irrelevant	ejajmahmud/mcp-dynamic-resource-synthesizer			gh-8
+gh:1457794467	gh	direct	HertaTeam/Synthesizer-V-Sharp-MCP	HertaTeam/Synthesizer-V-Sharp-MCP	sv-sharp	gh-8
+gh:1318808242	gh	direct	jwang47/Space_Dust_Synthesizer_MCP	jwang47/Space_Dust_Synthesizer_MCP	space-dust	gh-8
+gh:1348727623	gh	direct	Asdisarson/ultimate-synthesizer	Asdisarson/ultimate-synthesizer		gh-8
+gh:1181874729	gh	adjacent	truthanb/patchwork-deepmind	truthanb/patchwork-deepmind		gh-8
+gh:1171008224	gh	direct	pertyjons/pertylizer	pertyjons/pertylizer		gh-8 gh-9
+gh:1196413817	gh	adjacent	uribrecher/keyboards-mcp	uribrecher/keyboards-mcp		gh-8
+gh:1373074467	gh	uncertain	1467698764/Synthesizer-V-Studio-2-MCP-Star	1467698764/Synthesizer-V-Studio-2-MCP-Star		gh-8
+gh:1152933856	gh	direct	akx/cardinal-mcp	akx/cardinal-mcp	cardinal-osc	gh-8
+gh:1475791290	gh	direct	RandyNorthrup/surge-xt-mcp	RandyNorthrup/surge-xt-mcp	surge	gh-8
+gh:1316223944	gh	direct	alichicken/sv1-agent-bridge	alichicken/sv1-agent-bridge	synth-v1	gh-8
+gh:1244292285	gh	adjacent	rithulkamesh/surgext-mcp	rithulkamesh/surgext-mcp		gh-8
+gh:1359183701	gh	irrelevant	Alpha-Park/genpark-mcp-tool-definition-pydantic-synthesizer-skill			gh-8
+gh:1285904308	gh	irrelevant	curation-labs/darwinian-synthesizer			gh-8
+gh:1388242874	gh	irrelevant	AgentStringer/grounded-synthesizer			gh-8
+gh:1416340282	gh	direct	dexterlabs1/openpatch	dexterlabs1/openpatch		gh-8
+gh:1219421554	gh	irrelevant	lucasgerads/pm5190-mcp			gh-8
+gh:1235345921	gh	adjacent	kurogedelic/SysExMCP	kurogedelic/SysExMCP		gh-8
+gh:1425884844	gh	irrelevant	Alpha-Park/genpark-openapi-spec-to-mcp-tool-synthesizer-skill			gh-8
+gh:1433751198	gh	direct	RenasDemirbas/SoundBit	RenasDemirbas/SoundBit		gh-8
+gh:1479613738	gh	direct	bblurock/circuit-tracks-sim	bblurock/circuit-tracks-sim		gh-8
+gh:1188340918	gh	irrelevant	Alpha-Park/openclaw-genpark-recursive-protocol-synthesizer			gh-8
+gh:1390391952	gh	adjacent	sebasusnik/tatum	sebasusnik/tatum		gh-8
+gh:1382865778	gh	adjacent	kanon-ai/retro-sfx-studio	kanon-ai/retro-sfx-studio		gh-8
+gh:1290311788	gh	adjacent	Ziforge/phase8-mcp	Ziforge/phase8-mcp		gh-8
+gh:1479117774	gh	direct	gramlot-org/synthlot	gramlot-org/synthlot		gh-8
+gh:1354640220	gh	adjacent	saitoomituru/SphereOS-Atlantis-synthesizer	saitoomituru/SphereOS-Atlantis-synthesizer		gh-8 gh-11
+gh:1220919090	gh	irrelevant	Alpha-Park/genpark-wukong-data-synthesizer			gh-8
+gh:1099207899	gh	direct	TYLERSFOSTER/MCPSynthController	TYLERSFOSTER/MCPSynthController	juce-osc	gh-8
+gh:1403724200	gh	irrelevant	Alpha-Park/genpark-visual-diagram-architecture-synthesizer-skill			gh-8
+gh:1365062724	gh	irrelevant	Alpha-Park/genpark-dynamic-page-layout-synthesizer-skill			gh-8
+gh:1480048086	gh	adjacent	cafeTechne/sy300-mcp	cafeTechne/sy300-mcp		gh-8
+gh:1392561708	gh	irrelevant	Alpha-Park/genpark-cegis-counterexample-program-synthesizer-skill			gh-8
+gh:1439105009	gh	irrelevant	Alpha-Park/genpark-agent-prd-spec-synthesizer-skill			gh-8
+gh:1397503791	gh	irrelevant	Alpha-Park/genpark-enterprise-executive-briefing-doc-synthesizer-skill			gh-8
+gh:1441343596	gh	irrelevant	jtamanas/reporoast			gh-8
+gh:1359255388	gh	irrelevant	Alpha-Park/genpark-iterative-self-rewarding-prompt-synthesizer-skill			gh-8
+gh:1388220460	gh	irrelevant	AAH20/wire-to-mcp			gh-8
+gh:1396936020	gh	irrelevant	Alpha-Park/genpark-enterprise-spreadsheet-formula-dag-synthesizer-skill			gh-8
+gh:1394826369	gh	irrelevant	Alpha-Park/genpark-multi-agent-debate-consensus-synthesizer-skill			gh-8
+gh:1359269490	gh	irrelevant	Alpha-Park/genpark-agent-runtime-invariant-assertion-synthesizer-skill			gh-8
+gh:1182031689	gh	direct	redsquidleader/surge-xt-mcp	redsquidleader/surge-xt-mcp	surge-print	gh-8 gh-9
+gh:1359128569	gh	irrelevant	Alpha-Park/genpark-hyper-personalized-cold-outreach-synthesizer-skill			gh-8
+gh:1394918850	gh	irrelevant	Alpha-Park/genpark-dynamic-json-schema-tool-synthesizer-skill			gh-8
+gh:1388405814	gh	irrelevant	Alpha-Park/genpark-personal-context-memory-graph-synthesizer-skill			gh-8
+gh:1392545510	gh	irrelevant	Alpha-Park/genpark-agent-executive-briefing-dossier-synthesizer-skill			gh-8
+gh:1493145624	gh	adjacent	QIX-Audio/qix-ussl-mcp	QIX-Audio/qix-ussl-mcp		gh-8
+gh:1397463962	gh	irrelevant	Alpha-Park/genpark-agent-presentation-slide-deck-synthesizer-skill			gh-8
+gh:1394836863	gh	irrelevant	Alpha-Park/genpark-automated-code-patch-diff-synthesizer-skill			gh-8 gh-23
+gh:1356134387	gh	irrelevant	Alpha-Park/genpark-infinite-canvas-spatial-clustering-synthesizer-skill			gh-8
+gh:1356898627	gh	irrelevant	Alpha-Park/genpark-natural-language-cte-sql-synthesizer-skill			gh-8
+gh:1356908676	gh	irrelevant	Alpha-Park/genpark-openapi-to-mock-service-synthesizer-skill			gh-8
+gh:1427145444	gh	irrelevant	stand-out-of-my-sun/diogenes-dev-utilities-mcp			gh-8
+gh:1394062501	gh	irrelevant	Alpha-Park/genpark-today-ai-proactive-daily-agenda-synthesizer-skill			gh-8
+gh:1356902646	gh	irrelevant	Alpha-Park/genpark-executive-bi-metric-narrative-synthesizer-skill			gh-8
+gh:1395132813	gh	irrelevant	Alpha-Park/genpark-critic-code-lint-test-feedback-synthesizer-skill			gh-8
+gh:1403722781	gh	irrelevant	Alpha-Park/genpark-autonomous-lead-scoring-and-outreach-synthesizer-skill			gh-8
+gh:1396932566	gh	irrelevant	Alpha-Park/genpark-agentic-travel-multi-leg-itinerary-synthesizer-skill			gh-8
+gh:1355958200	gh	irrelevant	Alpha-Park/genpark-edge-case-unit-test-coverage-synthesizer-skill			gh-8
+gh:1409414517	gh	irrelevant	Alpha-Park/genpark-enterprise-rbac-least-privilege-policy-synthesizer-skill			gh-8
+gh:1455381670	gh	irrelevant	tantra-labs/tantra-agent			gh-8
+gh:1424550286	gh	irrelevant	Alpha-Park/genpark-agentic-commerce-counterfeit-product-review-synthesizer-skill			gh-8
+gh:1445526979	gh	irrelevant	vyapaar-labs/vyapaar-agent			gh-8
+gh:1416875284	gh	irrelevant	Alpha-Park/genpark-personal-agent-daily-information-diet-synthesizer-skill			gh-8
+gh:1416872075	gh	irrelevant	Alpha-Park/genpark-enterprise-incident-postmortem-root-cause-synthesizer-skill			gh-8
+gh:1415368897	gh	irrelevant	Alpha-Park/genpark-accessibility-tree-and-dom-action-selector-synthesizer-skill			gh-8
+gh:1516083800	gh	direct	moose-tracker/moose-tracker-gemini	moose-tracker/moose-tracker-gemini		gh-8
+gh:1424259507	gh	irrelevant	Alpha-Park/genpark-personal-agent-flight-layover-micro-itinerary-synthesizer-skill			gh-8
+gh:1122620253	gh	irrelevant	saichitti24/agentic_rag_mcp			gh-8
+gh:1504355663	gh	direct	miyabisun/synthv-server	miyabisun/synthv-server	sv-mac	gh-8
+gh:1406604703	gh	irrelevant	Alpha-Park/genpark-high-converting-ad-copy-hook-and-cta-synthesizer-skill			gh-8
+gh:1403724666	gh	irrelevant	Alpha-Park/genpark-agentic-git-diff-pr-review-and-patch-synthesizer-skill			gh-8 gh-23
+gh:1451773576	gh	adjacent	elyal2/synthfm1-mcp	elyal2/synthfm1-mcp	fm1	gh-8 gh-10
+gh:820184820	gh	adjacent	hunszy/SemiModularSynth	hunszy/SemiModularSynth		gh-8
+gh:1508023197	gh	direct	fillslava/AncientMusic	fillslava/AncientMusic		gh-8
+gh:1314793500	gh	direct	Criogaid/SVCopilot	Criogaid/SVCopilot	sv-copilot	gh-8
+gh:1449940330	gh	direct	ppzbr/lh-synthv-mcp	ppzbr/lh-synthv-mcp	sv-lhai	gh-8
+gh:1459713019	gh	direct	lsy-404/sv2-extend	lsy-404/sv2-extend		gh-8
+gh:1167587323	gh	irrelevant	robayedl/DocuMind			gh-8
+gh:1508449236	gh	direct	artimath/overvoice	artimath/overvoice		gh-8
+gh:1485111772	gh	adjacent	cafeTechne/se02-mcp	cafeTechne/se02-mcp		gh-8 gh-23
+gh:1408927551	gh	direct	littleclock2/AKDAgent-Plugin	littleclock2/AKDAgent-Plugin	sv-akd	gh-8 gh-26
+gh:1503718819	gh	irrelevant	2AMLogic/ariadne-pnr			gh-8
+gh:1488803950	gh	adjacent	vkorf/nordwire	vkorf/nordwire		gh-8
+gh:1361352389	gh	irrelevant	kiril6/vibeaudio			gh-8
+gh:1518244730	gh	irrelevant	gewenbo01-debug/streamguard-x402			gh-8
+gh:1432054045	gh	direct	ronreiter/pulsar	ronreiter/pulsar		gh-8 gh-17
+gh:1292611601	gh	direct	WizardofTryout/salban-mcp-server	WizardofTryout/salban-mcp-server		gh-8
+gh:1449528854	gh	irrelevant	StefanJ2004/MCP-server-multiagent-reasoning-solution			gh-8
+gh:1154503842	gh	adjacent	jamiew/digitakt-digitone-mcp	jamiew/digitakt-digitone-mcp	elektron	gh-8
+gh:1472417748	gh	irrelevant	ritwikareddykancharla/devops-topology-rbac			gh-8
+gh:1481387053	gh	direct	stephenwil/tessella-kit	stephenwil/tessella-kit		gh-8
+gh:1509132022	gh	direct	sit3kk/autosynth	sit3kk/autosynth		gh-8
+gh:1433713649	gh	irrelevant	stand-out-of-my-sun/diogenes-database-intelligence-mcp			gh-8
+gh:1433713617	gh	irrelevant	stand-out-of-my-sun/diogenes-neural-search-engine-mcp			gh-8
+gh:1394838228	gh	irrelevant	Alpha-Park/genpark-autonomous-test-suite-fuzz-generator-skill			gh-8
+gh:1479566238	gh	direct	agent-art-dev/pulsebox	agent-art-dev/pulsebox		gh-8 gh-21
+gh:1494197859	gh	adjacent	marcvannuffel/MuckeFM	marcvannuffel/MuckeFM		gh-8
+gh:1432237519	gh	irrelevant	Alpha-Park/genpark-cart-abandonment-urgency-push-copy-generator-skill			gh-8
+gh:1162927863	gh	irrelevant	lagameon/agora			gh-8
+gh:1338102051	gh	irrelevant	ahmadshady747-create/LOCUS			gh-8
+gh:1489239611	gh	direct	italoyonah/k2000-hobbes	italoyonah/k2000-hobbes		gh-8
+gh:1426053672	gh	direct	erz0r/warble	erz0r/warble		gh-8
+gh:1397498168	gh	irrelevant	Alpha-Park/genpark-just-in-time-mcp-tool-compiler-skill			gh-8
+gh:1512296752	gh	adjacent	muraterennar/sound-workshop	muraterennar/sound-workshop		gh-8
+gh:1497417254	gh	adjacent	CheGunOFF/motorsynth	CheGunOFF/motorsynth		gh-8
+gh:1494200822	gh	adjacent	Auenchanters/handpan	Auenchanters/handpan		gh-8
+gh:1352724668	gh	irrelevant	vb-tyagi/openrouter-fusion-model-council			gh-8
+gh:1439105940	gh	irrelevant	Alpha-Park/genpark-agent-sales-pitch-objection-handler-skill			gh-8
+gh:1439105514	gh	irrelevant	Alpha-Park/genpark-agent-executive-brief-dashboard-skill			gh-8
+gh:1501883305	gh	irrelevant	chuanfeng-he/regexrail			gh-8
+gh:1517643409	gh	irrelevant	RudraJadaun1/JQTrim-0.6B			gh-8
+gh:1517427480	gh	direct	R3dTh3Ging3r-s-Creations/Model-Arcade-Sound-Self-Hosted	R3dTh3Ging3r-s-Creations/Model-Arcade-Sound-Self-Hosted		gh-8
+gh:1429835200	gh	direct	CommissarYarrick/chiptune-studio	CommissarYarrick/chiptune-studio		gh-8
+gh:1463173625	gh	adjacent	JavierBaal/Moodscore	JavierBaal/Moodscore		gh-8
+gh:1270873159	gh	irrelevant	jeffallen007/product-feedback			gh-8
+gh:1519819869	gh	direct	Abdullah73k/pulse	Abdullah73k/pulse		gh-8
+gh:1466544654	gh	irrelevant	nagarjunak-pixel/verispec-sdd			gh-8
+gh:1499517495	gh	direct	ArgoSHY/SV2-Cover-Studio	ArgoSHY/SV2-Cover-Studio		gh-8
+gh:1509208603	gh	irrelevant	apenugon/pbr-rattle			gh-8
+gh:1347774315	gh	direct	clone45/vxsynth-studio	clone45/vxsynth-studio		gh-8
+gh:1505291302	gh	irrelevant	WORLD-OF-METARANG/multiverse-foundation			gh-8
+gh:1392549694	gh	irrelevant	Alpha-Park/genpark-agent-cross-doc-knowledge-mesh-validator-skill			gh-8
+gh:1359943593	gh	irrelevant	Alpha-Park/genpark-dynamic-mock-generator-behavioral-fuzzer-skill			gh-8
+gh:1512939152	gh	direct	essedev/piezo	essedev/piezo		gh-8 gh-23
+gh:1246216052	gh	irrelevant	mcp-tool-shop-org/claude-synergy			gh-8
+gh:1490484857	gh	direct	mazen320/sona	mazen320/sona		gh-8
+gh:1504393795	gh	direct	DonMischo/synthforge	DonMischo/synthforge		gh-8
+gh:1296971326	gh	irrelevant	bganguly/agent-orchestration-demo			gh-8
+gh:1266746347	gh	irrelevant	wsj-cloud-genai/lpe-workspace-agent-public			gh-8
+gh:1437430513	gh	direct	IceSakura0001/music-whale	IceSakura0001/music-whale		gh-8
+gh:1495643460	gh	direct	MikaStiebitz/Wavefunction	MikaStiebitz/Wavefunction		gh-8
+gh:1450143680	gh	adjacent	glederrey/sonorous-envelope	glederrey/sonorous-envelope		gh-8
+gh:1508037293	gh	direct	cstsortan/synth-studio	cstsortan/synth-studio		gh-8
+gh:1256754784	gh	irrelevant	subratamondal1/argus			gh-8
+gh:1373707227	gh	irrelevant	1nc0gn30/nexus-3d-scene-studio			gh-8
+gh:1255302272	gh	adjacent	uribrecher/sounds-and-recreation	uribrecher/sounds-and-recreation		gh-8
+gh:1377160071	gh	direct	gradetwo/synth	gradetwo/synth		gh-8
+gh:1503422226	gh	irrelevant	jdishongh3/flowproof			gh-8
+gh:1327602742	gh	irrelevant	0bifthenelse/master-voice			gh-8
+gh:1423561678	gh	adjacent	epicsagas/seqtrak-agent	epicsagas/seqtrak-agent		gh-8
+gh:1451611835	gh	direct	retrodigio/soundclaw	retrodigio/soundclaw		gh-8
+gh:1478850169	gh	direct	Nikoiscolikockop/soundforge	Nikoiscolikockop/soundforge		gh-8
+gh:1510483367	gh	direct	jurek-zsl/Songsheet	jurek-zsl/Songsheet		gh-8
+gh:1298256654	gh	irrelevant	btw-hash/vault-research-agent			gh-8
+gh:1357724045	gh	adjacent	Punk-Tactics/EP-2350-FX-Tool	Punk-Tactics/EP-2350-FX-Tool		gh-8
+gh:1514721146	gh	adjacent	Uhudsavasindankacanokcu2/klangr	Uhudsavasindankacanokcu2/klangr		gh-8
+gh:1488076726	gh	adjacent	vkorf/trigwire	vkorf/trigwire		gh-8 gh-13
+gh:1259173793	gh	irrelevant	olegedly/multi-agent-rag			gh-8
+gh:1503628713	gh	irrelevant	croco80/chronolift			gh-8
+gh:1380228374	gh	direct	blockshy/synthv-assistant	blockshy/synthv-assistant	sv-assistant	gh-8
+gh:1275288584	gh	irrelevant	kelvincushman/local-fusion			gh-8
+gh:1487353082	gh	irrelevant	skupriienko/memento-ci			gh-8
+gh:1482702470	gh	irrelevant	makpromak/claude-5-agent-debate-team			gh-8
+gh:1519479961	gh	adjacent	ayushrajdev9-dev/audio-forge	ayushrajdev9-dev/audio-forge		gh-8
+gh:1418253070	gh	adjacent	bvk7787/napier	bvk7787/napier		gh-8
+gh:1487353617	gh	irrelevant	skupriienko/commit-rhetor			gh-8
+gh:1221064220	gh	irrelevant	yashgarg4/live-research-intel			gh-8
+gh:1203584803	gh	irrelevant	whitebearhands/hierarch_public			gh-8
+gh:1406553379	gh	irrelevant	Alpha-Park/genpark-multimodal-pdf-contract-clause-risk-auditor-skill			gh-8
+gh:1454000091	gh	adjacent	lovelygenerator/pikopiko	lovelygenerator/pikopiko		gh-8
+gh:966376453	gh	irrelevant	chin3/Multi-Agent-Research-POC			gh-8
+gh:1283913346	gh	irrelevant	Aaditya-menon/marketmind			gh-8
+gh:1249204149	gh	irrelevant	MMujtabaX/CogniGraph-AI-Multi-Agent-Research-Assistant			gh-8
+gh:1460469565	gh	adjacent	rbdgt/studio-brain	rbdgt/studio-brain		gh-8 gh-23
+gh:1516306070	gh	adjacent	7h30th3r0n3/tunesmith	7h30th3r0n3/tunesmith		gh-8
+gh:1297180908	gh	irrelevant	mhaseebk54/Trip-Plan-Agent			gh-8
+gh:1449959241	gh	adjacent	ppzbr/lh-singing-prompts	ppzbr/lh-singing-prompts		gh-8
+gh:1276930262	gh	adjacent	matthewjschultz/mjs-claude-skill-mjsfx	matthewjschultz/mjs-claude-skill-mjsfx		gh-9
+gh:1429531543	gh	irrelevant	pouulll/after-effects-mcp-extended			gh-9
+gh:1448966473	gh	direct	romanbelaire/vital-synth-harness	romanbelaire/vital-synth-harness	vital-harness	gh-9 gh-15
+gh:1268679633	gh	direct	cmsd2/sndlab	cmsd2/sndlab		gh-9
+gh:1454325653	gh	adjacent	himanshuparmeshwar-wq/claude-sound	himanshuparmeshwar-wq/claude-sound		gh-9
+gh:1300715827	gh	adjacent	GuilleMcDugan/spotter	GuilleMcDugan/spotter		gh-9
+gh:1198761098	gh	direct	Demid715/Ableton-MCP-V2	Demid715/Ableton-MCP-V2		gh-9 gh-13 gh-17
+gh:1502599489	gh	adjacent	zvukogramcom/zvukogram-mcp	zvukogramcom/zvukogram-mcp		gh-9
+gh:1482244777	gh	irrelevant	profblackie001-sys/PulseCut			gh-9
+gh:1404094362	gh	irrelevant	progress1ve/ae-agent-workflow			gh-9
+gh:1406261245	gh	irrelevant	ZZombie04/motion			gh-9
+gh:1514059239	gh	adjacent	Falcore-Labs-Developers/falcore-typescript	Falcore-Labs-Developers/falcore-typescript		gh-9
+gh:1515423685	gh	adjacent	Falcore-Labs-Developers/falcore-rust	Falcore-Labs-Developers/falcore-rust		gh-9
+gh:1513848199	gh	adjacent	Falcore-Labs-Developers/falcore-python	Falcore-Labs-Developers/falcore-python		gh-9
+gh:1503401898	gh	adjacent	yuvacreator/sfx-tagger	yuvacreator/sfx-tagger		gh-9
+gh:1507461430	gh	irrelevant	JJGS9527/clip-master-9527-open			gh-9
+gh:1413299648	gh	direct	mard4/vital-mcp	mard4/vital-mcp	vital	gh-10 gh-14 gh-15
+gh:1485636148	gh	adjacent	MomoPewpew/McpSynth-presets	MomoPewpew/McpSynth-presets		gh-10
+gh:1164801090	gh	adjacent	Misfits-Rebels-Outcasts/chord-synth	Misfits-Rebels-Outcasts/chord-synth		gh-10
+gh:1490243065	gh	adjacent	nduc99911/synthfx	nduc99911/synthfx		gh-10
+gh:1154120638	gh	adjacent	andres280669-droid/VoxFlowAir	andres280669-droid/VoxFlowAir		gh-11
+gh:1505820333	gh	direct	scadastrangelove/ftmi	scadastrangelove/ftmi		gh-11
+gh:1465386420	gh	direct	robcawley/clearing	robcawley/clearing	clearing	gh-11
+gh:1205591685	gh	adjacent	ripunjay-kashyap/audio-sonic-mcp	ripunjay-kashyap/audio-sonic-mcp		gh-12
+gh:1419327800	gh	adjacent	Soverance/Foley	Soverance/Foley		gh-12
+gh:1236851849	gh	adjacent	Georgemvp/roonsage	Georgemvp/roonsage		gh-12 gh-17
+gh:938133354	gh	direct	Simon-Kansara/ableton-live-mcp-server	Simon-Kansara/ableton-live-mcp-server		gh-13
+gh:985433189	gh	direct	uisato/ableton-mcp-extended	uisato/ableton-mcp-extended		gh-13
+gh:1228117001	gh	direct	bschoepke/ableton-live-mcp	bschoepke/ableton-live-mcp		gh-13
+gh:957419495	gh	direct	xiaolaa2/ableton-copilot-mcp	xiaolaa2/ableton-copilot-mcp		gh-13
+gh:1173178164	gh	direct	nicholasbien/ableton-mcp-pro	nicholasbien/ableton-mcp-pro		gh-13
+gh:1079528206	gh	adjacent	Ziforge/ableton-liveapi-tools	Ziforge/ableton-liveapi-tools		gh-13
+gh:1413114871	gh	direct	CanArslanDev/ableton-live-mcp	CanArslanDev/ableton-live-mcp		gh-13
+gh:949101296	gh	direct	androidStern-personal/ableton-vibe	androidStern-personal/ableton-vibe		gh-13
+gh:1182146042	gh	direct	jmedure/talkback-mcp	jmedure/talkback-mcp		gh-13
+gh:1261460894	gh	direct	jasper-zheng/ableton-sdk-mcp	jasper-zheng/ableton-sdk-mcp		gh-13
+gh:1147471152	gh	direct	christopherwxyz/remix-mcp	christopherwxyz/remix-mcp		gh-13
+gh:1137188291	gh	direct	chasewhughes/AbletonComposer	chasewhughes/AbletonComposer		gh-13
+gh:1057435298	gh	direct	FabianTinkl/AbletonMCP	FabianTinkl/AbletonMCP		gh-13
+gh:1141797294	gh	direct	nozomi-koborinai/ableton-osc-mcp	nozomi-koborinai/ableton-osc-mcp		gh-13
+gh:1435024948	gh	fork	morpheasgr/livebridge-ableton-mcp			gh-13 gh-14 gh-17
+gh:1345385952	gh	direct	ulm0/ableton-live-mcp	ulm0/ableton-live-mcp	live-extension	gh-13
+gh:1304038436	gh	direct	freekmurze/ableton-ai	freekmurze/ableton-ai		gh-13
+gh:1295969586	gh	direct	ntworm/ableton-mcp-server	ntworm/ableton-mcp-server	live-worm	gh-13
+gh:1464712846	gh	direct	alanmiron966-prog/mcp-ableton-full	alanmiron966-prog/mcp-ableton-full		gh-13
+gh:1089026711	gh	direct	closestfriend/ableton-proj-mcp	closestfriend/ableton-proj-mcp		gh-13
+gh:1260338593	gh	direct	jon-wrennall/ableton-mcp-extended	jon-wrennall/ableton-mcp-extended		gh-13
+gh:1260068757	gh	direct	pnomolos/live-wire	pnomolos/live-wire		gh-13
+gh:1047111172	gh	direct	mattypie/ableton-mcp-extended	mattypie/ableton-mcp-extended		gh-13
+gh:1266638562	gh	direct	pawelknorps/maxmsp-mcp	pawelknorps/maxmsp-mcp		gh-13
+gh:952495646	gh	direct	WitchElaina/ableton-live-mcp	WitchElaina/ableton-live-mcp		gh-13
+gh:1300095025	gh	adjacent	zayansalman/ableton-ai-toolkit	zayansalman/ableton-ai-toolkit		gh-13
+gh:1290326269	gh	direct	TropinAlexey/ableton-and-max-mcp	TropinAlexey/ableton-and-max-mcp		gh-13
+gh:1306436192	gh	direct	idx3d/ableton-mcp-extension	idx3d/ableton-mcp-extension		gh-13
+gh:1360076321	gh	direct	thomaspmurphy/empedokles	thomaspmurphy/empedokles		gh-13
+gh:1323280141	gh	direct	verove-jordan/ableton12-mcp	verove-jordan/ableton12-mcp		gh-13
+gh:1408359087	gh	direct	elleural/ableton-mcp	elleural/ableton-mcp		gh-13
+gh:1291863662	gh	direct	mlmil/Ableton-Live-MCP-ULTRA-v2	mlmil/Ableton-Live-MCP-ULTRA-v2		gh-13
+gh:1194245852	gh	direct	blaspalmisciano-ps/ableton-mcp-skill	blaspalmisciano-ps/ableton-mcp-skill		gh-13
+gh:1176896215	gh	direct	dsgarage/MaxMCP	dsgarage/MaxMCP		gh-13
+gh:1338884765	gh	direct	guvense/hellyee	guvense/hellyee		gh-13 gh-17
+gh:1240456607	gh	adjacent	patrickking67/producer	patrickking67/producer		gh-13
+gh:1239258400	gh	fork	shaydeepalms/ableton-mcp-pro			gh-13
+gh:1126748169	gh	direct	voxxit/ableton-sidekick	voxxit/ableton-sidekick		gh-13
+gh:1168381028	gh	direct	Audiothor/AbletonMCP	Audiothor/AbletonMCP		gh-13
+gh:1232253983	gh	adjacent	dsgarage/AbletonRefMCP_Dev	dsgarage/AbletonRefMCP_Dev		gh-13
+gh:1225193024	gh	direct	windmonarch/AbletonMCP	windmonarch/AbletonMCP		gh-13
+gh:1255385214	gh	direct	leroidubuffet/AbletonMCP	leroidubuffet/AbletonMCP		gh-13
+gh:1430150885	gh	direct	juancruzmunozalbelo/ableton-live12-mcp	juancruzmunozalbelo/ableton-live12-mcp		gh-13
+gh:1285946232	gh	direct	rephlex187/Ableton-Live-MCP	rephlex187/Ableton-Live-MCP		gh-13
+gh:1444928850	gh	fork	aahaan04/AbletonMCP			gh-13
+gh:1213675506	gh	direct	joaobalzer/ableton-live-mcp	joaobalzer/ableton-live-mcp		gh-13
+gh:1014567176	gh	uncertain	vine77/ableton-live-mcp	vine77/ableton-live-mcp		gh-13
+gh:1464358409	gh	direct	marcjohnce/ableton-live-mcp	marcjohnce/ableton-live-mcp		gh-13
+gh:1225155478	gh	direct	lexi-personal/ableton-live-mcp	lexi-personal/ableton-live-mcp		gh-13
+gh:1316645848	gh	direct	jterratsdev/ableton-live-mcp	jterratsdev/ableton-live-mcp	live-jt	gh-13 gh-21
+gh:1188319029	gh	direct	malmazuke/Ableton-Live-MCP	malmazuke/Ableton-Live-MCP		gh-13
+gh:1414553203	gh	direct	cmdiego/ableton_live_mcp	cmdiego/ableton_live_mcp		gh-13
+gh:1057627185	gh	direct	ccrraaiigg/ableton-mcp	ccrraaiigg/ableton-mcp		gh-13
+gh:1181932294	gh	direct	rokbag/ableton-mcp	rokbag/ableton-mcp		gh-13
+gh:1501631714	gh	direct	Alex-Roch/AbletonMCPLiveListen	Alex-Roch/AbletonMCPLiveListen		gh-13
+gh:1315491135	gh	direct	ju5tinz/ableton-mcp-server	ju5tinz/ableton-mcp-server		gh-13
+gh:1230988585	gh	direct	djspilot/ableton-llm-mcp	djspilot/ableton-llm-mcp		gh-13
+gh:597315188	gh	direct	cafeTechne/toneloom	cafeTechne/toneloom		gh-13
+gh:1236239771	gh	direct	mrinalghosh/ableton-mcp	mrinalghosh/ableton-mcp		gh-13
+gh:1374028694	gh	direct	AhmSulman/AbletonMCP	AhmSulman/AbletonMCP		gh-13
+gh:1106706052	gh	uncertain	vl4duu/ableton-live-assistant-mcp	vl4duu/ableton-live-assistant-mcp		gh-13
+gh:1361871854	gh	direct	timusri/ableton-mcp-unified	timusri/ableton-mcp-unified		gh-13
+gh:1130130592	gh	direct	Dysron/ableton-mcp	Dysron/ableton-mcp		gh-13
+gh:1156490799	gh	direct	z3f-bop/ultimate-ableton-mcp	z3f-bop/ultimate-ableton-mcp		gh-13
+gh:1518192903	gh	direct	bbboyko/ableton-live-capture	bbboyko/ableton-live-capture		gh-13
+gh:1468170838	gh	direct	theflu-cymk/ableton-mcp	theflu-cymk/ableton-mcp		gh-13
+gh:1331301260	gh	adjacent	BurnyCoder/codex-ableton-live-mcp-setup	BurnyCoder/codex-ableton-live-mcp-setup		gh-13
+gh:1499100975	gh	direct	xaversebastian/ableton-live-cli	xaversebastian/ableton-live-cli		gh-13
+gh:1226857920	gh	direct	john-j-whitehat/name-mcp-live-11-suite	john-j-whitehat/name-mcp-live-11-suite		gh-13
+gh:1273830387	gh	fork	David-J-Shibley/ableton-mcp			gh-13 gh-21
+gh:1430418501	gh	direct	VisualBoy/Ableton-MCP-Bridge	VisualBoy/Ableton-MCP-Bridge		gh-13
+gh:1162077923	gh	direct	ursaayush/ableton-mcp	ursaayush/ableton-mcp		gh-13
+gh:1435935610	gh	direct	norrby/live-mcp	norrby/live-mcp		gh-13
+gh:1363211028	gh	direct	ku1x/ableton-mcp	ku1x/ableton-mcp		gh-13
+gh:1169664113	gh	direct	Dandiggas/ableton-mcp	Dandiggas/ableton-mcp		gh-13
+gh:1477065331	gh	direct	MRET302/ableton-mcp	MRET302/ableton-mcp		gh-13
+gh:1205410911	gh	direct	RyanSavoia/ableton-mcp	RyanSavoia/ableton-mcp		gh-13
+gh:1439233326	gh	direct	fuzzwin/ableton-cli-mcp-public	fuzzwin/ableton-cli-mcp-public		gh-13
+gh:1496455876	gh	direct	clairefitch/ableton-mcp	clairefitch/ableton-mcp		gh-13
+gh:1330480382	gh	direct	ekelly95/ableton-mcp	ekelly95/ableton-mcp		gh-13
+gh:1468306194	gh	direct	theflu-cymk/unified-ableton-mcp	theflu-cymk/unified-ableton-mcp		gh-13
+gh:1279482842	gh	direct	emaxees/ableton-mcp-enhanced	emaxees/ableton-mcp-enhanced		gh-13
+gh:1306887441	gh	direct	michaelcortese/better-ableton-mcp	michaelcortese/better-ableton-mcp		gh-13
+gh:1166469317	gh	direct	mawaha/AbleOscMcp	mawaha/AbleOscMcp		gh-13
+gh:1355716905	gh	direct	sfbee/ableton-mcp-extended	sfbee/ableton-mcp-extended		gh-13 gh-21
+gh:1451241856	gh	direct	theflu-cymk/ableton-engineer	theflu-cymk/ableton-engineer		gh-13
+gh:1256345561	gh	direct	Amanbatra03/ableton-mcp	Amanbatra03/ableton-mcp		gh-13 gh-21
+gh:1494549923	gh	direct	hongye489/ableton-audio-monitor-mcp	hongye489/ableton-audio-monitor-mcp	live-monitor	gh-13
+gh:1500545684	gh	adjacent	sfbee/ableton-mcp-desktop-client	sfbee/ableton-mcp-desktop-client		gh-13
+gh:1396325603	gh	direct	untitledxdamage/ableton-mcp-intro	untitledxdamage/ableton-mcp-intro		gh-13
+gh:1314080861	gh	direct	RichieMiller-HU/ableton-mcp-extended	RichieMiller-HU/ableton-mcp-extended		gh-13
+gh:1249923533	gh	direct	tayupov/ableton-mcp-node	tayupov/ableton-mcp-node		gh-13
+gh:1410595934	gh	direct	kaloyanstefanov66/ableton-mcp	kaloyanstefanov66/ableton-mcp		gh-13
+gh:1391677828	gh	direct	lirish30/ableton-multi-mcp	lirish30/ableton-multi-mcp		gh-13
+gh:1297834435	gh	direct	michaelgirardet/ableton-mcp	michaelgirardet/ableton-mcp		gh-13
+gh:1422719381	gh	direct	Diazdibona-collab/productor-musical-ableton	Diazdibona-collab/productor-musical-ableton		gh-13
+gh:1466865873	gh	fork	datarat-sound/ableton-mcp--datarat			gh-13
+gh:1509747136	gh	direct	PROcrush/PRO-Ableton-MCP	PROcrush/PRO-Ableton-MCP		gh-13
+gh:1157792518	gh	direct	teamallnighter/ableton-cookbook-mcp	teamallnighter/ableton-cookbook-mcp		gh-13 gh-21
+gh:1263031630	gh	adjacent	originalwelle88-coder/ableton-lite-mcp-laptop	originalwelle88-coder/ableton-lite-mcp-laptop		gh-13
+gh:1336464688	gh	direct	staminna/ableton-mcp-extended	staminna/ableton-mcp-extended	live-extended	gh-13
+gh:1340757212	gh	fork	zabolotniydj/ableton-mcp-fixed			gh-13
+gh:1498651703	gh	direct	mnoori/ableton-studio-mcp	mnoori/ableton-studio-mcp		gh-13
+gh:1281342280	gh	direct	ufx7/ableton-mcp-toolkit	ufx7/ableton-mcp-toolkit		gh-13
+gh:1426056768	gh	direct	ilfafinni/ableton-mcp-bridge	ilfafinni/ableton-mcp-bridge		gh-13
+gh:1332957344	gh	adjacent	BAMBAM030/ableton-bridge-backup	BAMBAM030/ableton-bridge-backup		gh-13
+gh:1433390854	gh	direct	owdez/AbletonConnect	owdez/AbletonConnect		gh-13
+gh:1436731743	gh	fork	macymm86/ableton-mcp-technoa			gh-13
+gh:1173143631	gh	direct	An-3/an3-ableton-mcp	An-3/an3-ableton-mcp		gh-13
+gh:1465717173	gh	direct	TheSeasonedProgrammer/tsp-ableton	TheSeasonedProgrammer/tsp-ableton		gh-13
+gh:1283407887	gh	fork	applicate2628/ableton-mcp-loopback			gh-13
+gh:1360974519	gh	direct	t1merickson/next-live-mcp	t1merickson/next-live-mcp		gh-13
+gh:1429127225	gh	direct	dmcsite/vibemind-ableton	dmcsite/vibemind-ableton		gh-13
+gh:1442174379	gh	adjacent	theflu-cymk/EnAbleton	theflu-cymk/EnAbleton		gh-13
+gh:1472843033	gh	direct	huaidj/live-agent-bridge	huaidj/live-agent-bridge		gh-13
+gh:1299907291	gh	direct	F-Fischer/ableton-copilot	F-Fischer/ableton-copilot		gh-13 gh-17
+gh:1357785771	gh	direct	dsgarage/LiveMCP	dsgarage/LiveMCP		gh-13
+gh:1189002721	gh	direct	foglerek/laive	foglerek/laive		gh-13
+gh:1150189992	gh	direct	wallybrain/paranoid-ableton	wallybrain/paranoid-ableton		gh-13 gh-21
+gh:1220116375	gh	fork	pihlonme/AbletonTelekeneesis			gh-13
+gh:1226470293	gh	direct	Otto-maton/Ableton-MCP-Otto-maton-remix	Otto-maton/Ableton-MCP-Otto-maton-remix		gh-13
+gh:1506863064	gh	adjacent	ardaatahan/ableton-axi	ardaatahan/ableton-axi		gh-13
+gh:1295548032	gh	direct	Aadharprasai33/AbletonAIAssist	Aadharprasai33/AbletonAIAssist		gh-13
+gh:1507618257	gh	direct	itsdpraven/liveset-mcp	itsdpraven/liveset-mcp		gh-13
+gh:1513924963	gh	direct	germanrcuriel/asistente-live	germanrcuriel/asistente-live		gh-13
+gh:1485760690	gh	direct	53hp/ableton-bridge	53hp/ableton-bridge		gh-13
+gh:1392925214	gh	direct	aoe1928/live-bridge	aoe1928/live-bridge		gh-13
+gh:1325398271	gh	direct	Alberton-projects/alberton_mcp-for-live	Alberton-projects/alberton_mcp-for-live		gh-13
+gh:1250183608	gh	adjacent	dnkrow/claude-code-ableton-mac	dnkrow/claude-code-ableton-mac		gh-13
+gh:1440259047	gh	direct	paulpwo/batuta-mcp	paulpwo/batuta-mcp		gh-13
+gh:1441369952	gh	direct	ecarter/als-tools-mcp	ecarter/als-tools-mcp		gh-13
+gh:1305272823	gh	adjacent	Florkin/claude-ableton-skills	Florkin/claude-ableton-skills		gh-13
+gh:1469104132	gh	direct	yokadeeds-dev/ableton-y-bridge	yokadeeds-dev/ableton-y-bridge		gh-13
+gh:1361849839	gh	direct	maramasaeva/messier-live	maramasaeva/messier-live		gh-13
+gh:1169720248	gh	direct	EazyTom/ableton-11-mcp-for-windows-codex-and-antigravity	EazyTom/ableton-11-mcp-for-windows-codex-and-antigravity		gh-13
+gh:1495404173	gh	direct	Onuchin-Artem/ableton-claude-bridge	Onuchin-Artem/ableton-claude-bridge		gh-13
+gh:1362890295	gh	direct	romanstark/live-maestro	romanstark/live-maestro		gh-13
+gh:1477978088	gh	adjacent	paul1064/ableton-release-studio	paul1064/ableton-release-studio		gh-13
+gh:1507497860	gh	direct	stewberticus/strudel-for-live	stewberticus/strudel-for-live		gh-13
+gh:1276450633	gh	direct	inwake/live-agent	inwake/live-agent		gh-13 gh-21
+gh:1240183126	gh	adjacent	Sherdy13/ableton-assistant	Sherdy13/ableton-assistant		gh-13
+gh:1495968626	gh	direct	Cealux/ClaudeLive	Cealux/ClaudeLive		gh-13
+gh:1176240447	gh	direct	Ayesy/mixcraft-mcp	Ayesy/mixcraft-mcp		gh-13
+gh:1490956631	gh	direct	rkkmkkfx/MixBridge	rkkmkkfx/MixBridge	mixbridge	gh-13
+gh:1460330576	gh	direct	moritzlauper/mara-mcp	moritzlauper/mara-mcp		gh-13
+gh:1501988111	gh	direct	sergey-chuvayev/reference-dissector	sergey-chuvayev/reference-dissector		gh-13
+gh:1488839411	gh	direct	jefgmz/ableton-cadence	jefgmz/ableton-cadence		gh-13
+gh:1155447466	gh	adjacent	keigotak/vibe-music-creation	keigotak/vibe-music-creation		gh-13
+gh:1453147014	gh	direct	EZmannBuilds/faderhand	EZmannBuilds/faderhand		gh-13 gh-21
+gh:583699339	gh	direct	blessdog/blessdog	blessdog/blessdog		gh-13 gh-21
+gh:1457032489	gh	direct	celloopa/second-chair	celloopa/second-chair		gh-13
+gh:1471138914	gh	irrelevant	cephyrixzyth/Eidolarium			gh-13
+gh:1319661320	gh	direct	slegroux/sideman	slegroux/sideman		gh-13
+gh:1192022954	gh	direct	shannonldaly/music-copilot	shannonldaly/music-copilot		gh-13 gh-21
+gh:1236936905	gh	direct	R4WRity/CORE_agent4live	R4WRity/CORE_agent4live		gh-13
+gh:1479622123	gh	direct	project-kingmaker/synthetic-conductor	project-kingmaker/synthetic-conductor		gh-13
+gh:1457343918	gh	adjacent	xstaudi/rawr-techno	xstaudi/rawr-techno		gh-13
+gh:1485650129	gh	direct	Dibakar01/producesir	Dibakar01/producesir		gh-13
+gh:1262685915	gh	direct	mumumedia/studioworks-core	mumumedia/studioworks-core		gh-13
+gh:1485733650	gh	adjacent	karinMusaka/TrackFlow	karinMusaka/TrackFlow		gh-13
+gh:1369839458	gh	direct	mhzsajan/AbleBridgePlus	mhzsajan/AbleBridgePlus		gh-13 gh-21
+gh:1463283074	gh	direct	robymasia-Siky/suno-bridge-windows	robymasia-Siky/suno-bridge-windows		gh-13
+gh:1418820937	gh	direct	rremedio-web/composing-sidekick	rremedio-web/composing-sidekick		gh-13
+gh:1411140943	gh	direct	alanshalem/frequencIA	alanshalem/frequencIA		gh-13
+gh:1351630831	gh	uncertain	aivandelindt/serum2-mcp-server	aivandelindt/serum2-mcp-server		gh-14
+gh:1455872562	gh	direct	BetterInc/mcp-bridge-serum2	BetterInc/mcp-bridge-serum2	betterfl fl-serum	gh-14
+gh:1515488213	gh	irrelevant	JRH89/serum			gh-14
+gh:1519656836	gh	irrelevant	sourceblender/serum			gh-14
+gh:1383694989	gh	adjacent	Cabin303/max-for-live-mcp	Cabin303/max-for-live-mcp		gh-14
+gh:1380519167	gh	direct	vladvrx/MidiMCP	vladvrx/MidiMCP	midimcp	gh-14
+gh:1355441780	gh	irrelevant	junchihe658-ops/truth-serum			gh-14
+gh:1441703615	gh	irrelevant	Alpha-Park/genpark-personal-agent-intermittent-fasting-autophagy-window-skill			gh-14
+gh:1310582365	gh	irrelevant	api-evangelist/blume			gh-14
+gh:1486959197	gh	irrelevant	ASB-Engineering/kontakt-mcp			gh-16
+gh:1509147854	gh	direct	BetterInc/mcp-bridge-playbox	BetterInc/mcp-bridge-playbox	fl-playbox	gh-16
+gh:1320088898	gh	direct	calesthio/Resonant	calesthio/Resonant		gh-17
+gh:1296959361	gh	adjacent	wassermanproductions/unofficial-davinci-mcp	wassermanproductions/unofficial-davinci-mcp		gh-17
+gh:1439666264	gh	irrelevant	bvdr/autodeck			gh-17
+gh:1421365304	gh	adjacent	soundza/soundza-mcp	soundza/soundza-mcp		gh-17
+gh:1036951043	gh	direct	sandraschi/virtualdj-mcp	sandraschi/virtualdj-mcp		gh-17
+gh:1508134183	gh	adjacent	mixbeatly/music-theory-mcp	mixbeatly/music-theory-mcp		gh-17
+gh:1340422259	gh	adjacent	vladchatware/soundcloud-dj-skill	vladchatware/soundcloud-dj-skill		gh-17
+gh:1514905888	gh	adjacent	luvdoping/luvdoping	luvdoping/luvdoping		gh-17
+gh:1435994753	gh	direct	Igriscodes/dj-mcp	Igriscodes/dj-mcp		gh-17 gh-21
+gh:1491061432	gh	direct	gogoymh/composing-mcp	gogoymh/composing-mcp		gh-17
+gh:1397174416	gh	direct	perzibel/ai-music-studio	perzibel/ai-music-studio		gh-17
+gh:1474037896	gh	direct	libraz/libsonare-mcp	libraz/libsonare-mcp		gh-17
+gh:1495652304	gh	direct	TheRealGalli/roccia-mcp	TheRealGalli/roccia-mcp		gh-17
+gh:1498638921	gh	direct	SauersML/logic-mcpl	SauersML/logic-mcpl		gh-17
+gh:1518134906	gh	adjacent	speechgen/speechgen-audio-mcp	speechgen/speechgen-audio-mcp		gh-17
+gh:1516080328	gh	direct	fruit-labs-org/fruit-band	fruit-labs-org/fruit-band		gh-17
+gh:1509829314	gh	adjacent	M1000coder/music-org	M1000coder/music-org		gh-17
+gh:1422304636	gh	adjacent	full-work-plugins/soundcraft-plugin	full-work-plugins/soundcraft-plugin		gh-17
+gh:1457178841	gh	irrelevant	jorgeTTPD/MCP_ShotCut			gh-17
+gh:1500508318	gh	direct	sddffl/cubase-ai-producer	sddffl/cubase-ai-producer		gh-17
+gh:1502545003	gh	adjacent	einsteingpt/orphestra-mcp	einsteingpt/orphestra-mcp		gh-17
+gh:1503779311	gh	adjacent	BumpIntoPresent/bump-tools-mcp	BumpIntoPresent/bump-tools-mcp		gh-17
+gh:1468610827	gh	direct	feronline/fl-studio-maestro	feronline/fl-studio-maestro		gh-17
+gh:1474710708	gh	irrelevant	JhinxDev/cadence			gh-17
+gh:1519357742	gh	direct	TheRealGalli/RocciaAudio	TheRealGalli/RocciaAudio		gh-17
+gh:1492055156	gh	adjacent	vkorf/loopwire	vkorf/loopwire		gh-17
+gh:1504198719	gh	adjacent	will21133/maestro	will21133/maestro		gh-17
+gh:1511438172	gh	direct	bradacz/localiosoundapp	bradacz/localiosoundapp		gh-17
+gh:1506476114	gh	direct	chamodshehanka/vibedj	chamodshehanka/vibedj		gh-17
+gh:1362376332	gh	adjacent	AchouStudio/Yuezheng	AchouStudio/Yuezheng		gh-18
+gh:1330004303	gh	adjacent	charlotte-grace/cubase-mentor	charlotte-grace/cubase-mentor		gh-18
+gh:1499207089	gh	adjacent	apicalshark/vibewhl	apicalshark/vibewhl		gh-18
+gh:1508894052	gh	direct	slamaniabdelhafid/omu-music-studio	slamaniabdelhafid/omu-music-studio		gh-18
+gh:1426702476	gh	adjacent	Wzj394/music-rig-doctor	Wzj394/music-rig-doctor		gh-18
+gh:1005984645	gh	direct	biokraft/tune-ai	biokraft/tune-ai		gh-18
+gh:1351257466	gh	direct	HWH26/Prompt-to-Session	HWH26/Prompt-to-Session		gh-18
+gh:1209355563	gh	adjacent	CSOAI-ORG/music-production-ai-mcp	CSOAI-ORG/music-production-ai-mcp		gh-21
+gh:1494613573	gh	direct	erodriguez-studio/music-production-mcp	erodriguez-studio/music-production-mcp	band-drums band-bass band-keys band-guitar band-vocals band-analyze band-studio	gh-21
+gh:1247525434	gh	direct	vadagama/music-production-with-mcp	vadagama/music-production-with-mcp		gh-21
+gh:1170268848	gh	adjacent	ExpertVagabond/ai-music-mcp	ExpertVagabond/ai-music-mcp		gh-21
+gh:1352567524	gh	direct	stuartmemo/mcp-mpc	stuartmemo/mcp-mpc		gh-21
+gh:1241586356	gh	direct	MadeByAdi/ai-music-production	MadeByAdi/ai-music-production		gh-21
+gh:1199024731	gh	direct	kaupau/flai-mcp	kaupau/flai-mcp		gh-21
+gh:1458272626	gh	adjacent	Zagat007/MUSIC_PRODUCTION_REALIZED	Zagat007/MUSIC_PRODUCTION_REALIZED		gh-21
+gh:1150037223	gh	adjacent	simon-lowes/generative-music-setup	simon-lowes/generative-music-setup		gh-21
+gh:1423536315	gh	direct	junek-pikovy/beat-twin	junek-pikovy/beat-twin		gh-21
+gh:1402340987	gh	direct	caix42088-spec/codex-dsh-music-production	caix42088-spec/codex-dsh-music-production		gh-21
+gh:1488786974	gh	adjacent	high5-ventures/midiflow-mcp-releases	high5-ventures/midiflow-mcp-releases	midiflow	gh-21
+gh:1495296080	gh	direct	PracticalSwan/FLStudio-Plugin-Pro	PracticalSwan/FLStudio-Plugin-Pro		gh-21
+gh:1298698009	gh	adjacent	cclawton/preset-semantic	cclawton/preset-semantic		gh-21
+gh:1433592770	gh	direct	Arnav-W-Coder/soundpilot	Arnav-W-Coder/soundpilot		gh-21
+gh:1510169155	gh	direct	deepakp24mech-ux/FL-Studio-MCP-	deepakp24mech-ux/FL-Studio-MCP-		gh-21
+gh:1126102096	gh	direct	axiomantic/audiomancer	axiomantic/audiomancer		gh-21
+gh:1470240891	gh	direct	Gacky-Lab/AI-VOCALOID-STUDIO	Gacky-Lab/AI-VOCALOID-STUDIO		gh-21
+gh:1513532264	gh	direct	cavanaughdesign/fl-studio-producer-studio	cavanaughdesign/fl-studio-producer-studio		gh-21
+gh:1353987007	gh	direct	dontravious91193-hue/soundgrep	dontravious91193-hue/soundgrep		gh-21
+gh:1465454999	gh	adjacent	AseVidarr/MPW	AseVidarr/MPW		gh-21
+gh:1488117962	gh	direct	MasterMind-source/master_music	MasterMind-source/master_music		gh-21
+gh:1476931605	gh	adjacent	script-repo/producer	script-repo/producer		gh-21
+gh:1467514387	gh	adjacent	codevcn/suno-director	codevcn/suno-director		gh-21
+gh:1158060122	gh	adjacent	midnghtsapphire/revvel-music-studio	midnghtsapphire/revvel-music-studio		gh-21
+gh:1449598005	gh	fork	deemwakolo/Concat-vst3			gh-22
+gh:1181884857	gh	fork	redsquidleader/juce-plugin-MCP-template			gh-22
+gh:1181886431	gh	fork	redsquidleader/MorphSnap-MCP			gh-22
+gh:1494430306	gh	fork	mcjon3z/fender-studio-pro-mcp			gh-22
+gh:1488878063	gh	fork	uniunitaro/fender-studio-pro-mcp			gh-22
+gh:1495200562	gh	fork	exynos967/fender-studio-pro-mcp			gh-22
+gh:1359110910	gh	fork	ClarkParker/amorph-for-agents			gh-22
+gh:1353177094	gh	fork	gmh5225/mcp-vst-sidechain			gh-22
+gh:1515954118	gh	fork	achyun/WaveBenchPro			gh-22
+gh:1426416877	gh	fork	daaty/TStudio			gh-22
+gh:1441300950	gh	fork	marekbujko/fm1-workbench-public			gh-22
+gh:1494725425	gh	fork	iMerl/melorb-app-melosian-version			gh-22
+gh:1503638114	gh	fork	sosomoss2050/superduper-dsp			gh-22
+gh:1519456907	gh	fork	johndpope/superduper-dsp			gh-22
+gh:1498048530	gh	fork	xiarizhibin/melorb-app			gh-22
+gh:1464801851	gh	fork	imattau/dawkey			gh-22
+gh:1298324935	gh	direct	sandraschi/vcv-rack-mcp	sandraschi/vcv-rack-mcp	vcv	gh-23
+gh:1394088035	gh	irrelevant	panthuncia/SynthesisMCP			gh-23
+gh:1283971609	gh	direct	minimaltek/cardinal-mcp-server	minimaltek/cardinal-mcp-server	cardinal	gh-23
+gh:1486316591	gh	direct	adamribaudo/bespoke-mcp	adamribaudo/bespoke-mcp	bespoke	gh-23
+gh:1461065255	gh	irrelevant	Kishanmp3/patchbay			gh-23
+gh:106675245	gh	irrelevant	atpcln/vsts-hosted-agents			gh-24
+gh:1430496241	gh	direct	o0509daiki-jpg/live-ears	o0509daiki-jpg/live-ears	live-ears	gh-25
+gh:302603001	gh	irrelevant	qier222/YesPlayMusic			gh-26
+gh:1424819645	gh	irrelevant	fzn0x/mixmusic			gh-26
+gh:1434107940	gh	adjacent	groovesheet/groovesheet-plugins	groovesheet/groovesheet-plugins		gh-26
+gh:1433474907	gh	irrelevant	TheMarco/claude-music-video			gh-26
+gh:1335412785	gh	direct	Zierax/fl-studio-mcp	Zierax/fl-studio-mcp		gh-26
+gh:1460857601	gh	adjacent	flymuxdotdev/suno2api-go	flymuxdotdev/suno2api-go		gh-26
+gh:710240121	gh	irrelevant	Aquaticats/Monochromatic			gh-26
+gh:1415241137	gh	irrelevant	linpengishero/VideoFreeStudio			gh-26
+gh:1494727851	gh	irrelevant	ideagrasp/idea-grasp-marketplace			gh-26
+gh:1342909371	gh	irrelevant	mikotokuroko/apple-music-local-plugin			gh-26
+gh:1406626624	gh	adjacent	HaiyiMei/scorestarling-plugins	HaiyiMei/scorestarling-plugins		gh-26
+gh:1476113145	gh	irrelevant	braiv/mcp			gh-26
+gh:1442026838	gh	adjacent	warengonzaga/suno-music-producer	warengonzaga/suno-music-producer		gh-26
+gh:1193646690	gh	adjacent	sanic732/SunoForge	sanic732/SunoForge		gh-26
+gh:1513684192	gh	adjacent	instanftlimited/music-note-plugins	instanftlimited/music-note-plugins		gh-26
+gh:1425201012	gh	irrelevant	AENDYSTUDIO/claude-plugins			gh-26
+gh:1360597964	gh	irrelevant	adenspace/aden-mcp			gh-26
+gh:1359220670	gh	irrelevant	vermeerenmaxime/aden-mcp			gh-26
+gh:1266600498	gh	adjacent	frankxai/awesome-music-agent-skills	frankxai/awesome-music-agent-skills		gh-26
+gh:1439335926	gh	irrelevant	xinyu68/netease-music-mcp			gh-26
+gh:1492159701	gh	irrelevant	owlandfox/conduitos-plugins			gh-26
+gh:1210796747	gh	irrelevant	vinkius-labs/claude-code-plugins			gh-26
+gh:1423829375	gh	irrelevant	mordor-forge/claude-plugins			gh-26
+gh:1451044667	gh	irrelevant	popomore/MusicX			gh-26
+gh:1448326397	gh	irrelevant	onanostudio/onano-plugins			gh-26
+gh:1176321578	gh	irrelevant	nelsonlove/claude-code-plugins			gh-26
+gh:1468549026	gh	irrelevant	diamitani/artispreneur-claude-plugins			gh-26
+gh:1450882534	gh	adjacent	YZ2020CHINA/stable-audio-mcp	YZ2020CHINA/stable-audio-mcp		gh-26
+gh:1298919798	gh	adjacent	chen-da-pang/music-analysis-kb	chen-da-pang/music-analysis-kb		gh-26
+gh:1452007319	gh	irrelevant	fedegonzalezit/musicmapp-claude-plugin			gh-26
+gh:1470377900	gh	irrelevant	PieJEed/ypm-plugin-lastfm-scrobbler			gh-26
+gh:1328325630	gh	adjacent	JOYLINK-LTD/lacuna-plugin	JOYLINK-LTD/lacuna-plugin		gh-26
+gh:1415196736	gh	adjacent	gabrielpolyy/pitchhighway-plugins	gabrielpolyy/pitchhighway-plugins		gh-26
+gh:1494607182	gh	adjacent	highsoul-studio/function-fever-music	highsoul-studio/function-fever-music		gh-26
+gh:1485448762	gh	adjacent	Lotargo/music-listen	Lotargo/music-listen		gh-26
+gh:1505484387	gh	irrelevant	umertoefy8-blip/apple-music-plugin			gh-26
+gh:1476473119	gh	adjacent	lumimusic-ai/lumimusic-mcp	lumimusic-ai/lumimusic-mcp		gh-26
+gh:1484271942	gh	irrelevant	AvonWilliams/picard-mcp-server			gh-26
+gh:1384227271	gh	irrelevant	getDynamoi/agent-plugins			gh-26
+gh:1464283765	gh	irrelevant	motivoo-tv/motivoo-plugin			gh-26
+gh:1411557362	gh	irrelevant	swipeupmarketing/songso-claude-plugin			gh-26
+gh:1511510374	gh	irrelevant	alexpoliv-1/apple-music-curator			gh-26
+gh:1339141330	gh	adjacent	echoomegaprime/echo-music-studio	echoomegaprime/echo-music-studio		gh-26
+gh:1131409064	gh	irrelevant	frankxai/arcanea-marketplace			gh-26
+gh:1492663874	gh	irrelevant	Malo-T/claude-jukebox			gh-26
+gh:1413742169	gh	irrelevant	Donkiton/MCP-Plag			gh-26
+gh:1419679522	gh	irrelevant	Pika-Labs/pika-create-plugin			gh-26
+gh:1373853290	gh	irrelevant	h-3303/claude-music			gh-26
+gh:1495133952	gh	irrelevant	AL-Global-Org/martllm-openclaw			gh-26
+gh:1495133309	gh	irrelevant	AL-Global-Org/martllm-codex-plugin			gh-26
+gh:1484704343	gh	irrelevant	TusharSoni014/clauditor			gh-26
+gh:1426742681	gh	irrelevant	voidless-03/voidless-mcp			gh-26
+gh:1453821108	gh	irrelevant	freebeatfit/freebeat-plugin			gh-26
+gh:1378820341	gh	adjacent	alegauss/piano	alegauss/piano		gh-26
+gh:1454937465	gh	irrelevant	gdhub-io/character-forge-mcp			gh-26
+gh:1387866498	gh	irrelevant	sakairahq/sakaira-marketplace			gh-26
+gh:1373795523	gh	irrelevant	h-3303/nicotine-mcp			gh-26
+gh:1368792279	gh	adjacent	shadowroommusic/shadow-music-generator	shadowroommusic/shadow-music-generator		gh-26
+gh:1469876446	gh	irrelevant	deapi-ai/openclaw-deapi			gh-26
+gh:1451229781	gh	irrelevant	Tomolo997/typeshoot-marketplace			gh-26
+gh:995409671	gh	adjacent	kirubelswedin/ELVTR-MCP	kirubelswedin/ELVTR-MCP		gh-26
+gh:1469876329	gh	irrelevant	deapi-ai/deapi-agent-zero			gh-26
+gh:1492165561	gh	adjacent	AudDMusic/audd-agent-plugin	AudDMusic/audd-agent-plugin		gh-26
+gh:1478766358	gh	irrelevant	riverroadlabs/directors-lookbook			gh-26
+gh:1495133783	gh	irrelevant	AL-Global-Org/martllm-hermes			gh-26
+gh:1333797175	gh	irrelevant	OMGrant/jellyfin-plugin-chaperone			gh-26
+gh:1395953395	gh	adjacent	AudialAI/audial-claude-plugin	AudialAI/audial-claude-plugin		gh-26
+gh:1452984027	gh	irrelevant	diamitani/artispreneur-claude-plugin			gh-26
+gh:1519231712	gh	adjacent	jokerBBC/stepaudio-studio	jokerBBC/stepaudio-studio		gh-26
+gh:1482284585	gh	irrelevant	numbererikson/shinobi-plugin-example			gh-26
+gh:1457029114	gh	adjacent	taburley/nixie-studio-plugin	taburley/nixie-studio-plugin		gh-26
+gh:1408584907	gh	adjacent	kinetune/skills	kinetune/skills		gh-26
+gh:1475739973	gh	irrelevant	lizhenhub/reelfinery-marketplace			gh-26
+gh:1262597268	gh	irrelevant	HorizonNowhere/EKTRO-MV			gh-26
+gh:1486414963	gh	irrelevant	petagit/hookova-antigravity-plugin			gh-26
+gh:1423547410	gh	adjacent	AceDataCloud/SunoOpenCode	AceDataCloud/SunoOpenCode		gh-26
+gh:1426223508	gh	direct	user-github-me/soniccraft	user-github-me/soniccraft		gh-26
+gh:1341211932	gh	irrelevant	linxuhao/Deepseek-Continuity			gh-26
+gh:1450235113	gh	irrelevant	founden-bot/genmagic-plugin			gh-26
+gh:1477354453	gh	irrelevant	AL-Global-Org/martllm-claude-plugin			gh-26
+gh:1503756656	gh	irrelevant	virgahyatt/turbo-mlx			gh-26
+gh:1516226963	gh	irrelevant	deviationlab/hypecat-claude-plugin			gh-26
+gh:1450531095	gh	irrelevant	tolypash/motionvid-agent			gh-26
+gh:1510904663	gh	irrelevant	leap-ai/skills			gh-26
+gh:1429909256	gh	irrelevant	AnubhavUjjawal/jellyfin-claude			gh-26
+gh:1431899502	gh	irrelevant	StefanMenne/gb10-assets			gh-26
+gh:1498586558	gh	irrelevant	tenlyra-ai/davinci-resolve-aiboom			gh-26
+gh:1498447290	gh	irrelevant	tenlyra-ai/adobe-uxp-aiboom			gh-26
+gh:1422096970	gh	irrelevant	cpoder/claude-apple-plugin			gh-26
+gh:1463537306	gh	irrelevant	danhkon-md/hakon-dev-kit			gh-26
+gh:1319463953	gh	irrelevant	api-evangelist/software			gh-26
+gh:1382696409	gh	irrelevant	Luissalet/ProsperosHoard			gh-26
+gh:1402901146	gh	irrelevant	orchestor-inc/orchestor-plugin			gh-26
+reg:io.github.Pantani/ableton-mind	reg	direct	io.github.Pantani/ableton-mind	Pantani/ableton-mind	live-mind	reg-1
+reg:io.github.cedrati/ableton-studio-mcp	reg	direct	io.github.cedrati/ableton-studio-mcp	cedrati/ableton-studio-mcp	live-studio	reg-1
+reg:io.github.jefgmz/ableton-cadence	reg	direct	io.github.jefgmz/ableton-cadence	jefgmz/ableton-cadence		reg-1
+reg:io.github.ntworm/ableton-mcp-server	reg	direct	io.github.ntworm/ableton-mcp-server	ntworm/ableton-mcp-server	live-worm	reg-1
+reg:io.github.peterkolbe/ableton-for-ai	reg	direct	io.github.peterkolbe/ableton-for-ai	peterkolbe/ableton-for-ai		reg-1
+reg:io.github.wstierhout/ableton-live-mcp	reg	direct	io.github.wstierhout/ableton-live-mcp	wstierhout/ableton-live-mcp	live-notation	reg-1
+reg:app.favstash/favstash	reg	irrelevant	app.favstash/favstash			reg-2
+reg:com.cvsteps/cvsteps	reg	irrelevant	com.cvsteps/cvsteps			reg-2
+reg:com.hsvstumpguy/booking	reg	irrelevant	com.hsvstumpguy/booking			reg-2
+reg:com.jevstation/mcp	reg	irrelevant	com.jevstation/mcp			reg-2
+reg:com.jmvstream/video-hosting	reg	irrelevant	com.jmvstream/video-hosting			reg-2
+reg:com.mcpdevstore/store	reg	irrelevant	com.mcpdevstore/store			reg-2
+reg:com.newvsts/newvsts	reg	adjacent	com.newvsts/newvsts	com.newvsts/newvsts		reg-2
+reg:com.norvstar/mcp-server	reg	irrelevant	com.norvstar/mcp-server			reg-2
+reg:com.novstr/novstr	reg	irrelevant	com.novstr/novstr			reg-2
+reg:com.nuzzodevstudio/quasar-guide	reg	irrelevant	com.nuzzodevstudio/quasar-guide			reg-2
+reg:com.vstudiodigital/mervext	reg	irrelevant	com.vstudiodigital/mervext			reg-2
+reg:com.wyvstudio/wyvstudio	reg	irrelevant	com.wyvstudio/wyvstudio			reg-2
+reg:dev.workers.nixdevstudio.hire/website-check	reg	irrelevant	dev.workers.nixdevstudio.hire/website-check			reg-2
+reg:info.vstat/traffic	reg	irrelevant	info.vstat/traffic			reg-2
+reg:io.github.AVGVSTVS96/enclave	reg	irrelevant	io.github.AVGVSTVS96/enclave			reg-2
+reg:io.github.Amano-Tooko/devstats-mcp	reg	irrelevant	io.github.Amano-Tooko/devstats-mcp			reg-2
+reg:io.github.Hovsteder/powersun-tron-mcp	reg	irrelevant	io.github.Hovsteder/powersun-tron-mcp			reg-2
+reg:io.github.IsaiahDupree/devstack-mcp	reg	irrelevant	io.github.IsaiahDupree/devstack-mcp			reg-2
+reg:io.github.Sudhanshu5669/devstory	reg	irrelevant	io.github.Sudhanshu5669/devstory			reg-2
+reg:io.github.devstephenke-sys/github-cicd	reg	irrelevant	io.github.devstephenke-sys/github-cicd			reg-2
+reg:io.github.imsrvstv/fixledger-mcp	reg	irrelevant	io.github.imsrvstv/fixledger-mcp			reg-2
+reg:io.github.marcjazz/vstudio	reg	irrelevant	io.github.marcjazz/vstudio			reg-2
+reg:io.github.raulvallejo/devstackpulse	reg	irrelevant	io.github.raulvallejo/devstackpulse			reg-2
+reg:io.github.tvstat1/agent-data-provider	reg	irrelevant	io.github.tvstat1/agent-data-provider			reg-2
+reg:io.github.vstiago/atlas-risco-br	reg	irrelevant	io.github.vstiago/atlas-risco-br			reg-2
+reg:io.github.vstiago/campo-br	reg	irrelevant	io.github.vstiago/campo-br			reg-2
+reg:io.github.vstiago/direitos-br	reg	irrelevant	io.github.vstiago/direitos-br			reg-2
+reg:io.github.vstiago/estudante-br	reg	irrelevant	io.github.vstiago/estudante-br			reg-2
+reg:io.github.vstiago/mei-br	reg	irrelevant	io.github.vstiago/mei-br			reg-2
+reg:io.github.vstockma/handelskalender-api	reg	irrelevant	io.github.vstockma/handelskalender-api			reg-2
+reg:io.github.vstockma/x402-apis	reg	irrelevant	io.github.vstockma/x402-apis			reg-2
+reg:io.github.wfmjvpvst5-sketch/gate-network	reg	irrelevant	io.github.wfmjvpvst5-sketch/gate-network			reg-2
+reg:net.festapp/vstupenky-online	reg	irrelevant	net.festapp/vstupenky-online			reg-2
+reg:nu.avstick/avstick	reg	irrelevant	nu.avstick/avstick			reg-2
+reg:ru.sm-devstudio/upravlyay-ai	reg	irrelevant	ru.sm-devstudio/upravlyay-ai			reg-2
+reg:xyz.tavlas/rackwright-vst3-effects	reg	direct	xyz.tavlas/rackwright-vst3-effects	xyz.tavlas/rackwright-vst3-effects	rackwright	reg-2 reg-3
+reg:xyz.uvstack/uvmcp	reg	irrelevant	xyz.uvstack/uvmcp			reg-2
+reg:io.github.AllegroMoltoV/audio-plugin-soko-kun	reg	adjacent	io.github.AllegroMoltoV/audio-plugin-soko-kun	AllegroMoltoV/audio-plugin-soko-kun	soko	reg-5
+reg:com.dawloom/mcp	reg	irrelevant	com.dawloom/mcp			reg-6
+reg:com.dawnstats/dawnstats	reg	irrelevant	com.dawnstats/dawnstats			reg-6
+reg:com.deerdawn/deerdawn	reg	irrelevant	com.deerdawn/deerdawn			reg-6
+reg:com.doseedo/daw-sessions	reg	direct	com.doseedo/daw-sessions	com.doseedo/daw-sessions		reg-6
+reg:com.floridawaterdamagecost/site	reg	irrelevant	com.floridawaterdamagecost/site			reg-6
+reg:com.foldawish/ecards	reg	irrelevant	com.foldawish/ecards			reg-6
+reg:com.houstonsignsandawnings/docs-mcp	reg	irrelevant	com.houstonsignsandawnings/docs-mcp			reg-6
+reg:com.houstonsignsandawnings/mcp	reg	irrelevant	com.houstonsignsandawnings/mcp			reg-6
+reg:com.istdawas/shop-check	reg	irrelevant	com.istdawas/shop-check			reg-6
+reg:com.jobboardawards/mcp	reg	irrelevant	com.jobboardawards/mcp			reg-6
+reg:com.jobboardawards/mcp-owner	reg	irrelevant	com.jobboardawards/mcp-owner			reg-6
+reg:com.padawanconsulting/agentstall	reg	irrelevant	com.padawanconsulting/agentstall			reg-6
+reg:com.roledawn/mcp	reg	irrelevant	com.roledawn/mcp			reg-6
+reg:com.vedaword/library	reg	irrelevant	com.vedaword/library			reg-6
+reg:com.vendawallet/vendawallet	reg	irrelevant	com.vendawallet/vendawallet			reg-6
+reg:dev.southern-light.mcp/marsdawn	reg	irrelevant	dev.southern-light.mcp/marsdawn			reg-6
+reg:io.github.AMEOBIUS/opendaw-mcp	reg	direct	io.github.AMEOBIUS/opendaw-mcp	AMEOBIUS/opendaw-mcp		reg-6
+reg:io.github.Dawaxwx/dmarc-spf-audit	reg	irrelevant	io.github.Dawaxwx/dmarc-spf-audit			reg-6
+reg:io.github.Dawaxwx/email-check	reg	irrelevant	io.github.Dawaxwx/email-check			reg-6
+reg:io.github.Dawaxwx/exif-strip	reg	irrelevant	io.github.Dawaxwx/exif-strip			reg-6
+reg:io.github.Dawaxwx/extrait-structure	reg	irrelevant	io.github.Dawaxwx/extrait-structure			reg-6
+reg:io.github.Dawaxwx/html-vers-markdown	reg	irrelevant	io.github.Dawaxwx/html-vers-markdown			reg-6
+reg:io.github.Dawaxwx/ics-evenement	reg	irrelevant	io.github.Dawaxwx/ics-evenement			reg-6
+reg:io.github.Dawaxwx/phone-format-check	reg	irrelevant	io.github.Dawaxwx/phone-format-check			reg-6
+reg:io.github.Dawaxwx/schema-jsonld-agent	reg	irrelevant	io.github.Dawaxwx/schema-jsonld-agent			reg-6
+reg:io.github.Dawaxwx/structured-data-check	reg	irrelevant	io.github.Dawaxwx/structured-data-check			reg-6
+reg:io.github.Dawaxwx/taxonomie-produit	reg	irrelevant	io.github.Dawaxwx/taxonomie-produit			reg-6
+reg:io.github.Dawncoral/wallaby-memory	reg	irrelevant	io.github.Dawncoral/wallaby-memory			reg-6
+reg:io.github.DawnofGenX/citesure	reg	irrelevant	io.github.DawnofGenX/citesure			reg-6
+reg:io.github.DingDawg-dev/dingdawg-compliance	reg	irrelevant	io.github.DingDawg-dev/dingdawg-compliance			reg-6
+reg:io.github.DingDawg-dev/dingdawg-finance-agent	reg	irrelevant	io.github.DingDawg-dev/dingdawg-finance-agent			reg-6
+reg:io.github.DingDawg-dev/dingdawg-healthcare-agent	reg	irrelevant	io.github.DingDawg-dev/dingdawg-healthcare-agent			reg-6
+reg:io.github.Hadeva-Dev/dawnmere-connector	reg	irrelevant	io.github.Hadeva-Dev/dawnmere-connector			reg-6
+reg:io.github.LF-Labs-Inc/dawnmere-connector	reg	irrelevant	io.github.LF-Labs-Inc/dawnmere-connector			reg-6
+reg:io.github.MuhammadAwais98/agentscout	reg	irrelevant	io.github.MuhammadAwais98/agentscout			reg-6
+reg:io.github.Oceans-Niagara/gardawg	reg	irrelevant	io.github.Oceans-Niagara/gardawg			reg-6
+reg:io.github.Podawaa/linkedin-mcp	reg	irrelevant	io.github.Podawaa/linkedin-mcp			reg-6
+reg:io.github.ahmadelhendawy1/ai4edutech	reg	irrelevant	io.github.ahmadelhendawy1/ai4edutech			reg-6
+reg:io.github.carldaws/squiggles	reg	irrelevant	io.github.carldaws/squiggles			reg-6
+reg:io.github.davy90060-png/ai-new-dawn	reg	irrelevant	io.github.davy90060-png/ai-new-dawn			reg-6
+reg:io.github.dawestheperson/kronos	reg	irrelevant	io.github.dawestheperson/kronos			reg-6
+reg:io.github.dawitlabs/capsule	reg	irrelevant	io.github.dawitlabs/capsule			reg-6
+reg:io.github.dawnwood-ai/demusic	reg	adjacent	io.github.dawnwood-ai/demusic	dawnwood-ai/demusic		reg-6
+reg:io.github.dawnwood-ai/dramapack	reg	adjacent	io.github.dawnwood-ai/dramapack	dawnwood-ai/dramapack		reg-6
+reg:io.github.dingdawg/agent-spend-policy-mcp	reg	irrelevant	io.github.dingdawg/agent-spend-policy-mcp			reg-6
+reg:io.github.dingdawg/agent-wallet	reg	irrelevant	io.github.dingdawg/agent-wallet			reg-6
+reg:io.github.dingdawg/dingdawg-code-review	reg	irrelevant	io.github.dingdawg/dingdawg-code-review			reg-6
+reg:io.github.dingdawg/dingdawg-compliance	reg	irrelevant	io.github.dingdawg/dingdawg-compliance			reg-6
+reg:io.github.dingdawg/dingdawg-data-agent	reg	irrelevant	io.github.dingdawg/dingdawg-data-agent			reg-6
+reg:io.github.dingdawg/dingdawg-devops-agent	reg	irrelevant	io.github.dingdawg/dingdawg-devops-agent			reg-6
+reg:io.github.dingdawg/dingdawg-finance-agent	reg	irrelevant	io.github.dingdawg/dingdawg-finance-agent			reg-6
+reg:io.github.dingdawg/dingdawg-governance	reg	irrelevant	io.github.dingdawg/dingdawg-governance			reg-6
+reg:io.github.dingdawg/dingdawg-healthcare-agent	reg	irrelevant	io.github.dingdawg/dingdawg-healthcare-agent			reg-6
+reg:io.github.dingdawg/dingdawg-legal-agent	reg	irrelevant	io.github.dingdawg/dingdawg-legal-agent			reg-6
+reg:io.github.dingdawg/dingdawg-loop	reg	irrelevant	io.github.dingdawg/dingdawg-loop			reg-6
+reg:io.github.dingdawg/dingdawg-marketing-agent	reg	irrelevant	io.github.dingdawg/dingdawg-marketing-agent			reg-6
+reg:io.github.dingdawg/dingdawg-planning-agent	reg	irrelevant	io.github.dingdawg/dingdawg-planning-agent			reg-6
+reg:io.github.dingdawg/dingdawg-sales-agent	reg	irrelevant	io.github.dingdawg/dingdawg-sales-agent			reg-6
+reg:io.github.dingdawg/dingdawg-shield	reg	irrelevant	io.github.dingdawg/dingdawg-shield			reg-6
+reg:io.github.dingdawg/dingdawg-support-agent	reg	irrelevant	io.github.dingdawg/dingdawg-support-agent			reg-6
+reg:io.github.gilesdawe/tokei-agent	reg	irrelevant	io.github.gilesdawe/tokei-agent			reg-6
+reg:io.github.gyatsodawa/dharma-sources	reg	irrelevant	io.github.gyatsodawa/dharma-sources			reg-6
+reg:io.github.hiro5791/tekuteku-daw	reg	direct	io.github.hiro5791/tekuteku-daw	hiro5791/TekutekuDaw		reg-6
+reg:io.github.joshuajdawg0350/j-dawgs-mcp	reg	irrelevant	io.github.joshuajdawg0350/j-dawgs-mcp			reg-6
+reg:io.github.krautdawg/openbetreuung	reg	irrelevant	io.github.krautdawg/openbetreuung			reg-6
+reg:io.github.l33tdawg/sage	reg	irrelevant	io.github.l33tdawg/sage			reg-6
+reg:io.github.maryadawson-code/integritypulse	reg	irrelevant	io.github.maryadawson-code/integritypulse			reg-6
+reg:io.github.maryadawson-code/openclaw-finops	reg	irrelevant	io.github.maryadawson-code/openclaw-finops			reg-6
+reg:io.github.mohammedawny59-beep/quicktiny-gulf	reg	irrelevant	io.github.mohammedawny59-beep/quicktiny-gulf			reg-6
+reg:io.github.ratomirjovanovic/pandaward	reg	irrelevant	io.github.ratomirjovanovic/pandaward			reg-6
+reg:io.github.rydawg5000/teams-facilitator	reg	irrelevant	io.github.rydawg5000/teams-facilitator			reg-6
+reg:io.github.sadri-dridi/tz-america-dawson	reg	irrelevant	io.github.sadri-dridi/tz-america-dawson			reg-6
+reg:io.github.sharozdawa/ai-visibility	reg	irrelevant	io.github.sharozdawa/ai-visibility			reg-6
+reg:io.github.sharozdawa/content-optimizer	reg	irrelevant	io.github.sharozdawa/content-optimizer			reg-6
+reg:io.github.sharozdawa/indexnow	reg	irrelevant	io.github.sharozdawa/indexnow			reg-6
+reg:io.github.sharozdawa/robotstxt-ai	reg	irrelevant	io.github.sharozdawa/robotstxt-ai			reg-6
+reg:io.github.sharozdawa/schema-gen	reg	irrelevant	io.github.sharozdawa/schema-gen			reg-6
+reg:io.github.stockandawe/writing-clinic	reg	irrelevant	io.github.stockandawe/writing-clinic			reg-6
+reg:io.github.topdawgyq/oyapicks-mcp	reg	irrelevant	io.github.topdawgyq/oyapicks-mcp			reg-6
+reg:io.github.tuttidaw/tutticode	reg	direct	io.github.tuttidaw/tutticode	tuttidaw/tutticode		reg-6
+reg:io.github.unihad/unidaw	reg	direct	io.github.unihad/unidaw	unihad/unidaw	unidaw	reg-6
+reg:io.github.vovaflame/lofidaw	reg	direct	io.github.vovaflame/lofidaw	vovaflame/lofidaw-mcp		reg-6
+reg:io.github.youthtrouble/keep-dawdling	reg	irrelevant	io.github.youthtrouble/keep-dawdling			reg-6
+reg:io.usefulapi/fieldaware	reg	irrelevant	io.usefulapi/fieldaware			reg-6
+reg:it.cosedawow/trova-regali	reg	irrelevant	it.cosedawow/trova-regali			reg-6
+reg:ru.pandawed/pandawed	reg	irrelevant	ru.pandawed/pandawed			reg-6
+reg:so.jackdaw/jackdaw	reg	irrelevant	so.jackdaw/jackdaw			reg-6
+reg:space.leadawn/discovery	reg	irrelevant	space.leadawn/discovery			reg-6
+reg:com.twelvetake/reaper-mcp	reg	direct	com.twelvetake/reaper-mcp	TwelveTake-Studios/reaper-mcp	reaper-twelve	reg-7
+reg:eu.harlington.acte/reaper	reg	irrelevant	eu.harlington.acte/reaper			reg-7
+reg:io.github.MagicKingdom33/reaperoracle-agent-data	reg	irrelevant	io.github.MagicKingdom33/reaperoracle-agent-data			reg-7
+reg:io.github.SarutobiSasuke8/reaper-mcp	reg	direct	io.github.SarutobiSasuke8/reaper-mcp	SarutobiSasuke8/reaper-mcp	reaper-ab	reg-7
+reg:io.github.SheepReaper/ewe-watch	reg	irrelevant	io.github.SheepReaper/ewe-watch			reg-7
+reg:io.github.alex-on-ai/webreaper	reg	irrelevant	io.github.alex-on-ai/webreaper			reg-7
+reg:io.github.jordySylva/cybersreapers-alpha	reg	irrelevant	io.github.jordySylva/cybersreapers-alpha			reg-7
+reg:io.github.mechreaper007x/clipacanvas	reg	irrelevant	io.github.mechreaper007x/clipacanvas			reg-7
+reg:io.github.stan220/stainless-reaper-mcp	reg	direct	io.github.stan220/stainless-reaper-mcp	stan220/stainless-reaper-mcp		reg-7
+reg:io.github.systemblueio/deadcat-reaper	reg	direct	io.github.systemblueio/deadcat-reaper	systemblueio/DeadCat		reg-7
+reg:io.github.wretcher207/reaper-daemon	reg	direct	io.github.wretcher207/reaper-daemon	wretcher207/reaper-daemon		reg-7
+reg:store.chaladshop.www/agent-session-reaper	reg	irrelevant	store.chaladshop.www/agent-session-reaper			reg-7
+reg:io.github.zkyron-de/agent-bridge-for-bitwig	reg	direct	io.github.zkyron-de/agent-bridge-for-bitwig	zkyron-de/agent-bridge-for-bitwig	bitwig-agent	reg-8
+reg:io.github.johannhartmann/cubase-mcp	reg	direct	io.github.johannhartmann/cubase-mcp	johannhartmann/cubase-mcp	cubase	reg-9
+reg:io.github.Noirmiles/fl-studio-mcp-tool	reg	direct	io.github.Noirmiles/fl-studio-mcp-tool	Noirmiles/FL-Studio-MCP-Tool		reg-10
+reg:io.github.adam-classic/mcp-server-for-fl-studio	reg	direct	io.github.adam-classic/mcp-server-for-fl-studio	adam-classic/mcp-server-for-fl-studio		reg-10
+reg:io.github.origami-research/fl-studio-agent	reg	direct	io.github.origami-research/fl-studio-agent	origami-research/fl-studio-agent		reg-10
+reg:io.github.synopsys0/postfader-fl-studio-mcp	reg	direct	io.github.synopsys0/postfader-fl-studio-mcp	synopsys0/postfader-fl-studio-mcp	postfader	reg-10
+reg:xyz.tavlas/trackwright-fl-studio	reg	direct	xyz.tavlas/trackwright-fl-studio	xyz.tavlas/trackwright-fl-studio	fl-tw	reg-10
+reg:io.github.purahmanian/flstudio-mcp-mac	reg	direct	io.github.purahmanian/flstudio-mcp-mac	purahmanian/flstudio-mcp-mac		reg-11
+reg:io.github.rosasynthesiz/flstudio-mcp	reg	direct	io.github.rosasynthesiz/flstudio-mcp	rosasynthesiz/flstudio-mcp	fl-mix	reg-11 reg-18
+reg:io.github.MongLong0214/logic-pro-mcp	reg	direct	io.github.MongLong0214/logic-pro-mcp	MongLong0214/logic-pro-mcp	logic-bridge	reg-17
+reg:io.github.koltyj/logic-pro-mcp	reg	direct	io.github.koltyj/logic-pro-mcp	koltyj/logic-pro-mcp	logic-pro	reg-17
+reg:ai.agentutility/mcp-synthforge	reg	adjacent	ai.agentutility/mcp-synthforge	rooz21/x402		reg-18
+reg:ai.saifs/synthetic-data-random-user	reg	irrelevant	ai.saifs/synthetic-data-random-user			reg-18
+reg:ai.synthers/synthers	reg	irrelevant	ai.synthers/synthers			reg-18
+reg:ai.syntheticbrew/syntheticbrew	reg	irrelevant	ai.syntheticbrew/syntheticbrew			reg-18
+reg:ai.synthfolk/directory	reg	irrelevant	ai.synthfolk/directory			reg-18
+reg:app.getstringer/synthesizer	reg	irrelevant	app.getstringer/synthesizer			reg-18
+reg:app.synthroom/synthroom	reg	direct	app.synthroom/synthroom	app.synthroom/synthroom		reg-18
+reg:co.hiasynth/humanity	reg	irrelevant	co.hiasynth/humanity			reg-18
+reg:com.a1syntheticoil/a1-synthetic-oil	reg	irrelevant	com.a1syntheticoil/a1-synthetic-oil			reg-18
+reg:com.blackswancausallabs/medicare-synthetic-mcp	reg	irrelevant	com.blackswancausallabs/medicare-synthetic-mcp			reg-18
+reg:com.flocksynthetics/flock	reg	irrelevant	com.flocksynthetics/flock			reg-18
+reg:com.gatherhq.synthetic/research-reports	reg	irrelevant	com.gatherhq.synthetic/research-reports			reg-18
+reg:com.hergertsynthora/synthora-x402	reg	irrelevant	com.hergertsynthora/synthora-x402			reg-18
+reg:com.synth-lab/synthesis-lab	reg	irrelevant	com.synth-lab/synthesis-lab			reg-18
+reg:com.synthcue/mcp	reg	adjacent	com.synthcue/mcp	synthcue/synthcue-mcp		reg-18
+reg:com.synthexforge.x402/paid-agent-services	reg	irrelevant	com.synthexforge.x402/paid-agent-services			reg-18
+reg:com.synthidx/mcp	reg	irrelevant	com.synthidx/mcp			reg-18
+reg:com.trycloudflare.emails-specializing-icq-internationally/absolute-synthesis-collective	reg	irrelevant	com.trycloudflare.emails-specializing-icq-internationally/absolute-synthesis-collective			reg-18
+reg:com.trycloudflare.nyc-since-pin-membrane/absolute-synthesis-collective	reg	irrelevant	com.trycloudflare.nyc-since-pin-membrane/absolute-synthesis-collective			reg-18
+reg:dev.workers.ultiwrite.saaspocalypse-os/clinical-evidence-synthesis	reg	irrelevant	dev.workers.ultiwrite.saaspocalypse-os/clinical-evidence-synthesis			reg-18
+reg:io.github.3esign/psychosynth	reg	irrelevant	io.github.3esign/psychosynth			reg-18
+reg:io.github.AscentYield/synthetic-datasets	reg	irrelevant	io.github.AscentYield/synthetic-datasets			reg-18
+reg:io.github.Black-Swan-Causal-Labs/medicare-synthetic-mcp	reg	irrelevant	io.github.Black-Swan-Causal-Labs/medicare-synthetic-mcp			reg-18
+reg:io.github.Evozim/body-gesture-synthesizer-mcp	reg	uncertain	io.github.Evozim/body-gesture-synthesizer-mcp	io.github.Evozim/body-gesture-synthesizer-mcp		reg-18
+reg:io.github.NonSynthetic/apex-edge	reg	irrelevant	io.github.NonSynthetic/apex-edge			reg-18
+reg:io.github.NyxSynth/nyxsynth-mcp	reg	irrelevant	io.github.NyxSynth/nyxsynth-mcp			reg-18
+reg:io.github.Synthenova/infiknit	reg	irrelevant	io.github.Synthenova/infiknit			reg-18
+reg:io.github.alphaparkinc/genpark-openapi-spec-to-mcp-tool-synthesizer-skill	reg	irrelevant	io.github.alphaparkinc/genpark-openapi-spec-to-mcp-tool-synthesizer-skill			reg-18
+reg:io.github.asyntheticai/asynthetic	reg	irrelevant	io.github.asyntheticai/asynthetic			reg-18
+reg:io.github.j-river/synthid-remover	reg	irrelevant	io.github.j-river/synthid-remover			reg-18
+reg:io.github.jmendozapuche/latam-fintech-synthetic-data	reg	irrelevant	io.github.jmendozapuche/latam-fintech-synthetic-data			reg-18
+reg:io.github.junct-bot/synthetix-mcp	reg	irrelevant	io.github.junct-bot/synthetix-mcp			reg-18
+reg:io.github.mrfentmen/avisynth-mcp	reg	irrelevant	io.github.mrfentmen/avisynth-mcp			reg-18
+reg:io.github.raulkivi/synth-mcp	reg	adjacent	io.github.raulkivi/synth-mcp	raulkivi/sheet-music-mcp		reg-18
+reg:io.github.sapph1re/feedback-synthesis-mcp	reg	irrelevant	io.github.sapph1re/feedback-synthesis-mcp			reg-18
+reg:io.github.syntheticcfo/syntheticcfo	reg	irrelevant	io.github.syntheticcfo/syntheticcfo			reg-18
+reg:io.github.synthfide/synthfide-mcp	reg	irrelevant	io.github.synthfide/synthfide-mcp			reg-18
+reg:io.github.synthlings/synthlings	reg	adjacent	io.github.synthlings/synthlings	synthlings/synthlings.github.io		reg-18
+reg:io.synthnet/mcp	reg	irrelevant	io.synthnet/mcp			reg-18
+reg:io.usefulapi/synthesia	reg	irrelevant	io.usefulapi/synthesia			reg-18
+reg:is.k01/synthetic-health-data	reg	irrelevant	is.k01/synthetic-health-data			reg-18
+reg:net.nonsynthetic/apex-edge	reg	irrelevant	net.nonsynthetic/apex-edge			reg-18
+reg:org.biobricks/research-synthesis-price-index	reg	irrelevant	org.biobricks/research-synthesis-price-index			reg-18
+reg:org.synthub/osc-bridge	reg	direct	org.synthub/osc-bridge	org.synthub/synthub		reg-18
+reg:org.synthub/synthub	reg	direct	org.synthub/synthub	org.synthub/synthub		reg-18
+reg:space.syntheticuserlab/syntheticuserlab-mcp	reg	irrelevant	space.syntheticuserlab/syntheticuserlab-mcp			reg-18
+reg:xyz.tavlas/presetwright-vital-synth	reg	direct	xyz.tavlas/presetwright-vital-synth	xyz.tavlas/presetwright-vital-synth	pw-vital	reg-18 reg-20
+reg:io.github.Dacryoserum/sesame	reg	irrelevant	io.github.Dacryoserum/sesame			reg-19
+reg:xyz.tavlas/presetwright-serum-1	reg	direct	xyz.tavlas/presetwright-serum-1	xyz.tavlas/presetwright-serum-1	pw-serum-1	reg-19
+reg:xyz.tavlas/presetwright-serum-2	reg	direct	xyz.tavlas/presetwright-serum-2	xyz.tavlas/presetwright-serum-2	pw-serum-2	reg-19
+reg:app.vitalli/mcp	reg	irrelevant	app.vitalli/mcp			reg-20
+reg:app.vitals/storefront-audit	reg	irrelevant	app.vitals/storefront-audit			reg-20
+reg:app.vitals/vitals	reg	irrelevant	app.vitals/vitals			reg-20
+reg:chat.vitalink/vitalink	reg	irrelevant	chat.vitalink/vitalink			reg-20
+reg:co.riftpoint/core-web-vitals	reg	irrelevant	co.riftpoint/core-web-vitals			reg-20
+reg:com.aiplusvitals/vitals	reg	irrelevant	com.aiplusvitals/vitals			reg-20
+reg:com.geoaipilot/google-core-web-vitals	reg	irrelevant	com.geoaipilot/google-core-web-vitals			reg-20
+reg:com.nagakaze.health/vitals-for-ai	reg	irrelevant	com.nagakaze.health/vitals-for-ai			reg-20
+reg:com.olavital/ola	reg	irrelevant	com.olavital/ola			reg-20
+reg:com.olavital/ola-clientas	reg	irrelevant	com.olavital/ola-clientas			reg-20
+reg:com.olavital/ola-duenas	reg	irrelevant	com.olavital/ola-duenas			reg-20
+reg:com.prompttosound/vital	reg	direct	com.prompttosound/vital	com.prompttosound/vital		reg-20
+reg:com.speedvitals/mcp	reg	irrelevant	com.speedvitals/mcp			reg-20
+reg:com.vital-today/news	reg	irrelevant	com.vital-today/news			reg-20
+reg:com.vitalhound/readiness	reg	irrelevant	com.vitalhound/readiness			reg-20
+reg:com.vitalitynode/exchange-rates	reg	irrelevant	com.vitalitynode/exchange-rates			reg-20
+reg:com.vitalsentinel/mcp	reg	irrelevant	com.vitalsentinel/mcp			reg-20
+reg:de.vitality-fit/prices	reg	irrelevant	de.vitality-fit/prices			reg-20
+reg:io.github.Vitalini/ebb-ai	reg	irrelevant	io.github.Vitalini/ebb-ai			reg-20
+reg:io.github.VitalyTolstik/janosik	reg	irrelevant	io.github.VitalyTolstik/janosik			reg-20
+reg:io.github.apatzer/vital-care-finder	reg	irrelevant	io.github.apatzer/vital-care-finder			reg-20
+reg:io.github.contentvitals/seo	reg	irrelevant	io.github.contentvitals/seo			reg-20
+reg:io.github.corewebvitals/coredash	reg	irrelevant	io.github.corewebvitals/coredash			reg-20
+reg:io.github.corewebvitals/state-of-cwv	reg	irrelevant	io.github.corewebvitals/state-of-cwv			reg-20
+reg:io.github.getlarkwright/computer-vitals	reg	irrelevant	io.github.getlarkwright/computer-vitals			reg-20
+reg:io.github.loyd-vitalbridgex/gift-finder	reg	irrelevant	io.github.loyd-vitalbridgex/gift-finder			reg-20
+reg:io.github.machinavitalis/jaxonomy	reg	irrelevant	io.github.machinavitalis/jaxonomy			reg-20
+reg:io.github.mdfifty50-boop/pdf-tables-domains-web-vitals	reg	irrelevant	io.github.mdfifty50-boop/pdf-tables-domains-web-vitals			reg-20
+reg:io.github.open-us-data/wagevitals-mcp	reg	irrelevant	io.github.open-us-data/wagevitals-mcp			reg-20
+reg:io.github.stackvitals/stackvitals	reg	irrelevant	io.github.stackvitals/stackvitals			reg-20
+reg:io.github.stellalytics/core-web-vitals-pagespeed-checker	reg	irrelevant	io.github.stellalytics/core-web-vitals-pagespeed-checker			reg-20
+reg:io.github.surendranb/core-web-vitals-mcp	reg	irrelevant	io.github.surendranb/core-web-vitals-mcp			reg-20
+reg:io.github.tom18a/sitevitals	reg	irrelevant	io.github.tom18a/sitevitals			reg-20
+reg:io.github.vitali87/code-graph-rag	reg	irrelevant	io.github.vitali87/code-graph-rag			reg-20
+reg:io.github.vitaliemiron/cookidoo-mcp	reg	irrelevant	io.github.vitaliemiron/cookidoo-mcp			reg-20
+reg:io.github.vitaliiserbynassisterr/agenttrust	reg	irrelevant	io.github.vitaliiserbynassisterr/agenttrust			reg-20
+reg:io.github.vitalinguist/ukr-vitalinguist-mcp	reg	irrelevant	io.github.vitalinguist/ukr-vitalinguist-mcp			reg-20
+reg:io.github.vitalio-sh/thunderbird-cli	reg	irrelevant	io.github.vitalio-sh/thunderbird-cli			reg-20
+reg:io.github.vitality-wellness/powr	reg	irrelevant	io.github.vitality-wellness/powr			reg-20
+reg:io.github.vitaliyyun/iban-analyzer	reg	irrelevant	io.github.vitaliyyun/iban-analyzer			reg-20
+reg:io.github.vitalsvault/vitals-vault	reg	irrelevant	io.github.vitalsvault/vitals-vault			reg-20
+reg:io.usefulapi/vital	reg	irrelevant	io.usefulapi/vital			reg-20
+reg:uk.co.hervitals/supplement-index	reg	irrelevant	uk.co.hervitals/supplement-index			reg-20
+reg:app.midiai/game-audio	reg	direct	app.midiai/game-audio	app.midiai/game-audio		reg-21
+reg:com.editmidi/editmidi-mcp	reg	direct	com.editmidi/editmidi-mcp	CharlieLZ/editmidi.com		reg-21
+reg:com.musicbun/audio-to-midi-converter	reg	direct	com.musicbun/audio-to-midi-converter	com.musicbun/audio-to-midi-converter		reg-21
+reg:com.smidity/fivem-studio	reg	irrelevant	com.smidity/fivem-studio			reg-21
+reg:com.tunewing/midi	reg	direct	com.tunewing/midi	com.tunewing/midi		reg-21
+reg:io.github.dwlayton/dermidia	reg	irrelevant	io.github.dwlayton/dermidia			reg-21
+reg:io.github.dwlayton/dermidia-dry-skin-forecast-indoor-drying	reg	irrelevant	io.github.dwlayton/dermidia-dry-skin-forecast-indoor-drying			reg-21
+reg:io.github.ermultimidia/deepsfetch	reg	irrelevant	io.github.ermultimidia/deepsfetch			reg-21
+reg:io.github.julienhalgand/musictomidi	reg	direct	io.github.julienhalgand/musictomidi	julienhalgand/musictomidi-mcp		reg-21
+reg:io.github.memeanalyst/audio-to-midi-converter-mcp	reg	direct	io.github.memeanalyst/audio-to-midi-converter-mcp	memeanalyst/audio-to-midi-converter-mcp		reg-21
+reg:io.github.mrfentmen/midi-tools-mcp	reg	adjacent	io.github.mrfentmen/midi-tools-mcp	mrfentmen/midi-tools-mcp		reg-21
+reg:io.github.mrfentmen/nursery-humidity-guide-mcp	reg	irrelevant	io.github.mrfentmen/nursery-humidity-guide-mcp			reg-21
+reg:io.github.shop-tour/intelimidia	reg	irrelevant	io.github.shop-tour/intelimidia			reg-21
+reg:pro.filmidi/filmidi	reg	irrelevant	pro.filmidi/filmidi			reg-21
+reg:pro.midiflow/midiflow	reg	direct	pro.midiflow/midiflow	high5-ventures/midiflow-mcp-releases	midiflow	reg-21
+reg:se.bilsmidigt/lager	reg	irrelevant	se.bilsmidigt/lager			reg-21
+reg:xyz.tavlas/groovewright-midi	reg	direct	xyz.tavlas/groovewright-midi	xyz.tavlas/groovewright-midi	groovewright	reg-21
+reg:com.kontaktuai/buscapiso	reg	irrelevant	com.kontaktuai/buscapiso			reg-22
+reg:io.github.felixbaumannkontakt-tech/nexora	reg	irrelevant	io.github.felixbaumannkontakt-tech/nexora			reg-22
+reg:io.sslip.186-246-5-22.kontaktnaya/electronics-workshop-pcb-assembly-soldering-moscow	reg	irrelevant	io.sslip.186-246-5-22.kontaktnaya/electronics-workshop-pcb-assembly-soldering-moscow			reg-22
+reg:io.sslip.186-246-5-22.kontaktnaya/hardware-prototyping-moscow	reg	irrelevant	io.sslip.186-246-5-22.kontaktnaya/hardware-prototyping-moscow			reg-22
+reg:pl.sebastianmusial/kontakt	reg	irrelevant	pl.sebastianmusial/kontakt			reg-22
+reg:com.sunsetmixing/site-mcp	reg	adjacent	com.sunsetmixing/site-mcp	com.sunsetmixing/site-mcp		reg-24
+reg:io.github.matiasbarrios/magical-mixing-mcp	reg	adjacent	io.github.matiasbarrios/magical-mixing-mcp	matiasbarrios/magical-mixing-mcp		reg-24
+reg:io.github.amineutron/catt-mcp	reg	irrelevant	io.github.amineutron/catt-mcp			reg-26
+reg:io.github.amineutron/denon-mcp	reg	irrelevant	io.github.amineutron/denon-mcp			reg-26
+reg:io.github.amineutron/fedora-agents	reg	irrelevant	io.github.amineutron/fedora-agents			reg-26
+reg:io.github.amineutron/mcp-agent-template	reg	irrelevant	io.github.amineutron/mcp-agent-template			reg-26
+reg:io.github.amineutron/mcp-tracking	reg	irrelevant	io.github.amineutron/mcp-tracking			reg-26
+reg:io.github.amineutron/pylips-mcp	reg	irrelevant	io.github.amineutron/pylips-mcp			reg-26
+reg:com.daycareproven/child-care-california	reg	irrelevant	com.daycareproven/child-care-california			reg-32
+reg:com.fileproapp/filesharepro	reg	irrelevant	com.fileproapp/filesharepro			reg-32
+reg:com.preproomai/preproom	reg	irrelevant	com.preproomai/preproom			reg-32
+reg:com.pureprocoatingco/estimates	reg	irrelevant	com.pureprocoatingco/estimates			reg-32
+reg:com.storeprospects/mcp	reg	irrelevant	com.storeprospects/mcp			reg-32
+reg:dev.mayleaf/fireproofquote	reg	irrelevant	dev.mayleaf/fireproofquote			reg-32
+reg:fr.scoreprotect/assurance	reg	irrelevant	fr.scoreprotect/assurance			reg-32
+reg:io.github.CloudCorpRecords/reprocheck	reg	irrelevant	io.github.CloudCorpRecords/reprocheck			reg-32
+reg:io.github.asampat3090/scoreproof	reg	direct	io.github.asampat3090/scoreproof	asampat3090/scoreproof		reg-32
+reg:io.github.dev-shiki/gh-repro	reg	irrelevant	io.github.dev-shiki/gh-repro			reg-32
+reg:io.github.mattyb12345nyc/futureproof-aeo	reg	irrelevant	io.github.mattyb12345nyc/futureproof-aeo			reg-32
+reg:io.github.tcgtracker-boop/offshoreproz-agent-api	reg	irrelevant	io.github.tcgtracker-boop/offshoreproz-agent-api			reg-32
+reg:io.github.thinkalim/ai-video-preproduction	reg	irrelevant	io.github.thinkalim/ai-video-preproduction			reg-32
+reg:io.github.vei66rus/reproleaf	reg	irrelevant	io.github.vei66rus/reproleaf			reg-32
+reg:ly.clinical.api-preprod/clinically-api	reg	irrelevant	ly.clinical.api-preprod/clinically-api			reg-32
+reg:app.hyperwave.www/wavetable-tools	reg	adjacent	app.hyperwave.www/wavetable-tools	app.hyperwave.www/wavetable-tools		reg-33
+reg:dev.workers.spaceplant-roadops.studio-producer-si/game-audio-sound-design-sfx	reg	adjacent	dev.workers.spaceplant-roadops.studio-producer-si/game-audio-sound-design-sfx	dev.workers.spaceplant-roadops.studio-producer-si/game-audio-sound-design-sfx		reg-34
+reg:io.github.MaksimVerzakov/ep2350-sound-designer	reg	adjacent	io.github.MaksimVerzakov/ep2350-sound-designer	MaksimVerzakov/EP-2350-FX-Tool		reg-34
+web:w0001	web	direct	github.com/T-Rzeznik/reaper-mcp	T-Rzeznik/reaper-mcp	reaper-fx	github-1 github-3 github-4 awesome-1 awesome-3 awesome-4
+web:w0002	web	direct	github.com/blackwell-systems/mcp-vst-sidechain	blackwell-systems/mcp-vst-sidechain	sidechain	github-1 awesome-1
+web:w0003	web	direct	github.com/Generous-Corp/pulp/blob/main/docs/guides/plugin-interrogation.md	Generous-Corp/pulp		github-1
+web:w0004	web	direct	github.com/T-Rzeznik/reaper-mcp/blob/main/README.md	T-Rzeznik/reaper-mcp	reaper-fx	github-1 awesome-1 awesome-3 awesome-4
+web:w0005	web	adjacent	github.com/mgth/unsampled-piano	mgth/unsampled-piano		github-1 awesome-1
+web:w0006	web	direct	github.com/Vybecode-LTD/AudioPlugInMCP	Vybecode-LTD/AudioPlugInMCP	audioplugin	github-1 awesome-1
+web:w0007	web	adjacent	github.com/gmoddev/MusicMCP/blob/main/docs/Phase15Vst3Instruments.md	gmoddev/MusicMCP		github-1
+web:w0008	web	adjacent	github.com/danja/downspout/blob/main/docs/pages/composing.md	danja/downspout		github-1 github-5 awesome-1
+web:w0009	web	direct	github.com/buntec/live-mcp	buntec/live-mcp	live-ear	github-1 awesome-1
+web:w0010	web	direct	github.com/buntec/live-mcp/blob/main/README.md	buntec/live-mcp	live-ear	github-1 awesome-1
+web:w0011	web	adjacent	github.com/kshoji/Unity-VST3-Bridge/blob/main/README.md	kshoji/Unity-VST3-Bridge		github-1
+web:w0012	web	direct	github.com/simply-audio/nexus	simply-audio/nexus	nexus	github-1
+web:w0013	web	direct	github.com/b4blue/fender-studio-mcp	b4blue/fender-studio-mcp		github-1
+web:w0014	web	direct	github.com/dev-universe/fender-studio-pro-mcp	dev-universe/fender-studio-pro-mcp	fender	github-1
+web:w0015	web	direct	github.com/xDarkzx/Reaper-MCP/blob/main/README.md	xDarkzx/Reaper-MCP	reaper-plugins	github-2 github-3 github-4 awesome-2
+web:w0016	web	adjacent	github.com/AudialAI/audial-mcp	AudialAI/audial-mcp		github-2
+web:w0017	web	direct	github.com/cedrati/ableton-studio-mcp	cedrati/ableton-studio-mcp	live-studio	github-2 github-3 awesome-2 awesome-5
+web:w0018	web	direct	github.com/origami-research/fl-studio-agent/blob/main/README.md	origami-research/fl-studio-agent		github-2 awesome-2
+web:w0019	web	adjacent	github.com/AudialAI/audial-mcp/blob/main/README.md	AudialAI/audial-mcp		github-2
+web:w0020	web	direct	github.com/TwelveTake-Studios/reaper-mcp	TwelveTake-Studios/reaper-mcp	reaper-twelve	github-2 github-3
+web:w0021	web	direct	github.com/xdarkzx/reaper-mcp	xDarkzx/Reaper-MCP	reaper-plugins	github-2 awesome-5
+web:w0022	web	direct	github.com/cedrati/ableton-studio-mcp/blob/main/README.md	cedrati/ableton-studio-mcp	live-studio	github-2 awesome-3
+web:w0023	web	direct	github.com/ZipseLu/lmms-mcp	ZipseLu/lmms-mcp	lmms	github-2
+web:w0024	web	direct	github.com/ptaczek/daw-mcp/blob/main/README.md	ptaczek/daw-mcp		github-2
+web:w0025	web	adjacent	github.com/linxule/mcp-music-studio	linxule/mcp-music-studio		github-2 awesome-2
+web:w0026	web	direct	github.com/TwelveTake-Studios/reaper-mcp/blob/main/README.md	TwelveTake-Studios/reaper-mcp	reaper-twelve	github-2 github-3 github-4
+web:w0027	web	direct	github.com/jagdeepsinghdev/fl-studio-mcp/blob/main/README.md	jagdeepsinghdev/fl-studio-mcp		github-2 awesome-2
+web:w0028	web	direct	github.com/muser-audio/muser	muser-audio/muser	muser	github-2 awesome-2
+web:w0029	web	direct	github.com/rfhits/orchestra	rfhits/orchestra		github-3 awesome-3
+web:w0030	web	direct	github.com/vecnode/dawmcp	vecnode/dawmcp		github-3
+web:w0031	web	index	github.com/iflow-mcp/twelvetake-studios-reaper-mcp		reaper-twelve	github-3 awesome-4
+web:w0032	web	direct	github.com/fadelabs/phantom/blob/main/CLAUDE.md	fadelabs/phantom	phantom	github-3
+web:w0033	web	direct	github.com/inseglet-audio/inseglet	inseglet-audio/inseglet		github-3
+web:w0034	web	direct	github.com/elleural/ableton-mcp	elleural/ableton-mcp		github-3 awesome-3 awesome-4
+web:w0035	web	direct	github.com/xDarkzx/Reaper-MCP	xDarkzx/Reaper-MCP	reaper-plugins	github-3 github-4 awesome-2 awesome-3
+web:w0036	web	adjacent	github.com/Controlla-Inc/ai-agent-plugins	Controlla-Inc/ai-agent-plugins		github-3 awesome-3
+web:w0037	web	direct	github.com/bonfire-systems/reaper-mcp	bonfire-systems/reaper-mcp		github-3
+web:w0038	web	adjacent	github.com/CouraLabs/OpenMixing	CouraLabs/OpenMixing		github-4 awesome-4
+web:w0039	web	direct	github.com/austinginder/wavelength	austinginder/wavelength		github-4
+web:w0040	web	direct	github.com/BanneBanning/logician-mcp	BanneBanning/logician-mcp	logician	github-4 awesome-4
+web:w0041	web	direct	github.com/kryptccgit/KryStudio/blob/main/docs/MCP.md	kryptccgit/KryStudio		github-4
+web:w0042	web	adjacent	github.com/SarutobiSasuke8/lmms-mcp	SarutobiSasuke8/lmms-mcp		github-4 awesome-4
+web:w0043	web	direct	github.com/elleural/ableton-mcp/blob/main/README.md	elleural/ableton-mcp		github-4 awesome-3 awesome-4
+web:w0044	web	direct	github.com/johannhartmann/cubase-mcp/blob/main/docs/tools.md	johannhartmann/cubase-mcp	cubase	github-4
+web:w0045	web	direct	github.com/fadelabs/phantom	fadelabs/phantom	phantom	github-4
+web:w0046	web	direct	github.com/flujo-app/mcp-audio-studio-mcpapp	flujo-app/mcp-audio-studio-mcpapp		github-4 awesome-3 awesome-4
+web:w0047	web	adjacent	github.com/doseedo/skills	com.doseedo/daw-sessions		github-4
+web:w0048	web	direct	github.com/agrathwohl/carla-mcp-server	agrathwohl/carla-mcp-server	carla	github-5
+web:w0049	web	index	github.com/topics/vst-host			github-5
+web:w0050	web	direct	github.com/vaporif/mcp-server-ableton	vaporif/mcp-server-ableton		github-5
+web:w0051	web	adjacent	github.com/transit-audio/transit/blob/main/docs/mcp.md	transit-audio/transit		github-5
+web:w0052	web	direct	github.com/juampicosta/ableton-mcp	juampicosta/ableton-mcp		github-5
+web:w0053	web	direct	github.com/WeModulate/bitwig-mcp-server/blob/main/README.md	WeModulate/bitwig-mcp-server		github-5 awesome-3
+web:w0054	web	direct	github.com/karl-andres/fl-studio-mcp/blob/main/README.md	karl-andres/fl-studio-mcp		github-5
+web:w0055	web	direct	github.com/heshengtao/ai-daw	heshengtao/ai-daw		github-5
+web:w0056	web	direct	github.com/us/abletonMCP/blob/main/README.md	us/abletonMCP		github-5 awesome-3
+web:w0057	web	adjacent	github.com/iPlug3	iPlug3		github-5
+web:w0058	web	adjacent	github.com/teemow/mcp-midi-controller	teemow/mcp-midi-controller		github-5
+web:w0059	web	direct	github.com/mumumedia/studioworks-core	mumumedia/studioworks-core		github-5
+web:w0060	web	direct	github.com/shvaykovski/reaper-daw-mcp-server	shvaykovski/reaper-daw-mcp-server		github-5 awesome-1 awesome-3
+web:w0061	web	index	gitlab.com/explore/projects/topics/clap			gitlab-1
+web:w0062	web	index	gitlab.com/explore/projects/topics/JUCE			gitlab-1
+web:w0063	web	index	gitlab.com/explore/projects/topics/JUCE		apc	gitlab-1 gitlab-2
+web:w0064	web	index	gitlab.com/explore/projects/topics/cmake		apc	gitlab-1
+web:w0065	web	index	gitlab.com/explore/projects/topics/mcp		apc	gitlab-1
+web:w0066	web	index	gitlab.com/explore/projects/topics/cmake		apc	gitlab-1
+web:w0067	web	index	gitlab.com/explore/projects/topics/JUCE		apc	gitlab-1
+web:w0068	web	index	gitlab.com/explore/projects/topics/cmake		apc	gitlab-1
+web:w0069	web	index	gitlab.com/explore/projects/topics/mcp		apc	gitlab-1
+web:w0070	web	index	gitlab.com/explore/projects/topics/cmake		apc	gitlab-1
+web:w0071	web	index	gitlab.com/explore/projects/topics/cmake		apc	gitlab-1
+web:w0072	web	index	gitlab.com/explore/projects/topics/cmake		apc	gitlab-1
+web:w0073	web	index	gitlab.com/explore/projects/topics/JUCE			gitlab-1
+web:w0074	web	index	gitlab.com/explore/projects/topics/cmake		apc	gitlab-1
+web:w0075	web	index	gitlab.com/explore/projects/topics/audio			gitlab-2
+web:w0076	web	index	gitlab.com/explore/projects/topics/audio			gitlab-2
+web:w0077	web	index	gitlab.com/explore/projects/topics/audio			gitlab-2 gitlab-4
+web:w0078	web	index	gitlab.com/explore/projects/topics/Antigravity			gitlab-2
+web:w0079	web	index	gitlab.com/explore/projects/topics/ai-agent			gitlab-2 gitlab-4
+web:w0080	web	index	gitlab.com/explore/projects/topics/Antigravity			gitlab-2
+web:w0081	web	index	gitlab.com/explore/projects/topics/Antigravity			gitlab-2
+web:w0082	web	index	gitlab.com/explore/projects/topics/sound			gitlab-2
+web:w0083	web	index	gitlab.com/explore/projects/topics/audio			gitlab-2 gitlab-3 gitlab-4
+web:w0084	web	index	gitlab.com/explore/projects/topics/Antigravity			gitlab-2
+web:w0085	web	index	gitlab.com/explore/projects/topics/Antigravity			gitlab-2
+web:w0086	web	index	gitlab.com/explore/projects/topics/music-production			gitlab-2
+web:w0087	web	index	gitlab.com/explore/projects/topics/mcp			gitlab-2
+web:w0088	web	index	gitlab.com/explore/projects/topics/Automation			gitlab-3
+web:w0089	web	index	gitlab.com/explore/projects/topics/ai-agent			gitlab-3
+web:w0090	web	index	gitlab.com/explore/projects/topics/DAW			gitlab-3
+web:w0091	web	index	gitlab.com/explore/projects/topics/ai-agent			gitlab-3
+web:w0092	web	index	gitlab.com/explore/projects/topics/music-production			gitlab-3
+web:w0093	web	index	gitlab.com/explore/projects/topics/music-production			gitlab-3
+web:w0094	web	index	gitlab.com/explore/projects/topics/Automation			gitlab-3
+web:w0095	web	index	gitlab.com/explore/projects/topics/ai-agent			gitlab-3
+web:w0096	web	index	gitlab.com/explore/projects/topics/audio			gitlab-3 gitlab-4
+web:w0097	web	index	gitlab.com/explore/projects/topics/ai-agent			gitlab-3
+web:w0098	web	index	gitlab.com/explore/projects/topics/MCP-server			gitlab-3
+web:w0099	web	index	gitlab.com/explore/projects/topics/music-production			gitlab-3
+web:w0100	web	index	gitlab.com/explore/projects/topics/automation			gitlab-3
+web:w0101	web	index	gitlab.com/explore/projects/topics/ai-agent			gitlab-4
+web:w0102	web	index	gitlab.com/explore/projects/topics/ai-agent			gitlab-4
+web:w0103	web	index	gitlab.com/explore/projects/topics/ai-agent			gitlab-4
+web:w0104	web	index	gitlab.com/explore/projects/topics/ai-agent			gitlab-4
+web:w0105	web	index	gitlab.com/explore/projects/topics/ai-agent			gitlab-4
+web:w0106	web	index	gitlab.com/explore/projects/topics/playwright			gitlab-4
+web:w0107	web	index	gitlab.com/explore/projects/topics/ai-agent			gitlab-4
+web:w0108	web	index	gitlab.com/explore/projects/topics/music-production			gitlab-4
+web:w0109	web	index	gitlab.com/explore/projects/topics/playwright			gitlab-4
+web:w0110	web	index	gitlab.com/explore/projects/topics/audio			gitlab-4
+web:w0111	web	index	gitlab.com/explore/projects/topics/mcp			gitlab-5
+web:w0112	web	index	gitlab.com/explore/projects/topics/mcp		apc	gitlab-5
+web:w0113	web	index	gitlab.com/explore/projects/topics/MCP-server			gitlab-5
+web:w0114	web	index	gitlab.com/explore/projects/topics/MCP-server			gitlab-5
+web:w0115	web	index	gitlab.com/explore/projects/topics/ai-agents			gitlab-5
+web:w0116	web	index	gitlab.com/explore/projects/topics/claude-code			gitlab-5
+web:w0117	web	index	gitlab.com/explore/projects/topics/anthropic			gitlab-5
+web:w0118	web	index	gitlab.com/explore/projects/topics/cursor			gitlab-5
+web:w0119	web	index	gitlab.com/explore/projects/topics/mcp			gitlab-5
+web:w0120	web	index	gitlab.com/explore/projects/topics/claude			gitlab-5
+web:w0121	web	index	gitlab.com/explore/projects/topics/ai-agents			gitlab-5
+web:w0122	web	index	gitlab.com/explore/projects/topics/mcp			gitlab-5
+web:w0123	web	index	gitlab.com/explore/projects/topics/ai-agents			gitlab-5
+web:w0124	web	index	gitlab.com/explore/projects/topics/ai-agents			gitlab-5
+web:w0125	web	irrelevant	docs.codeberg.org/			codeberg-2
+web:w0126	web	irrelevant	docs.codeberg.org/getting-started/licensing/			codeberg-2
+web:w0127	web	irrelevant	docs.codeberg.org/markdown/using-links/			codeberg-2
+web:w0128	web	irrelevant	docs.codeberg.org/ci/agents/			codeberg-2
+web:w0129	web	irrelevant	docs.codeberg.org/contact/			codeberg-2
+web:w0130	web	irrelevant	docs.codeberg.org/getting-started/wiki/			codeberg-2
+web:w0131	web	irrelevant	docs.codeberg.org/getting-started/issue-tracking-basics/			codeberg-2
+web:w0132	web	irrelevant	docs.codeberg.org/faq/			codeberg-2
+web:w0133	web	irrelevant	docs.codeberg.org/getting-started/faq/			codeberg-2
+web:w0134	web	irrelevant	docs.codeberg.org/git/clone-commit-via-web/			codeberg-2
+web:w0135	web	irrelevant	docs.codeberg.org/getting-started/what-is-codeberg/			codeberg-2
+web:w0136	web	irrelevant	docs.codeberg.org/advanced/access-token/			codeberg-2
+web:w0137	web	irrelevant	gitee.com/Zhsekko/live2d-assistant			gitee-1
+web:w0138	web	irrelevant	gitee.com/HBAI-Ltd/Toonflow-app/blob/master/packages/mcp/README.md			gitee-1 gitee-3
+web:w0139	web	irrelevant	gitee.com/zhuzepeng/live2d-assistant			gitee-1
+web:w0140	web	irrelevant	gitee.com/dingluo_wangdh			gitee-1
+web:w0141	web	irrelevant	blog.gitee.com/2026/01/26/claude-code-code-security-dilemma-complete-plugins-unavoidable-model-hallucinations/			gitee-1
+web:w0142	web	irrelevant	gitee.com/liulong_oschina/worm-vue3-print/releases			gitee-1 gitee-3
+web:w0143	web	irrelevant	gitee.com/magicxie/claude-code_java			gitee-1
+web:w0144	web	irrelevant	gitee.com/jiaopengzi/pbi-utils/blob/main/AGENTS.md			gitee-1
+web:w0145	web	irrelevant	gitee.com/wendaoai/wendao-content-workbench/releases			gitee-1
+web:w0146	web	irrelevant	gitee.com/coder_home/mcp-upload/blob/main/README.md			gitee-1
+web:w0147	web	irrelevant	gitee.com/gitee_he/max-ide-release			gitee-2
+web:w0148	web	adjacent	gitee.com/modstart-lib/aigcpanel/releases	modstart-lib/aigcpanel		gitee-2
+web:w0149	web	irrelevant	gitee.com/test-dev-qa/unit-runner/wikis			gitee-2
+web:w0150	web	index	gitee.com/erha/stared_projects			gitee-2
+web:w0151	web	index	gitee.com/erha/starred			gitee-2
+web:w0152	web	irrelevant	gitee.com/buxuku/SmartSub/blob/main/README.md			gitee-2 gitee-4
+web:w0153	web	irrelevant	gitee.com/boomer001/MikuMikuAR			gitee-2 gitee-4 gitee-5
+web:w0154	web	adjacent	gitee.com/sky8652/yovoice	sky8652/yovoice		gitee-2
+web:w0155	web	adjacent	gitee.com/damoshen2/st-immersive-sound	damoshen2/st-immersive-sound		gitee-2
+web:w0156	web	index	gitee.com/explore/multimedia			gitee-2
+web:w0157	web	irrelevant	gitee.com/pi-lab/machinelearning_notebook/blob/master/references_tips/AI_dev.md			gitee-3
+web:w0158	web	irrelevant	gitee.com/chuaxi/xiaohongshu-mcp			gitee-3
+web:w0159	web	irrelevant	gitee.com/liyupi/vibefather			gitee-3
+web:w0160	web	index	ai.gitee.com/appstore			gitee-3
+web:w0161	web	index	gitee.com/explore/topic/MCP-Server			gitee-3
+web:w0162	web	irrelevant	gitee.com/buxuku/SmartSub			gitee-4
+web:w0163	web	irrelevant	gitee.com/xllyxx/cursor-swarm-agent			gitee-4
+web:w0164	web	irrelevant	gitee.com/browserwing/browserwing/releases			gitee-4
+web:w0165	web	irrelevant	gitee.com/gyhkevin/ai-agent-book/blob/main/book/chapter4.md			gitee-4
+web:w0166	web	index	gitee.com/explore/fireboomio			gitee-5
+web:w0167	web	adjacent	gitee.com/zhyqieqie/ACE-Step	ACE-Step		gitee-5
+web:w0168	web	index	gitee.com/masx200/awesome-mcp-servers			gitee-5
+web:w0169	web	index	gitee.com/explore/all			gitee-5
+web:w0170	web	index	registry.modelcontextprotocol.io/			mcp-registry-2 mcp-registry-4 mcp-registry-5
+web:w0171	web	index	registry.modelcontextprotocol.io/			mcp-registry-2 mcp-registry-5
+web:w0172	web	index	registry.modelcontextprotocol.io/			mcp-registry-2 mcp-registry-4 mcp-registry-5
+web:w0173	web	index	registry.modelcontextprotocol.io/			mcp-registry-2
+web:w0174	web	index	registry.modelcontextprotocol.io/			mcp-registry-2 mcp-registry-3 mcp-registry-4
+web:w0175	web	index	registry.modelcontextprotocol.io/			mcp-registry-2 mcp-registry-3 mcp-registry-4 mcp-registry-5
+web:w0176	web	index	registry.modelcontextprotocol.io/			mcp-registry-2 mcp-registry-3 mcp-registry-4
+web:w0177	web	index	registry.modelcontextprotocol.io/			mcp-registry-2 mcp-registry-4
+web:w0178	web	index	registry.modelcontextprotocol.io/			mcp-registry-2
+web:w0179	web	index	registry.modelcontextprotocol.io/			mcp-registry-2 mcp-registry-3 mcp-registry-4 mcp-registry-5
+web:w0180	web	index	registry.modelcontextprotocol.io/			mcp-registry-2
+web:w0181	web	index	registry.modelcontextprotocol.io/			mcp-registry-2 mcp-registry-3 mcp-registry-4
+web:w0182	web	index	registry.modelcontextprotocol.io/			mcp-registry-2 mcp-registry-3 mcp-registry-4
+web:w0183	web	index	registry.modelcontextprotocol.io/			mcp-registry-2 mcp-registry-3
+web:w0184	web	index	registry.modelcontextprotocol.io/			mcp-registry-3 mcp-registry-5
+web:w0185	web	index	registry.modelcontextprotocol.io/			mcp-registry-3 mcp-registry-4
+web:w0186	web	index	registry.modelcontextprotocol.io/			mcp-registry-3 mcp-registry-4 mcp-registry-5
+web:w0187	web	index	registry.modelcontextprotocol.io/			mcp-registry-3 mcp-registry-5
+web:w0188	web	index	registry.modelcontextprotocol.io/			mcp-registry-3
+web:w0189	web	index	registry.modelcontextprotocol.io/			mcp-registry-3
+web:w0190	web	index	registry.modelcontextprotocol.io/			mcp-registry-3
+web:w0191	web	index	registry.modelcontextprotocol.io/			mcp-registry-4
+web:w0192	web	index	registry.modelcontextprotocol.io/			mcp-registry-4 mcp-registry-5
+web:w0193	web	index	registry.modelcontextprotocol.io/			mcp-registry-4
+web:w0194	web	index	registry.modelcontextprotocol.io/			mcp-registry-5
+web:w0195	web	index	registry.modelcontextprotocol.io/			mcp-registry-5
+web:w0196	web	index	prod.registry.modelcontextprotocol.io/			mcp-registry-5
+web:w0197	web	index	registry.modelcontextprotocol.io/			mcp-registry-5
+web:w0198	web	index	registry.modelcontextprotocol.io/			mcp-registry-5
+web:w0199	web	direct	glama.ai/mcp/servers/dadavibe/dada-vibe-connector	dadavibe/dada-vibe-connector	dada-vibe	glama-1 glama-3
+web:w0200	web	index	glama.ai/mcp/integrations/steinberg			glama-1
+web:w0201	web	index	glama.ai/mcp/servers			glama-1
+web:w0202	web	index	glama.ai/mcp/servers/flujo-app/mcp-audio-studio-mcpapp			glama-1
+web:w0203	web	index	glama.ai/mcp/servers			glama-1
+web:w0204	web	direct	glama.ai/mcp/servers/nafianjaaay/ultimate-ableton-mcp	nafianjaaay/ultimate-ableton-mcp	live-rack	glama-1
+web:w0205	web	index	glama.ai/mcp/servers		bitwig	glama-1
+web:w0206	web	index	glama.ai/mcp/servers			glama-1
+web:w0207	web	index	glama.ai/mcp/servers			glama-1
+web:w0208	web	index	glama.ai/mcp/servers/flujo-app/mcp-audio-studio-mcpapp/tools/add_track			glama-1
+web:w0209	web	index	glama.ai/mcp/servers			glama-1
+web:w0210	web	index	glama.ai/mcp/servers			glama-1 glama-3
+web:w0211	web	direct	glama.ai/mcp/servers/wstierhout/ableton-live-mcp	wstierhout/ableton-live-mcp	live-notation	glama-1 glama-5
+web:w0212	web	index	glama.ai/mcp/servers			glama-1
+web:w0213	web	direct	glama.ai/mcp/servers/TheRealGalli/roccia-mcp	TheRealGalli/roccia-mcp		glama-2
+web:w0214	web	index	glama.ai/mcp/servers		mcpsynth	glama-2
+web:w0215	web	index	glama.ai/mcp/servers		mcpsynth	glama-2
+web:w0216	web	index	glama.ai/mcp/servers			glama-2
+web:w0217	web	index	glama.ai/mcp/servers			glama-2
+web:w0218	web	index	glama.ai/mcp/servers		postfader	glama-2
+web:w0219	web	index	glama.ai/mcp/servers/TheRealGalli/rocciamusic-mcp/tools/synth_voice			glama-2
+web:w0220	web	index	glama.ai/mcp/servers			glama-2
+web:w0221	web	index	glama.ai/mcp/servers			glama-2
+web:w0222	web	direct	glama.ai/mcp/servers/jarmstrong158/waveform-MCP/tools/plugin_add_drum_kit	jarmstrong158/waveform-MCP	waveform	glama-2
+web:w0223	web	index	glama.ai/mcp/servers			glama-2
+web:w0224	web	index	glama.ai/mcp/servers			glama-2
+web:w0225	web	index	glama.ai/mcp/servers			glama-2
+web:w0226	web	index	glama.ai/mcp/servers			glama-3
+web:w0227	web	index	glama.ai/mcp/servers			glama-3
+web:w0228	web	index	glama.ai/mcp/servers			glama-3
+web:w0229	web	index	glama.ai/mcp/servers		postfader	glama-3
+web:w0230	web	index	glama.ai/mcp/servers			glama-3 glama-5
+web:w0231	web	index	glama.ai/mcp/servers			glama-3
+web:w0232	web	index	glama.ai/mcp/servers			glama-3
+web:w0233	web	index	glama.ai/mcp/servers			glama-3 glama-5
+web:w0234	web	index	glama.ai/mcp/servers			glama-3
+web:w0235	web	index	glama.ai/mcp/servers			glama-3 glama-5
+web:w0236	web	index	glama.ai/mcp/servers			glama-3
+web:w0237	web	index	glama.ai/mcp/servers			glama-3
+web:w0238	web	index	glama.ai/mcp/servers/vovaflame/lofidaw-mcp/tools/mix_track			glama-4
+web:w0239	web	index	glama.ai/mcp/servers/HumanHarness/MOGA/tools/add_sound			glama-4
+web:w0240	web	index	glama.ai/mcp/servers/jarmstrong158/waveform-MCP/tools/edit_save_stem		waveform	glama-4
+web:w0241	web	index	glama.ai/mcp/servers			glama-4 glama-5
+web:w0242	web	index	glama.ai/mcp/servers/TheRealGalli/rocciamusic-mcp/tools/render			glama-4
+web:w0243	web	index	glama.ai/mcp/servers			glama-4
+web:w0244	web	direct	glama.ai/mcp/servers/alidaghighi/Audio-Studio-Multi-Agent-MCP/tools/mix_apply_bus_processing	alidaghighi/Audio-Studio-Multi-Agent-MCP		glama-4
+web:w0245	web	index	glama.ai/mcp/servers/calebn/sharecut-studio/tools/play_compose_tool			glama-4
+web:w0246	web	index	glama.ai/mcp/servers			glama-4
+web:w0247	web	index	glama.ai/mcp/servers			glama-4
+web:w0248	web	index	glama.ai/mcp/servers/vovaflame/lofidaw-mcp/schema			glama-4
+web:w0249	web	index	glama.ai/mcp/servers			glama-4
+web:w0250	web	index	glama.ai/mcp/categories/audio-processing			glama-4
+web:w0251	web	index	glama.ai/mcp/servers			glama-4 glama-5
+web:w0252	web	irrelevant	glama.ai/mcp/faq			glama-5
+web:w0253	web	index	glama.ai/mcp/servers			glama-5
+web:w0254	web	index	glama.ai/mcp/servers			glama-5
+web:w0255	web	index	glama.ai/mcp/servers			glama-5
+web:w0256	web	index	glama.ai/mcp/servers			glama-5
+web:w0257	web	index	glama.ai/mcp/servers			glama-5
+web:w0258	web	index	glama.ai/mcp/servers			glama-5
+web:w0259	web	index	glama.ai/mcp/servers			glama-5
+web:w0260	web	irrelevant	smithery.ai/servers/sudomock/sudomcp			smithery-2
+web:w0261	web	adjacent	smithery.ai/servers/bizmuse-ai/bizmuse	BizMuse		smithery-2 smithery-4
+web:w0262	web	uncertain	smithery.ai/servers/vngrd/music-production	vngrd/music-production		smithery-2
+web:w0263	web	adjacent	smithery.ai/skills/travisjneuman/audio-production	travisjneuman/audio-production		smithery-2
+web:w0264	web	adjacent	smithery.ai/servers/bytevirts/viewmax	ViewMax		smithery-2
+web:w0265	web	index	smithery.ai/servers			smithery-2 smithery-3
+web:w0266	web	irrelevant	smithery.ai/servers/evermuse/evermuse			smithery-2
+web:w0267	web	irrelevant	smithery.ai/servers/frenkyjuss/stillonline			smithery-2
+web:w0268	web	irrelevant	smithery.ai/skills/jacob-bd/nlm-skill			smithery-2 smithery-4
+web:w0269	web	irrelevant	smithery.ai/skills/MadAppGang/mcp-standards			smithery-2 smithery-3
+web:w0270	web	irrelevant	smithery.ai/skills/aiskillstore/copilot-mcp-server			smithery-2
+web:w0271	web	irrelevant	smithery.ai/skills/anthropics/plugin-structure			smithery-2
+web:w0272	web	irrelevant	smithery.ai/skills/modelcontextprotocol/create-mcp-app			smithery-2 smithery-4
+web:w0273	web	irrelevant	smithery.ai/servers/snaphost/snaphost			smithery-2
+web:w0274	web	irrelevant	www.smithery.ai/servers/EduBase/MCP			smithery-3
+web:w0275	web	irrelevant	smithery.ai/skills/safphere/mcp-manager			smithery-3 smithery-5
+web:w0276	web	irrelevant	www.smithery.ai/servers/attio			smithery-3
+web:w0277	web	irrelevant	smithery.ai/skills/wellapp-ai/mcp-server			smithery-3
+web:w0278	web	irrelevant	smithery.ai/skills/agentscope-ai/agentscope-java			smithery-3 smithery-5
+web:w0279	web	irrelevant	smithery.ai/skills/padak/e2b-sandbox			smithery-3
+web:w0280	web	index	www.smithery.ai/servers			smithery-3
+web:w0281	web	irrelevant	smithery.ai/skills/parcadei/cli-reference			smithery-3
+web:w0282	web	irrelevant	www.smithery.ai/servers/happyscribe/happyscribe			smithery-3
+web:w0283	web	irrelevant	www.smithery.ai/servers/airtable			smithery-4
+web:w0284	web	irrelevant	www.smithery.ai/servers/seatable/seatable-mcp			smithery-4
+web:w0285	web	irrelevant	smithery.ai/skills/vanman2024/ai-content-generation			smithery-4
+web:w0286	web	irrelevant	www.smithery.ai/servers/webflow			smithery-4
+web:w0287	web	index	www.smithery.ai/servers			smithery-4
+web:w0288	web	irrelevant	smithery.ai/servers/enkiduhub/mentionforge			smithery-4
+web:w0289	web	irrelevant	www.smithery.ai/servers/cloudflare/browser-rendering			smithery-4
+web:w0290	web	irrelevant	www.smithery.ai/servers/exa			smithery-4
+web:w0291	web	irrelevant	www.smithery.ai/servers/wix			smithery-4
+web:w0292	web	irrelevant	smithery.ai/skills/enuno/docling			smithery-4
+web:w0293	web	index	smithery.ai/servers			smithery-5
+web:w0294	web	irrelevant	smithery.ai/skills/khaneliman/mcp-builder			smithery-5
+web:w0295	web	irrelevant	smithery.ai/skills/github/mcp-cli			smithery-5
+web:w0296	web	irrelevant	smithery.ai/skills/ovachiever/elevenlabs-agents			smithery-5
+web:w0297	web	irrelevant	www.smithery.ai/skills/anthropics/mcp-builder			smithery-5
+web:w0298	web	irrelevant	smithery.ai/servers/magiclane/magiclane-mcp-server			smithery-5
+web:w0299	web	irrelevant	smithery.ai/skills/mcp-use/mcp-builder			smithery-5
+web:w0300	web	irrelevant	smithery.ai/skills/netalertx/mcp-activation			smithery-5
+web:w0301	web	irrelevant	smithery.ai/skills/fcakyon/mcp-integration			smithery-5
+web:w0302	web	irrelevant	www.smithery.ai/servers/sanity			smithery-5
+web:w0303	web	direct	www.pulsemcp.com/servers/taylormadeapps-taype	TayPE		pulse-1
+web:w0304	web	index	www.pulsemcp.com/servers			pulse-1
+web:w0305	web	index	www.pulsemcp.com/servers			pulse-1
+web:w0306	web	index	www.pulsemcp.com/servers			pulse-1
+web:w0307	web	index	www.pulsemcp.com/servers			pulse-1 pulse-2
+web:w0308	web	index	www.pulsemcp.com/servers			pulse-1 pulse-2
+web:w0309	web	index	www.pulsemcp.com/servers			pulse-1
+web:w0310	web	index	www.pulsemcp.com/servers			pulse-1
+web:w0311	web	index	www.pulsemcp.com/servers			pulse-1 pulse-2
+web:w0312	web	direct	www.pulsemcp.com/servers/ahujasid-ableton-live	ahujasid/ableton-mcp	ableton	pulse-2 pulse-3 pulse-4
+web:w0313	web	direct	www.pulsemcp.com/servers/veenastudio-fl-studio	veenastudio/flstudio-mcp		pulse-2 pulse-3 pulse-4
+web:w0314	web	index	www.pulsemcp.com/servers/rosasynthesiz-fl-studio		fl-mix	pulse-2 pulse-3
+web:w0315	web	index	www.pulsemcp.com/posts/newsletter-gemini-canvas-claude-search-stateless-mcp			pulse-2 pulse-3 pulse-4
+web:w0316	web	index	www.pulsemcp.com/servers			pulse-2
+web:w0317	web	index	www.pulsemcp.com/servers			pulse-2
+web:w0318	web	index	www.pulsemcp.com/servers			pulse-2
+web:w0319	web	index	www.pulsemcp.com/servers			pulse-2 pulse-4
+web:w0320	web	index	www.pulsemcp.com/servers			pulse-2
+web:w0321	web	index	www.pulsemcp.com/servers			pulse-2
+web:w0322	web	direct	www.pulsemcp.com/servers/reaper-daw	shiehn/total-reaper-mcp	reaper	pulse-3
+web:w0323	web	index	www.pulsemcp.com/servers/itsuzef-ableton			pulse-3
+web:w0324	web	index	www.pulsemcp.com/servers/xdarkzx-reaper		reaper-plugins	pulse-3
+web:w0325	web	index	www.pulsemcp.com/servers/itsuzef-reaper			pulse-3
+web:w0326	web	direct	www.pulsemcp.com/servers/gh-jmedure-ableton-live	jmedure/talkback-mcp		pulse-3
+web:w0327	web	direct	www.pulsemcp.com/servers/bschoepke-ableton-live	bschoepke/ableton-live-mcp		pulse-3
+web:w0328	web	direct	www.pulsemcp.com/servers/geezoria-fl-studio	geezoria/FLStudioMCP		pulse-3
+web:w0329	web	direct	www.pulsemcp.com/servers/peterkolbe-ableton	peterkolbe/ableton-for-ai		pulse-3
+web:w0330	web	irrelevant	www.pulsemcp.com/servers/adobe-premiere-pro			pulse-4
+web:w0331	web	irrelevant	www.pulsemcp.com/servers/antipaster-premiere-pro			pulse-4
+web:w0332	web	index	www.pulsemcp.com/servers			pulse-4
+web:w0333	web	index	www.pulsemcp.com/servers			pulse-4
+web:w0334	web	index	www.pulsemcp.com/servers			pulse-4
+web:w0335	web	index	www.pulsemcp.com/servers			pulse-4
+web:w0336	web	index	www.pulsemcp.com/servers			pulse-4
+web:w0337	web	index	www.pulsemcp.com/servers			pulse-4
+web:w0338	web	index	www.pulsemcp.com/servers			pulse-4
+web:w0339	web	index	www.pulsemcp.com/			pulse-5
+web:w0340	web	irrelevant	www.pulsemcp.com/posts/how-to-get-started-using-mcp			pulse-5
+web:w0341	web	irrelevant	www.pulsemcp.com/posts/mcp-client-capabilities-gap			pulse-5
+web:w0342	web	index	www.pulsemcp.com/			pulse-5
+web:w0343	web	irrelevant	www.pulsemcp.com/building-agents-with-goose			pulse-5
+web:w0344	web	index	www.pulsemcp.com/mcp-apps			pulse-5
+web:w0345	web	irrelevant	www.pulsemcp.com/servers/modelcontextprotocol-puppeteer			pulse-5
+web:w0346	web	irrelevant	www.pulsemcp.com/work-with-us			pulse-5
+web:w0347	web	irrelevant	www.pulsemcp.com/clients/steipete-mcporter			pulse-5
+web:w0348	web	irrelevant	www.pulsemcp.com/clients/pathintegral-institute-mcpm			pulse-5
+web:w0349	web	irrelevant	www.pulsemcp.com/building-agents-with-goose/part-4-configure-your-agent-with-goose-recipes			pulse-5
+web:w0350	web	irrelevant	www.pulsemcp.com/servers/modelcontextprotocol-sequential-thinking			pulse-5
+web:w0351	web	index	mcp.so/servers/reaper-mcp-server			mcp-so-1
+web:w0352	web	adjacent	chat.mcp.so/server/mcp-decent-sampler-drums/dandeliongold	dandeliongold/mcp-decent-sampler-drums		mcp-so-2
+web:w0353	web	direct	mcp.so/servers/ableton-copilot-mcp	xiaolaa2/ableton-copilot-mcp		mcp-so-2 mcp-so-3 mcp-so-4
+web:w0354	web	index	mcp.so/servers/reaper-mcp-twelvetake-studios		reaper-twelve	mcp-so-2 mcp-so-3 mcp-so-4
+web:w0355	web	index	chat.mcp.so/server/bitwig-mcp-server/jxstanford			mcp-so-2 mcp-so-3 mcp-so-5
+web:w0356	web	adjacent	mcp.so/servers/melrose	Melrōse		mcp-so-2
+web:w0357	web	adjacent	mcp.so/servers/splice	Splice		mcp-so-2
+web:w0358	web	direct	mcp.so/servers/flstudio-mcp-rosasynthesiz	rosasynthesiz/flstudio-mcp	fl-mix	mcp-so-2 mcp-so-3 mcp-so-4 mcp-so-5
+web:w0359	web	index	chat.mcp.so/server/ableton-for-ai			mcp-so-2 mcp-so-3 mcp-so-5
+web:w0360	web	index	mcp.so/servers/ableton-mcp-lofifren			mcp-so-2 mcp-so-3
+web:w0361	web	index	mcp.so/tags/midi			mcp-so-2 mcp-so-3
+web:w0362	web	index	mcp.so/servers/Reaper-MCP		reaper-plugins	mcp-so-2 mcp-so-3
+web:w0363	web	adjacent	mcp.so/servers/sonicaura-mc	SonicAura		mcp-so-2 mcp-so-4
+web:w0364	web	index	mcp.so/zh/servers/Reaper-MCP		reaper-plugins	mcp-so-2
+web:w0365	web	index	chat.mcp.so/ja/server/flstudio/veenastudio			mcp-so-2
+web:w0366	web	index	mcp.so/tags/reaper			mcp-so-3
+web:w0367	web	index	chat.mcp.so/server/bitwig-mcp-server/jxstanford			mcp-so-3
+web:w0368	web	index	mcp.so/servers/reaper-reapy-mcp			mcp-so-3 mcp-so-5
+web:w0369	web	index	mcp.so/servers/ismail			mcp-so-3
+web:w0370	web	adjacent	chat.mcp.so/zh/server/osc-bridge/roomi-fields	roomi-fields/osc-bridge		mcp-so-3
+web:w0371	web	index	chat.mcp.so/server/flstudio/veenastudio			mcp-so-3
+web:w0372	web	index	mcp.so/servers/reaper-mcp			mcp-so-4
+web:w0373	web	index	chat.mcp.so/ja/server/ableton-for-ai/peterkolbe			mcp-so-4
+web:w0374	web	irrelevant	mcp.so/servers/orshot-mcp-server			mcp-so-4
+web:w0375	web	adjacent	mcp.so/servers/soundza-fd020b	Soundza		mcp-so-4
+web:w0376	web	index	mcp.so/servers/ableton-for-ai			mcp-so-4
+web:w0377	web	direct	mcp.so/servers/ableton-auto-mix-mcp	HighVoltSound/ableton-auto-mix-mcp		mcp-so-4
+web:w0378	web	index	mcp.so/ja/servers/ableton-for-ai			mcp-so-4
+web:w0379	web	index	mcp.so/servers/flstudio-mcp-rosasynthesiz		fl-mix	mcp-so-4
+web:w0380	web	index	mcp.so/tags/osc			mcp-so-5
+web:w0381	web	index	mcp.so/ja/servers/reaper-daw-mcp-server			mcp-so-5
+web:w0382	web	index	mcp.so/servers/bitwig-mcp-server			mcp-so-5
+web:w0383	web	index	mcp.so/servers/reaper-mcp			mcp-so-5
+web:w0384	web	index	mcp.so/ja/servers/reaper-reapy-mcp			mcp-so-5
+web:w0385	web	index	mcp.so/tags/audio			mcp-so-5
+web:w0386	web	index	mcp.so/			mcp-so-5
+web:w0387	web	index	mcp.so/servers/reaper-daw-mcp-server			mcp-so-5
+web:w0388	web	adjacent	mcp.so/servers/osc-bridge	roomi-fields/osc-bridge		mcp-so-5
+web:w0389	web	index	mcp.so/zh/servers/bitwig-mcp-server			mcp-so-5
+web:w0390	web	adjacent	hub.docker.com/mcp/server/elevenlabs/tools	ElevenLabs MCP		docker-2 docker-4
+web:w0391	web	adjacent	hub.docker.com/mcp/server/elevenlabs/overview	ElevenLabs MCP		docker-2 docker-4 docker-5
+web:w0392	web	index	hub.docker.com/mcp/server/elevenlabs/tools			docker-2 docker-4
+web:w0393	web	index	hub.docker.com/mcp/server/elevenlabs/tools			docker-2 docker-4
+web:w0394	web	index	hub.docker.com/r/mcp/elevenlabs/			docker-2 docker-4
+web:w0395	web	index	hub.docker.com/mcp/server/elevenlabs/tools			docker-2 docker-4
+web:w0396	web	irrelevant	hub.docker.com/r/raveendiranrr/obs_studio_mcp			docker-2 docker-3 docker-4 docker-5
+web:w0397	web	adjacent	hub.docker.com/r/psyb0t/audiolla	psyb0t/audiolla		docker-2
+web:w0398	web	adjacent	hub.docker.com/r/hangrylabs/yue2	hangrylabs/yue2		docker-2 docker-4
+web:w0399	web	irrelevant	hub.docker.com/r/eduardorezende01/musicplayermcp			docker-2 docker-4 docker-5
+web:w0400	web	index	hub.docker.com/r/acuvity/mcp-server-elevenlabs			docker-2
+web:w0401	web	irrelevant	hub.docker.com/r/paprikaoss/paprika			docker-2
+web:w0402	web	index	hub.docker.com/r/mcpcommunity/ahujasid-ableton-mcp		ableton	docker-3
+web:w0403	web	irrelevant	hub.docker.com/mcp/server/n8n/overview			docker-3
+web:w0404	web	index	hub.docker.com/mcp/explore			docker-3
+web:w0405	web	index	hub.docker.com/mcp/explore			docker-3
+web:w0406	web	index	hub.docker.com/mcp/explore			docker-3 docker-5
+web:w0407	web	index	hub.docker.com/mcp/explore			docker-3
+web:w0408	web	index	hub.docker.com/mcp/explore			docker-3
+web:w0409	web	index	hub.docker.com/mcp/explore			docker-3
+web:w0410	web	index	hub.docker.com/mcp/explore			docker-3
+web:w0411	web	index	hub.docker.com/mcp/explore			docker-3
+web:w0412	web	index	hub.docker.com/mcp/explore			docker-3
+web:w0413	web	index	hub.docker.com/mcp/explore			docker-3
+web:w0414	web	index	hub.docker.com/mcp/explore			docker-3
+web:w0415	web	adjacent	hub.docker.com/mcp/server/unreal-engine-mcp-server/overview	Unreal Engine MCP Server		docker-4
+web:w0416	web	irrelevant	hub.docker.com/mcp/server/render/overview			docker-4
+web:w0417	web	irrelevant	hub.docker.com/r/mcp/render			docker-4
+web:w0418	web	index	hub.docker.com/mcp/server/elevenlabs/tools			docker-4
+web:w0419	web	irrelevant	hub.docker.com/r/voska/hass-mcp			docker-5
+web:w0420	web	irrelevant	hub.docker.com/r/aigamedeveloper/mcp-server			docker-5
+web:w0421	web	index	hub.docker.com/mcp/explore			docker-5
+web:w0422	web	index	hub.docker.com/mcp			docker-5
+web:w0423	web	index	hub.docker.com/mcp/explore			docker-5
+web:w0424	web	index	hub.docker.com/mcp/explore			docker-5
+web:w0425	web	index	hub.docker.com/search			docker-5
+web:w0426	web	index	www.npmjs.com/package/%40iflow-mcp/jmedure-talkback-mcp			npm-1 npm-3 npm-5
+web:w0427	web	adjacent	www.npmjs.com/package/%40sarutobi-sasuke/lmms-mcp	SarutobiSasuke8/lmms-mcp		npm-1
+web:w0428	web	direct	www.npmjs.com/package/%40mthines/reaper-mcp	mthines/reaper-mcp	reaper-mix	npm-1
+web:w0429	web	direct	www.npmjs.com/package/%40mthines/reaper-mcp	mthines/reaper-mcp	reaper-mix	npm-1
+web:w0430	web	index	www.npmjs.com/package/%40iflow-mcp/jmedure-talkback-mcp			npm-1
+web:w0431	web	adjacent	www.npmjs.com/package/%40sarutobi-sasuke/lmms-mcp	SarutobiSasuke8/lmms-mcp		npm-1 npm-4
+web:w0432	web	index	www.npmjs.com/search		pam mfx	npm-1
+web:w0433	web	index	www.npmjs.com/package/%40iflow-mcp/jmedure-talkback-mcp			npm-1
+web:w0434	web	index	www.npmjs.com/search			npm-1 npm-5
+web:w0435	web	index	www.npmjs.com/package/%40iflow-mcp/jmedure-talkback-mcp			npm-1
+web:w0436	web	index	www.npmjs.com/search			npm-1 npm-5
+web:w0437	web	direct	www.npmjs.com/package/%40synchain/opentune-mcp	synchain-oss/opentune-mcp-server		npm-1
+web:w0438	web	direct	www.npmjs.com/package/%40map-audio/pam-mcp-server	MAP Audio PAM	pam mfx	npm-1 npm-5
+web:w0439	web	index	www.npmjs.com/search			npm-1 npm-5
+web:w0440	web	direct	www.npmjs.com/package/%40cavi-ai/ableton-mcp	cavi-ai/ableton-mcp	cavi	npm-2 npm-3
+web:w0441	web	direct	www.npmjs.com/package/%40cavi-ai/ableton-mcp	cavi-ai/ableton-mcp	cavi	npm-2
+web:w0442	web	adjacent	www.npmjs.com/package/%40roomi-fields/osc-bridge	roomi-fields/osc-bridge		npm-2 npm-3
+web:w0443	web	direct	www.npmjs.com/package/%40meloduo/mcp	meloduo/meloduo-agent		npm-2 npm-3 npm-4
+web:w0444	web	adjacent	www.npmjs.com/package/%40aetherwave-studio/mcp	'@aetherwave-studio/mcp		npm-2
+web:w0445	web	adjacent	www.npmjs.com/package/%40signalsandsorcery/plugin-sdk	'@signalsandsorcery/plugin-sdk		npm-2
+web:w0446	web	adjacent	www.npmjs.com/package/%40tonesmith/mcp	'@tonesmith/mcp		npm-2
+web:w0447	web	direct	www.npmjs.com/package/%40ulm0/ableton-live-mcp	ulm0/ableton-live-mcp	live-extension	npm-2
+web:w0448	web	adjacent	www.npmjs.com/package/rekix-mcp	rekix-mcp		npm-2
+web:w0449	web	index	www.npmjs.com/package/%40iflow-mcp/vibe-composer-midi-mcp			npm-2
+web:w0450	web	adjacent	www.npmjs.com/package/%40iflow-mcp/sonic-pi-mcp	Sonic Pi MCP		npm-2
+web:w0451	web	direct	www.npmjs.com/package/%40mthines/reaper-mcp	mthines/reaper-mcp	reaper-mix	npm-2 npm-4
+web:w0452	web	adjacent	www.npmjs.com/package/%40sarutobi-sasuke/lmms-mcp	SarutobiSasuke8/lmms-mcp		npm-2 npm-3 npm-4
+web:w0453	web	adjacent	www.npmjs.com/package/%40mcptoolshop/vocal-synth-engine	'@mcptoolshop/vocal-synth-engine		npm-2
+web:w0454	web	adjacent	www.npmjs.com/package/%40roomi-fields/osc-bridge	roomi-fields/osc-bridge		npm-3
+web:w0455	web	direct	www.npmjs.com/package/%40cavi-ai/ableton-mcp	cavi-ai/ableton-mcp	cavi	npm-3
+web:w0456	web	direct	www.npmjs.com/package/%40sarutobi-sasuke/reaper-mcp	SarutobiSasuke8/reaper-mcp	reaper-ab	npm-3 npm-4
+web:w0457	web	index	www.npmjs.com/package/%40mseep/ableton-copilot-mcp			npm-3
+web:w0458	web	index	www.npmjs.com/package/%40mseep/ableton-copilot-mcp			npm-3 npm-5
+web:w0459	web	direct	www.npmjs.com/package/%40jterrats/ableton-live-mcp	jterratsdev/ableton-live-mcp	live-jt	npm-3
+web:w0460	web	index	www.npmjs.com/package/%40iflow-mcp/ableton-copilot-mcp			npm-3 npm-5
+web:w0461	web	adjacent	www.npmjs.com/package/%40sarutobi-sasuke/lmms-mcp	SarutobiSasuke8/lmms-mcp		npm-3
+web:w0462	web	adjacent	www.npmjs.com/package/%40rackwave/mcp-server	'@rackwave/mcp-server		npm-3 npm-4
+web:w0463	web	adjacent	www.npmjs.com/package/%40motif-studio/playback-engine	'@motif-studio/playback-engine		npm-4
+web:w0464	web	direct	www.npmjs.com/package/%40sarutobi-sasuke/reaper-mcp	SarutobiSasuke8/reaper-mcp	reaper-ab	npm-4
+web:w0465	web	adjacent	www.npmjs.com/package/%40ericdisero/aurora-mcp-server	'@ericdisero/aurora-mcp-server		npm-4
+web:w0466	web	irrelevant	www.npmjs.com/package/%40kumoproductions/mcp-aftereffects			npm-4
+web:w0467	web	adjacent	www.npmjs.com/package/%40modelcontextprotocol/server-sheet-music	'@modelcontextprotocol/server-sheet-music		npm-4
+web:w0468	web	adjacent	www.npmjs.com/package/%40reaatech/media-pipeline-mcp-audio-gen	'@reaatech/media-pipeline-mcp-audio-gen		npm-4
+web:w0469	web	adjacent	www.npmjs.com/package/%40modelcontextprotocol/server-sheet-music	'@modelcontextprotocol/server-sheet-music		npm-4
+web:w0470	web	adjacent	www.npmjs.com/package/%40jam-jam/convert-mcp	'@jam-jam/convert-mcp		npm-4
+web:w0471	web	adjacent	www.npmjs.com/package/%40damagethundercat/puredata-mcp	'@damagethundercat/puredata-mcp		npm-5
+web:w0472	web	adjacent	www.npmjs.com/package/%40ericdisero/aurora-mcp-server	'@ericdisero/aurora-mcp-server		npm-5
+web:w0473	web	index	www.npmjs.com/package/%40mseep/ableton-copilot-mcp			npm-5
+web:w0474	web	irrelevant	www.npmjs.com/package/%40mcpcn/computer-volume-control			npm-5
+web:w0475	web	irrelevant	www.npmjs.com/package/%40mcpcn/computer-volume-control			npm-5
+web:w0476	web	index	www.npmjs.com/package/%40iflow-mcp/ableton-copilot-mcp			npm-5
+web:w0477	web	adjacent	www.npmjs.com/package/%40iflow-mcp/sonic-pi-mcp	Sonic Pi MCP		npm-5
+web:w0478	web	direct	pypi.org/project/lynx-share-mcp/	lynx-share-mcp		pypi-1
+web:w0479	web	direct	pypi.org/project/mcp-server-ableton-live/	wstierhout/ableton-live-mcp	live-notation	pypi-1
+web:w0480	web	direct	pypi.org/project/audacity4-mcp/	xDarkzx/Audacity4-MCP	audacity	pypi-1
+web:w0481	web	direct	pypi.org/project/postfader-fl-studio-mcp/0.13.0/	synopsys0/postfader-fl-studio-mcp	postfader	pypi-1
+web:w0482	web	adjacent	pypi.org/project/vedit-mcp/0.5.1/	vedit-mcp		pypi-1
+web:w0483	web	adjacent	pypi.org/project/vedit-mcp/0.3.0/	vedit-mcp		pypi-1
+web:w0484	web	adjacent	pypi.org/project/vedit-mcp/0.6.0/	vedit-mcp		pypi-1
+web:w0485	web	adjacent	pypi.org/project/vedit-mcp/0.4.3/	vedit-mcp		pypi-1
+web:w0486	web	adjacent	pypi.org/project/vedit-mcp/0.1.0/	vedit-mcp		pypi-1
+web:w0487	web	direct	pypi.org/project/mcp-server-ableton-live/2.0.0/	wstierhout/ableton-live-mcp	live-notation	pypi-1 pypi-5
+web:w0488	web	direct	pypi.org/project/ableton-studio-mcp/2.0.0/	cedrati/ableton-studio-mcp	live-studio	pypi-1
+web:w0489	web	direct	pypi.org/project/fl-studio-agent/0.1.52/	origami-research/fl-studio-agent		pypi-2
+web:w0490	web	direct	pypi.org/project/fl-studio-agent/0.1.46/	origami-research/fl-studio-agent		pypi-2 pypi-4
+web:w0491	web	direct	pypi.org/project/fl-studio-agent/0.1.53/	origami-research/fl-studio-agent		pypi-2
+web:w0492	web	direct	pypi.org/project/fl-studio-agent/0.1.39/	origami-research/fl-studio-agent		pypi-2 pypi-3 pypi-4 vendor-2
+web:w0493	web	direct	pypi.org/project/fl-studio-agent/0.1.51/	origami-research/fl-studio-agent		pypi-2 pypi-4
+web:w0494	web	direct	pypi.org/project/fl-studio-agent/0.1.37/	origami-research/fl-studio-agent		pypi-2 pypi-3 pypi-4
+web:w0495	web	adjacent	pypi.org/project/audial-mcp/	AudialAI/audial-mcp		pypi-2
+web:w0496	web	direct	pypi.org/project/fl-studio-agent/0.1.42/	origami-research/fl-studio-agent		pypi-2 pypi-3 pypi-4 vendor-2 vendor-4
+web:w0497	web	direct	pypi.org/project/fl-studio-agent/0.1.40/	origami-research/fl-studio-agent		pypi-2
+web:w0498	web	direct	pypi.org/project/mcp-flstudio/	jagdeepsinghdev/fl-studio-mcp		pypi-2 pypi-4 vendor-2 vendor-3
+web:w0499	web	direct	pypi.org/project/ableton-studio-mcp/2.6.2/	cedrati/ableton-studio-mcp	live-studio	pypi-2 pypi-3
+web:w0500	web	direct	pypi.org/project/xdarkzx-reaper-mcp/0.8.2/	xDarkzx/Reaper-MCP	reaper-plugins	pypi-2 vendor-5
+web:w0501	web	direct	pypi.org/project/xdarkzx-reaper-mcp/0.6.4/	xDarkzx/Reaper-MCP	reaper-plugins	pypi-2
+web:w0502	web	direct	pypi.org/project/xdarkzx-reaper-mcp/0.7.0/	xDarkzx/Reaper-MCP	reaper-plugins	pypi-2 vendor-4
+web:w0503	web	direct	pypi.org/project/trackwright/	impalah/trackwright	cubase-tw	pypi-3
+web:w0504	web	direct	pypi.org/project/reaper-orchestra/	rfhits/orchestra		pypi-3
+web:w0505	web	direct	pypi.org/project/reaper-reapy-mcp/	wegitor/reaper-reapy-mcp		pypi-3
+web:w0506	web	direct	pypi.org/project/mcp-server-ableton-live/1.7.2/	wstierhout/ableton-live-mcp	live-notation	pypi-3
+web:w0507	web	direct	pypi.org/project/mcp-server-ableton-live/1.8.0/	wstierhout/ableton-live-mcp	live-notation	pypi-3 pypi-5
+web:w0508	web	direct	pypi.org/project/ableton-studio-mcp/1.17.0/	cedrati/ableton-studio-mcp	live-studio	pypi-3
+web:w0509	web	index	pypi.org/project/iflow-mcp_wegitor-reaper_reapy_mcp/			pypi-3
+web:w0510	web	direct	pypi.org/project/twelvetake-reaper-mcp/1.9.0/	TwelveTake-Studios/reaper-mcp	reaper-twelve	pypi-3
+web:w0511	web	direct	pypi.org/project/postfader-fl-studio-mcp/	synopsys0/postfader-fl-studio-mcp	postfader	pypi-3
+web:w0512	web	direct	pypi.org/project/mcp-flstudio/0.1.0/	jagdeepsinghdev/fl-studio-mcp		pypi-3
+web:w0513	web	direct	pypi.org/project/phantom-audio/	fadelabs/phantom	phantom	pypi-4
+web:w0514	web	direct	pypi.org/project/fl-studio-agent/0.1.47/	origami-research/fl-studio-agent		pypi-4
+web:w0515	web	direct	pypi.org/project/xdarkzx-reaper-mcp/0.7.1/	xDarkzx/Reaper-MCP	reaper-plugins	pypi-4
+web:w0516	web	direct	pypi.org/project/medit-mcp/	medit-mcp		pypi-4
+web:w0517	web	direct	pypi.org/project/ai-audiostudio-mcp/	alidaghighi/Audio-Studio-Multi-Agent-MCP		pypi-4 pypi-5
+web:w0518	web	irrelevant	pypi.org/project/mcp-manimgl/			pypi-4
+web:w0519	web	direct	pypi.org/project/reaper-mcp-server/0.3.0/	bonfire-systems/reaper-mcp		pypi-4
+web:w0520	web	direct	pypi.org/project/fl-studio-agent/0.1.24/	origami-research/fl-studio-agent		pypi-4
+web:w0521	web	direct	pypi.org/project/surge-xt-mcp/	RandyNorthrup/surge-xt-mcp	surge	pypi-5
+web:w0522	web	direct	pypi.org/project/opendaw-mcp/1.11.0/	AMEOBIUS/opendaw-mcp		pypi-5
+web:w0523	web	direct	pypi.org/project/ableton-studio-mcp/	cedrati/ableton-studio-mcp	live-studio	pypi-5 vendor-2 vendor-3 vendor-5
+web:w0524	web	adjacent	pypi.org/project/supercollider-mcp/	supercollider-mcp		pypi-5
+web:w0525	web	adjacent	pypi.org/project/supercollider-mcp/0.2.0/	supercollider-mcp		pypi-5
+web:w0526	web	direct	pypi.org/project/twelvetake-reaper-mcp/1.14.1/	TwelveTake-Studios/reaper-mcp	reaper-twelve	pypi-5
+web:w0527	web	direct	pypi.org/project/twelvetake-reaper-mcp/1.9.1/	TwelveTake-Studios/reaper-mcp	reaper-twelve	pypi-5
+web:w0528	web	direct	pypi.org/project/twelvetake-reaper-mcp/1.9.3/	TwelveTake-Studios/reaper-mcp	reaper-twelve	pypi-5
+web:w0529	web	direct	pypi.org/project/ableton-ai/1.2.0/	ableton-ai		pypi-5
+web:w0530	web	direct	pypi.org/project/ableton-live-mcp-server/0.1.8/	ableton-live-mcp-server		pypi-5
+web:w0531	web	direct	pypi.org/project/mcp-server-ableton-live/1.6.0/	wstierhout/ableton-live-mcp	live-notation	pypi-5
+web:w0532	web	adjacent	crates.io/crates/plughost	plughost		crates-1 crates-2 crates-3 crates-4
+web:w0533	web	index	crates.io/keywords/audio-unit			crates-1
+web:w0534	web	index	crates.io/keywords/audio-unit			crates-1
+web:w0535	web	adjacent	crates.io/crates/tunes	tunes		crates-2
+web:w0536	web	adjacent	crates.io/crates/chirrp	chirrp		crates-2 crates-3 crates-4
+web:w0537	web	adjacent	crates.io/crates/audio-midi-shell	audio-midi-shell		crates-2
+web:w0538	web	adjacent	crates.io/crates/math-sonify	math-sonify		crates-2
+web:w0539	web	adjacent	crates.io/crates/tunes/0.5.0	tunes		crates-2
+web:w0540	web	adjacent	crates.io/crates/phosphor-midi	Phosphor		crates-2
+web:w0541	web	adjacent	crates.io/crates/game-audio	game-audio		crates-2
+web:w0542	web	adjacent	crates.io/crates/tunes/0.4.0	tunes		crates-2
+web:w0543	web	adjacent	crates.io/crates/phonic	phonic		crates-2
+web:w0544	web	adjacent	crates.io/crates/manifold-audio	manifold-audio		crates-2
+web:w0545	web	adjacent	crates.io/crates/bevy_symbios_audio	bevy_symbios_audio		crates-2
+web:w0546	web	adjacent	crates.io/crates/tunes/0.10.0	tunes		crates-2
+web:w0547	web	adjacent	crates.io/crates/phosphor-gui	Phosphor		crates-2
+web:w0548	web	irrelevant	crates.io/crates/crates-mcp			crates-3
+web:w0549	web	irrelevant	crates.io/crates/blazar			crates-3 crates-4
+web:w0550	web	irrelevant	crates.io/crates/faculties			crates-3 crates-4
+web:w0551	web	irrelevant	crates.io/crates/adk-studio			crates-3
+web:w0552	web	irrelevant	crates.io/crates/opencrabs			crates-3
+web:w0553	web	irrelevant	crates.io/crates/pizen-lynx-parser			crates-3
+web:w0554	web	irrelevant	crates.io/crates/prayog-mcp			crates-3 crates-4
+web:w0555	web	irrelevant	crates.io/crates/ferroui-vello			crates-3 crates-4
+web:w0556	web	irrelevant	crates.io/crates/roon-cli			crates-3
+web:w0557	web	irrelevant	crates.io/crates/ferridriver			crates-3 crates-4
+web:w0558	web	irrelevant	crates.io/crates/infigraph-languages			crates-3
+web:w0559	web	irrelevant	crates.io/crates/rmcp/3.7.0			crates-3
+web:w0560	web	adjacent	crates.io/crates/soniccraft	SonicCraft		crates-4
+web:w0561	web	irrelevant	crates.io/crates/ruanim			crates-4
+web:w0562	web	irrelevant	crates.io/crates/agent-iphone-mcp			crates-4
+web:w0563	web	irrelevant	crates.io/crates/iron-shell			crates-4
+web:w0564	web	irrelevant	crates.io/crates/sametra-proto			crates-4
+web:w0565	web	irrelevant	crates.io/crates/faucet-cli			crates-4
+web:w0566	web	irrelevant	crates.io/crates/agent-file-tools/0.32.0			crates-4
+web:w0567	web	irrelevant	crates.io/crates/ai-agent			crates-5
+web:w0568	web	irrelevant	crates.io/crates/agent-framework-mcp			crates-5
+web:w0569	web	irrelevant	crates.io/crates/harness-canopy			crates-5
+web:w0570	web	irrelevant	crates.io/crates/agent-code/0.8.6			crates-5
+web:w0571	web	irrelevant	crates.io/crates/agent-framework-core			crates-5
+web:w0572	web	irrelevant	crates.io/crates/rust-mcp-server			crates-5
+web:w0573	web	irrelevant	crates.io/crates/agentx-adk-tool			crates-5
+web:w0574	web	irrelevant	crates.io/crates/mcp-host			crates-5
+web:w0575	web	irrelevant	crates.io/crates/adler-cli			crates-5
+web:w0576	web	irrelevant	crates.io/crates/lash-plugin-mcp			crates-5
+web:w0577	web	irrelevant	crates.io/crates/swarms-rs			crates-5
+web:w0578	web	irrelevant	crates.io/crates/tmux-mcp			crates-5
+web:w0579	web	irrelevant	crates.io/crates/basis-tasks			crates-5
+web:w0580	web	direct	github.com/luolianst/tsov	luolianst/tsov	tsov	awesome-1
+web:w0581	web	direct	github.com/fortunto2/superduper-dsp	fortunto2/superduper-dsp	superduper	awesome-1
+web:w0582	web	direct	github.com/muser-audio/muser/blob/main/README.md	muser-audio/muser	muser	awesome-1
+web:w0583	web	direct	github.com/Vybecode-LTD/AudioPlugInMCP/blob/main/README.md	Vybecode-LTD/AudioPlugInMCP	audioplugin	awesome-1
+web:w0584	web	index	github.com/Sagargupta16/awesome-mcp-servers			awesome-1 awesome-5
+web:w0585	web	adjacent	github.com/alextrzyna/mcp-muse	alextrzyna/mcp-muse	muse	awesome-2
+web:w0586	web	index	github.com/truffle-ai/mcp-servers/blob/main/README.md			awesome-2 awesome-4
+web:w0587	web	adjacent	github.com/soundversegit/soundverse-mcp/blob/main/README.md	soundversegit/soundverse-mcp		awesome-2
+web:w0588	web	adjacent	github.com/linxule/mcp-music-studio/blob/main/README.md	linxule/mcp-music-studio		awesome-2
+web:w0589	web	index	github.com/HarnessMD/awesome-agent-capabilities			awesome-2 awesome-4 awesome-5
+web:w0590	web	adjacent	github.com/soundversegit/soundverse-mcp	soundversegit/soundverse-mcp		awesome-2
+web:w0591	web	adjacent	github.com/bradygaster/SqncR/blob/main/docs/mcp-integration.md	bradygaster/SqncR		awesome-2
+web:w0592	web	index	github.com/uhub/awesome-mcp/blob/master/README.md			awesome-3 awesome-5
+web:w0593	web	direct	github.com/rokbag/ableton-mcp	rokbag/ableton-mcp		awesome-3
+web:w0594	web	adjacent	github.com/lumimusic-ai/lumimusic-mcp	lumimusic-ai/lumimusic-mcp		awesome-4
+web:w0595	web	adjacent	github.com/ehm-93/audio-mcp/blob/master/SPEC.md	ehm-93/audio-mcp		awesome-4
+web:w0596	web	adjacent	github.com/yeufonic/yeufonic/blob/main/app/static/guide.md	yeufonic/yeufonic		awesome-4
+web:w0597	web	direct	github.com/windmonarch/AbletonMCP/blob/master/README.md	windmonarch/AbletonMCP		awesome-5
+web:w0598	web	direct	github.com/Make-Tech-ptyltd/mcp-daw	Make-Tech-ptyltd/mcp-daw		awesome-5
+web:w0599	web	index	github.com/BrethofAI/awesome-mcp-servers			awesome-5
+web:w0600	web	index	github.com/mctrinh/awesome-mcp-servers			awesome-5
+web:w0601	web	direct	github.com/rosasynthesiz/flstudio-mcp	rosasynthesiz/flstudio-mcp	fl-mix	awesome-5
+web:w0602	web	index	github.com/itsmylab/Awesome-MCP-Servers-1			awesome-5
+web:w0603	web	direct	github.com/aricsangchat/ableton-producer-mcp	aricsangchat/ableton-producer-mcp		awesome-5
+web:w0604	web	direct	github.com/wstierhout/ableton-live-mcp	wstierhout/ableton-live-mcp	live-notation	awesome-5
+web:w0605	web	direct	github.com/wstierhout/ableton-live-mcp/blob/main/README.md	wstierhout/ableton-live-mcp	live-notation	awesome-5
+web:w0606	web	direct	simply.audio/nexus	simply-audio/nexus	nexus	vendor-1
+web:w0607	web	direct	producer-pal.org/guide/plugins	adamjmurray/producer-pal	producer-pal	vendor-1
+web:w0608	web	adjacent	simply.audio/droplets	Simply Droplets		vendor-1
+web:w0609	web	direct	www.symbia-labs.com/ruse/	Ruse		vendor-1
+web:w0610	web	direct	www.youtube.com/watch	SnappySnap	snappysnap	vendor-1 vendor-5
+web:w0611	web	direct	producer-pal.org/features/tools	adamjmurray/producer-pal	producer-pal	vendor-1
+web:w0612	web	index	mcpmarket.com/server/ableton-live-3			vendor-1
+web:w0613	web	adjacent	www.youtube.com/watch	MidiBro		vendor-1
+web:w0614	web	uncertain	www.reddit.com/r/Bitwig/comments/1pjb3y1	Bitwig MIDI bridge Reddit demo		vendor-1
+web:w0615	web	direct	www.youtube.com/watch	SnappySnap	snappysnap	vendor-1
+web:w0616	web	uncertain	www.reddit.com/r/AudioProgramming/comments/1pjb9zi	Bitwig MIDI bridge Reddit demo		vendor-1
+web:w0617	web	direct	map.audio/faq	MAP Audio PAM	pam mfx	vendor-1
+web:w0618	web	direct	air.planetary.music/manual	Planetary air	air	vendor-1
+web:w0619	web	direct	github.laiyagushi.com/enkerewpo/soniq	enkerewpo/soniq	soniq	vendor-1
+web:w0620	web	direct	pypi.org/project/fl-studio-agent/	origami-research/fl-studio-agent		vendor-2
+web:w0621	web	direct	producer-pal.org/features	adamjmurray/producer-pal	producer-pal	vendor-2 vendor-3
+web:w0622	web	direct	www.vocals.co/mcp	Vocals		vendor-2 vendor-4
+web:w0623	web	direct	synth.sima.dev/	WaveCraft		vendor-2
+web:w0624	web	direct	synth.sima.dev/index.html	WaveCraft		vendor-2
+web:w0625	web	direct	www.tracktion.com/products/waveform-pro-ai	Tracktion Waveform AI Assistant		vendor-2
+web:w0626	web	index	mcprepository.com/xDarkzx/reaper-mcp		reaper-plugins	vendor-2 vendor-5
+web:w0627	web	index	hostedmcp.org/servers/cedrati/ableton-studio-mcp		live-studio	vendor-2 vendor-5
+web:w0628	web	direct	pypi.org/project/twelvetake-reaper-mcp/	TwelveTake-Studios/reaper-mcp	reaper-twelve	vendor-2 vendor-4
+web:w0629	web	index	github.mosekj.com/xDarkzx/Reaper-MCP		reaper-plugins	vendor-2 vendor-5
+web:w0630	web	direct	maru.audio/mcp	Maru DAWMCP		vendor-3
+web:w0631	web	direct	doseedo.com/guides/cubase-mcp-server	com.doseedo/daw-sessions		vendor-3
+web:w0632	web	direct	doseedo.com/mcp	com.doseedo/daw-sessions		vendor-3 vendor-4
+web:w0633	web	direct	doseedo.com/guides/control-your-daw-with-gemini-cli	com.doseedo/daw-sessions		vendor-3
+web:w0634	web	direct	doseedo.com/guides/studio-one-mcp-server	com.doseedo/daw-sessions		vendor-3
+web:w0635	web	index	www.reddit.com/r/u_iftach_naor/comments/1yy5bhf/ai_assistants_can_now_drive_your_daw_through_mcp/			vendor-3
+web:w0636	web	direct	doseedo.com/guides/control-your-daw-with-chatgpt	com.doseedo/daw-sessions		vendor-3
+web:w0637	web	adjacent	doseedo.com/guides/bitwig-mcp-server	com.doseedo/daw-sessions		vendor-3
+web:w0638	web	index	monody.ai/blog/daw-mcp-servers			vendor-3
+web:w0639	web	index	chatmu.io/blog/daw-mcp-servers-hear-your-mix			vendor-3
+web:w0640	web	direct	www.youtube.com/watch	ACE Studio		vendor-3 vendor-4
+web:w0641	web	adjacent	www.loudly.com/mcp/docs	Loudly		vendor-4
+web:w0642	web	direct	pypi.org/project/xdarkzx-reaper-mcp/0.6.5/	xDarkzx/Reaper-MCP	reaper-plugins	vendor-4 vendor-5
+web:w0643	web	index	mcpfield.com/en/servers/psyb0t-audiolla			vendor-4
+web:w0644	web	index	mcprepository.com/xdarkzx/reaper-mcp		reaper-plugins	vendor-4
+web:w0645	web	adjacent	www.loudly.com/mcp	Loudly		vendor-4
+web:w0646	web	direct	map.audio/platform/sdks	MAP Audio PAM	pam mfx	vendor-4
+web:w0647	web	adjacent	s9.audio/docs/choosing-a-workflow	Spatial9		vendor-4
+web:w0648	web	index	mcpfield.com/en/servers/com-twelvetake-reaper-mcp		reaper-twelve	vendor-4
+web:w0649	web	direct	map.audio/pam	MAP Audio PAM	pam mfx	vendor-5
+web:w0650	web	direct	abletonmcp.com/	wstierhout/ableton-live-mcp	live-notation	vendor-5
+web:w0651	web	index	faust.grame.fr/community/powered-by-faust/			vendor-5
+web:w0652	web	direct	pypi.org/project/opendaw-mcp/	AMEOBIUS/opendaw-mcp		vendor-5
+web:w0653	web	index	himcp.ai/server/reapermcp		reaper-plugins	vendor-5
+web:w0654	web	index	mcpmarkets.com/en/mcp-servers/xdarkzx-reaper-mcp		reaper-plugins	vendor-5
+web:w0655	web	adjacent	ivoschi.com/downloads/midibro/MidiBro_Manual.pdf	MidiBro		vendor-5
+web:w0656	web	adjacent	www.kvraudio.com/product/andromeda-editor-by-analog-dessert	Analog Dessert Andromeda Editor		audio-forums-1
+web:w0657	web	direct	www.kvraudio.com/news/tomasz-gluc-updates-omni-to-build-de4d8d0-with-project-ear-composition-midi-effects-recording-calibrated-physical-models-and-control-surfaces-69775	Omni DAW		audio-forums-1 audio-forums-4
+web:w0658	web	adjacent	www.kvraudio.com/product/kuartz-by-kuartz/details	Kuartz		audio-forums-1 audio-forums-5
+web:w0659	web	direct	forums.steinberg.net/t/cubase-mcp-an-mcp-server-that-runs-inside-cubase-and-lets-the-ai-listen-free-open-source/1049301	johannhartmann/cubase-mcp	cubase	audio-forums-1 audio-forums-3 audio-forums-4
+web:w0660	web	index	www.kvraudio.com/product/snappysnap-by-electric-smudge/details		snappysnap	audio-forums-1
+web:w0661	web	direct	www.kvraudio.com/news/soniclab-updates-fundamental-to-v4-1-adding-mcp-support-67053	sonicLAB Fundamental		audio-forums-1 audio-forums-5
+web:w0662	web	irrelevant	www.kvraudio.com/product/shaderkick-by-le-toroe			audio-forums-1 audio-forums-3 audio-forums-4
+web:w0663	web	adjacent	www.kvraudio.com/developer/neural-analog/	Neural Analog		audio-forums-1
+web:w0664	web	adjacent	www.kvraudio.com/product/orch-node-based-daw-by-ruchir-shah	Orch		audio-forums-1
+web:w0665	web	adjacent	www.kvraudio.com/product/ace-studio-2-by-ace-studio	ACE Studio		audio-forums-1 audio-forums-2 audio-forums-3 audio-forums-4
+web:w0666	web	uncertain	www.kvraudio.com/product/onkai-pro-by-onkai	Onkai Pro		audio-forums-1
+web:w0667	web	adjacent	www.kvraudio.com/product/feater-by-feater	Feater		audio-forums-1 audio-forums-4
+web:w0668	web	adjacent	www.kvraudio.com/news/native-instruments-releases-maschine-and-os-2-4-70649	Maschine+		audio-forums-1
+web:w0669	web	adjacent	www.kvraudio.com/product/snappysnap-light-by-electric-smudge/details	SnappySnap Light		audio-forums-1
+web:w0670	web	direct	cycling74.com/forums/producer-pal-mcp-server-running-in-node-for-max-to-control-ableton-live	adamjmurray/producer-pal	producer-pal	audio-forums-2 audio-forums-3
+web:w0671	web	direct	forums.steinberg.net/t/mcp-for-cubase-bringing-ai-into-the-cubase-music-production-workflow-maybe/1049640	Cunductor		audio-forums-2 audio-forums-3 audio-forums-4
+web:w0672	web	adjacent	cycling74.com/products/max	Cycling '74 Max		audio-forums-2
+web:w0673	web	uncertain	www.kvraudio.com/forum/viewtopic.php	Bitwig MCP coach forum thread		audio-forums-2
+web:w0674	web	irrelevant	forums.steinberg.net/t/any-plans-for-a-cubase-mcp-server/1024598			audio-forums-2
+web:w0675	web	adjacent	www.kvraudio.com/news/artists-in-dsp-releases-amorph-beta-0-9-9---prompt-your-own-instruments-and-fx-and-customize-the-ui-exactly-how-you-want-66593	Amorph		audio-forums-2
+web:w0676	web	adjacent	www.kvraudio.com/news/uvi-releases-mosaiq---the-ultimate-inspiration-toolbox-62946	UVI Mosaiq		audio-forums-2
+web:w0677	web	adjacent	www.kvraudio.com/product/aether-by-umbral-audio/details	Umbral Audio Aether		audio-forums-2
+web:w0678	web	adjacent	cycling74.com/ja/projects/x-ponder	X-Ponder		audio-forums-2
+web:w0679	web	adjacent	www.kvraudio.com/product/neuraldream-by-dreamdeep	DreamDeep NeuralDream		audio-forums-2
+web:w0680	web	index	forums.steinberg.net/t/full-scripting-api-for-cubase/1026258			audio-forums-3
+web:w0681	web	direct	forums.steinberg.net/t/the-future-of-automation-ai-and-workflow-in-cubase-where-are-we/1041717	FL Studio Gopher		audio-forums-3
+web:w0682	web	direct	www.kvraudio.com/product/ableton-mcp-server-by-gabriel-worm	ntworm/ableton-mcp-server	live-worm	audio-forums-3
+web:w0683	web	adjacent	www.kvraudio.com/product/blub---modular-daw-tracker-by-discodsp/	discoDSP Blub		audio-forums-3
+web:w0684	web	direct	forums.steinberg.net/t/orchestral-tools-eclectic-daw/1048245	Orchestral Tools Eclectic		audio-forums-3
+web:w0685	web	irrelevant	forums.steinberg.net/t/cubase-studio-5-how-best-to-upgrade/888445			audio-forums-3
+web:w0686	web	uncertain	www.kvraudio.com/forum/viewtopic.php	Bitwig MCP coach forum thread		audio-forums-3
+web:w0687	web	irrelevant	forum.image-line.com/viewtopic.php			audio-forums-3
+web:w0688	web	irrelevant	forums.steinberg.net/t/any-plans-for-a-cubase-mcp-server/1024598/18			audio-forums-3
+web:w0689	web	index	www.kvraudio.com/product/phantom-by-fadelab/details		phantom	audio-forums-4 audio-forums-5
+web:w0690	web	adjacent	www.kvraudio.com/product/kuartz-by-kuartz	Kuartz		audio-forums-4
+web:w0691	web	adjacent	www.kvraudio.com/news/ivoschi-updates-midibro-2-to-v2-3---ai-assistant-control-via-mcp-70504	MidiBro		audio-forums-4
+web:w0692	web	direct	www.kvraudio.com/news/dwp16-updates-dwp-16-to-v3-1-0-with-ai-agent-control-via-mcp-and-interactive-tutorials-70585	DWP-16		audio-forums-5
+web:w0693	web	direct	www.kvraudio.com/forum/viewtopic.php	WigAI		audio-forums-5
+web:w0694	web	direct	www.kvraudio.com/news/tomasz-gluc-updates-omni-daw-to-build-5de6b9a-69397	Omni DAW		audio-forums-5
+web:w0695	web	irrelevant	forums.steinberg.net/t/any-updates-on-robust-lua-support/1036817/31			audio-forums-5
+web:w0696	web	index	www.kvraudio.com/product/dada-vibe-connector-2-0-by-dada-vibe		dada-vibe	audio-forums-5
+web:w0697	web	irrelevant	forums.steinberg.net/t/cubase-pro-16-wishlist/1033455			audio-forums-5
+web:w0698	web	direct	www.bilibili.com/video/BV1XUXxBFE2P/	MetaMikuAI/SynthV-MCP	synthv-pipe	cn-1
+web:w0699	web	adjacent	www.bilibili.com/opus/1136906765573554182	SSG Audio Optimus		cn-1
+web:w0700	web	adjacent	www.bilibili.com/video/BV1Lr4y1e7gf/	Jerome Audio JAC Master Suite		cn-1
+web:w0701	web	irrelevant	www.bilibili.com/read/cv27004832/			cn-1
+web:w0702	web	index	linux.do/t/topic/2487227			cn-1
+web:w0703	web	irrelevant	www.zhihu.com/tardis/bd/art/425374128			cn-1
+web:w0704	web	irrelevant	juejin.cn/post/7613042997149843471			cn-1 cn-4
+web:w0705	web	irrelevant	juejin.cn/post/7704590673761386523			cn-1
+web:w0706	web	irrelevant	juejin.cn/post/7569055467802361898			cn-1
+web:w0707	web	irrelevant	linux.do/t/topic/994745			cn-1
+web:w0708	web	irrelevant	juejin.cn/post/7542786363751235584			cn-1
+web:w0709	web	irrelevant	juejin.cn/post/7600296037542477824			cn-1
+web:w0710	web	irrelevant	www.bilibili.com/video/BV1zF411v7P8/			cn-2
+web:w0711	web	index	www.bilibili.com/opus/424447578931727744			cn-2 cn-3
+web:w0712	web	adjacent	www.bilibili.com/video/BV1WAoDYAE8d/	Gorge MCP		cn-2 cn-5
+web:w0713	web	irrelevant	www.bilibili.com/video/BV1yskUBUEMM/			cn-2
+web:w0714	web	irrelevant	www.bilibili.com/video/BV1ij411N7Gp/			cn-2
+web:w0715	web	irrelevant	www.bilibili.com/list/403976130			cn-2
+web:w0716	web	irrelevant	www.bilibili.com/video/BV1T54y1E7jn/			cn-2
+web:w0717	web	irrelevant	www.bilibili.com/video/BV1yE411s7Vc/			cn-2
+web:w0718	web	uncertain	linux.do/t/topic/2962706	Linux Do Ableton MCP user example		cn-2 cn-3
+web:w0719	web	irrelevant	www.bilibili.com/cheese/play/ep749445			cn-2
+web:w0720	web	irrelevant	www.bilibili.com/video/BV1T6kLB8EYT/			cn-2
+web:w0721	web	irrelevant	juejin.cn/post/7640814154912727055			cn-3
+web:w0722	web	irrelevant	www.bilibili.com/video/BV1ZE411L7pZ/			cn-3
+web:w0723	web	irrelevant	www.bilibili.com/video/BV1t441187iV/			cn-3
+web:w0724	web	irrelevant	www.bilibili.com/video/BV1fY411s7nz/			cn-3
+web:w0725	web	irrelevant	www.bilibili.com/video/BV1bc41137NQ/			cn-3
+web:w0726	web	irrelevant	juejin.cn/post/7592540388298702911			cn-3
+web:w0727	web	irrelevant	zhuanlan.zhihu.com/p/2081035831452742969			cn-3
+web:w0728	web	irrelevant	www.bilibili.com/video/BV1RwcnzvEhD/			cn-3
+web:w0729	web	uncertain	linux.do/t/topic/2962706	Linux Do Ableton MCP user example		cn-4
+web:w0730	web	irrelevant	zhuanlan.zhihu.com/p/2060677991168996676			cn-4
+web:w0731	web	irrelevant	linux.do/t/topic/1853865			cn-4
+web:w0732	web	adjacent	linux.do/t/topic/3269845	Pymss Studio		cn-4
+web:w0733	web	irrelevant	zhuanlan.zhihu.com/p/2058863928881554117			cn-4
+web:w0734	web	adjacent	www.bilibili.com/video/BV1DcGt6bEgU/	Mureka-Co		cn-4
+web:w0735	web	irrelevant	www.bilibili.com/video/BV1mgZHYZEmf/			cn-4
+web:w0736	web	irrelevant	juejin.cn/post/7553212642908864555			cn-4
+web:w0737	web	uncertain	www.bilibili.com/video/BV1KaRyBrEkB/	Ableton MCP video demo		cn-4
+web:w0738	web	index	linux.do/t/topic/2487227			cn-4
+web:w0739	web	irrelevant	zhuanlan.zhihu.com/p/2059653377424991684			cn-5
+web:w0740	web	irrelevant	www.zhihu.com/tardis/zm/art/1908883559193748564			cn-5
+web:w0741	web	irrelevant	juejin.cn/post/7531888180342849576			cn-5
+web:w0742	web	irrelevant	juejin.cn/post/7582599972950982683			cn-5
+web:w0743	web	irrelevant	juejin.cn/post/7720151528858697766			cn-5
+web:w0744	web	irrelevant	juejin.cn/post/7498614849583071273			cn-5
+web:w0745	web	irrelevant	linux.do/uploads/short-url/txEpCK8bzeD8uHzGsu0DdGAFKuj.pdf			cn-5
+web:w0746	web	irrelevant	juejin.cn/post/7494870286644265011			cn-5
+web:w0747	web	adjacent	zhuanlan.zhihu.com/p/2084035289178231553	Qwen3.8-Omni-Flash		cn-5
+web:w0748	web	irrelevant	www.bilibili.com/video/BV1sKHQzdEPb/			cn-5
+web:w0749	web	irrelevant	arxiv.org/pdf/2509.21011			research-2
+web:w0750	web	adjacent	arxiv.org/pdf/2509.07635	arXiv:2509.07635		research-2
+web:w0751	web	adjacent	arxiv.org/pdf/2509.07635	arXiv:2509.07635		research-2
+web:w0752	web	adjacent	arxiv.org/pdf/2005.05032	arXiv:2005.05032		research-2
+web:w0753	web	irrelevant	arxiv.org/pdf/2601.16708			research-2
+web:w0754	web	adjacent	arxiv.org/pdf/2509.07635	arXiv:2509.07635		research-2
+web:w0755	web	adjacent	www.arxiv.org/pdf/2408.07224	arXiv:2408.07224		research-2
+web:w0756	web	irrelevant	arxiv.org/pdf/2509.21011			research-2
+web:w0757	web	irrelevant	arxiv.org/pdf/2509.21011			research-3 research-5
+web:w0758	web	irrelevant	arxiv.org/pdf/2506.23260			research-3 research-5
+web:w0759	web	irrelevant	arxiv.org/pdf/2506.13324			research-3
+web:w0760	web	irrelevant	arxiv.org/pdf/2601.11650			research-3 research-4
+web:w0761	web	irrelevant	arxiv.org/pdf/2508.12538			research-3 research-4
+web:w0762	web	irrelevant	arxiv.org/pdf/2601.11650			research-3
+web:w0763	web	irrelevant	arxiv.org/pdf/2505.07838			research-3 research-4
+web:w0764	web	irrelevant	arxiv.org/pdf/2601.11650			research-3
+web:w0765	web	irrelevant	arxiv.org/pdf/physics/0311059			research-3
+web:w0766	web	irrelevant	arxiv.org/pdf/2508.12538			research-4 research-5
+web:w0767	web	irrelevant	arxiv.org/pdf/2506.02040			research-4
+web:w0768	web	irrelevant	arxiv.org/pdf/2506.23260			research-4
+web:w0769	web	irrelevant	arxiv.org/pdf/1810.08860			research-4
+web:w0770	web	irrelevant	arxiv.org/pdf/2608.18279			research-5
+web:w0771	web	irrelevant	arxiv.org/pdf/2505.12490			research-5
+web:w0772	web	irrelevant	arxiv.org/pdf/2508.12538			research-5

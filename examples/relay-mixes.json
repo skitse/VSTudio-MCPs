@@ -1,0 +1,25 @@
+{
+  "revision": "0123456789abcdef",
+  "first": 25,
+  "bars": 4,
+  "mixes": {
+    "Printed": {},
+    "Rounder": {
+      "Reese": {"db": 1.6},
+      "Beacon": {"chain": [{"plugin": "@filter", "params": {"cutoff_frequency_hz": 1450}}], "db": 1},
+      "Orbit": {"db": -5}
+    },
+    "More space": {
+      "snare": {"db": 1.3},
+      "Reese": {"db": -2},
+      "Beacon": {"db": -2.5, "pan": -0.14},
+      "Space": {"db": 3.5},
+      "Orbit": {"db": 2}
+    }
+  },
+  "points": [
+    {"start": 0, "end": 1.2, "tracks": ["kick", "Reese"], "cue": "Do the offbeat bass notes cover the next kick?"},
+    {"start": 1.3, "end": 2.9, "tracks": ["Beacon", "snare"], "cue": "Is the snare clear behind the top line?"},
+    {"start": 3.1, "end": 5.5, "tracks": ["Space", "Orbit"], "cue": "How far does the echo answer spill into the next bar?"}
+  ]
+}

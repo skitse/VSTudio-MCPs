@@ -2,12 +2,16 @@
 
 import csv
 import json
+import re
+from functools import cache
 from pathlib import Path
 
 from .config import settings
 
 
+@cache
 def registry():
+    """Load packaged hints once. Permissions always come from the live user configuration."""
     with Path(__file__).with_name("catalog.tsv").open(encoding="utf-8") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
     result = {}
@@ -15,10 +19,19 @@ def registry():
         name = row.pop("id")
         if name in result:
             raise ValueError("Duplicate module ID " + name)
-        row["bindings"] = dict(
-            pair.split("=", 1) for pair in row["bindings"].split() if pair != "-"
-        )
+        pairs = [pair.split("=", 1) for pair in row["bindings"].split() if pair != "-"]
+        row["bindings"] = dict(pairs)
+        if len(row["bindings"]) != len(pairs):
+            raise ValueError("Duplicate capability in " + name)
+        if not re.fullmatch("[a-z0-9-]+", name):
+            raise ValueError("Invalid module ID")
+        source = row["repository"]
+        row["url"] = source if source.startswith("https://") else "https://github.com/" + source
         result[name] = row
+    for name, row in result.items():
+        row["provider"] = row["launcher"][4:] if row["launcher"].startswith("via:") else name
+        if row["provider"] not in result or result[row["provider"]]["launcher"].startswith("via:"):
+            raise ValueError(f"Invalid shared backend: {name}")
     return result
 
 
@@ -27,15 +40,26 @@ def routes(query=""):
     tokens = query.casefold().split()
     result = []
     for key, row in registry().items():
-        haystack = " ".join([key, row["product"], row["family"], *row["bindings"]]).casefold()
+        haystack = " ".join(
+            [
+                key,
+                row["product"],
+                row["family"],
+                row["provider"],
+                *row["bindings"],
+                *row["bindings"].values(),
+            ]
+        ).casefold()
         if all(t in haystack for t in tokens):
-            result.append([key, row["product"], key in active, list(row["bindings"])])
+            result.append([key, row["product"], row["provider"] in active, list(row["bindings"])])
     return result
 
 
 def template(name):
-    row = registry()[name]
-    cmd = row["launcher"]
+    directory = registry()
+    row = directory[name]
+    name = row["provider"]
+    cmd = directory[name]["launcher"]
     if cmd.startswith("http://"):
         cfg = dict(url=cmd)
     elif cmd == "socket":
@@ -47,7 +71,7 @@ def template(name):
         cfg = dict(command="/path/to/" + (name if path == "LOCAL" else path), args=args)
     return "\n".join(
         [
-            f"# https://github.com/{row['repository']}",
+            f"# {row['url']}",
             f"[modules.{name}]",
             *(f"{k} = {json.dumps(v)}" for k, v in cfg.items()),
             "allow = []",
@@ -57,11 +81,13 @@ def template(name):
     )
 
 
-def resolve(name, tool):
+def resolve(name, tool, conf=None):
     if not tool or not tool.startswith("@"):
         return tool
     hints = registry().get(name, {}).get("bindings", {})
-    overrides = settings().get("modules", {}).get(name, {}).get("bindings", {})
+    overrides = (
+        (settings() if conf is None else conf).get("modules", {}).get(name, {}).get("bindings", {})
+    )
     try:
         return (hints | overrides)[tool[1:]]
     except KeyError as error:
@@ -78,15 +104,15 @@ def guide():
         "Use `@song`, `@tracks` and other aliases inside module calls. Arguments retain upstream units and names.",
         "",
         "**These are integration profiles, not bundled servers or a list of passed tests.** "
-        "LOCAL means supply the executable or interpreter yourself. An empty mapping means discovery only. "
-        "Check [local testing](modules.md), [DAW setup](daws.md) and upstream versions. No profile grants access.",
+        "LOCAL in the registry means supply the executable or interpreter yourself. Rows sharing a provider reuse one connection. Check which extensions are installed. An empty mapping means discovery only. "
+        "Check [support levels](support.md), [tool name sources](research/tool-sources.tsv), [local testing](modules.md) and [DAW setup](daws.md). No profile grants access.",
         "",
-        "Module | Target and upstream | Type | Capability → tool",
-        "---|---|---|---",
+        "Module | Target and upstream | Type | Provider | Capability → tool",
+        "---|---|---|---|---",
     ]
     for name, row in registry().items():
         aliases = ", ".join(f"`@{k}` → `{v}`" for k, v in row["bindings"].items())
         lines.append(
-            f"`{name}` | [{row['product']}](https://github.com/{row['repository']}) | {row['family']} | {aliases or 'discover'}"
+            f"`{name}` | [{row['product']}]({row['url']}) | {row['family']} | `{row['provider']}` | {aliases or 'discover'}"
         )
     return "\n".join(lines)

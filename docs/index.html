@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find VST3 and AU render tests, DAW and plugin MCP adapters, playable genre studies and music production research from VSTudio MCPs.">
+<title>VSTudio MCPs · 插件和 DAW 支持目录 / Studio directory</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 30'%3E%3Cpath d='M2 3v9m7-9v17m7-17v24m7-24v17m7-17v9' fill='none' stroke='%23413be1' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="explore.css">
+</head>
+<body>
+<header class="top">
+ <a class="identity" href="https://github.com/skitse/VSTudio-MCPs" target="_blank" rel="noopener">
+  <svg width="32" height="30" viewBox="0 0 32 30" aria-hidden="true"><path d="M2 3v9m7-9v17m7-17v24m7-24v17m7-17v9" fill="none" stroke="currentColor" stroke-width="4"/></svg>
+  <strong>VSTudio <span>MCPs</span></strong>
+ </a>
+ <nav>
+  <a data-t="contribute" href="https://github.com/skitse/VSTudio-MCPs/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">贡献模块 ↗</a>
+  <button id="language" type="button">English</button>
+ </nav>
+</header>
+<main>
+ <section class="intro">
+  <div>
+   <p class="kicker">STUDIO DIRECTORY &nbsp; / &nbsp; GPL-3.0</p>
+   <h1 data-t="title">插件和 DAW 支持目录</h1>
+   <p data-t="sub">找一个熟悉的插件，查实测记录、接入方式和可以借用的编曲声部。</p>
+  </div>
+  <section id="deck" aria-label="Music player">
+   <div class="deckline">
+    <strong id="song">Relay Bloom</strong>
+    <div id="mode"><button id="full" type="button" data-t="full">整曲</button><button id="abc" type="button" data-t="abc">三版混音</button></div>
+   </div>
+   <div class="player">
+    <button id="play" type="button" aria-label="Play"><svg width="17" height="17" viewBox="0 0 20 20" fill="currentColor"><path d="M5 2L18 10 5 18Z"/></svg></button>
+    <div id="wave"><canvas height="80" width="1000" aria-hidden="true"></canvas><input type="range" min="0" max="1000" id="scrub" step="1" value="0" aria-label="Seek"></div>
+    <time id="time">0:00 / 3:21</time>
+   </div>
+   <p class="caption" id="caption"></p>
+   <audio id="audio" preload="none"></audio>
+  </section>
+ </section>
+ <noscript>请启用 JavaScript 或打开 <a href="support.zh-CN.md">中文支持表</a> · <a href="support.md">English support matrix</a>.</noscript>
+ <div class="searchline">
+  <label class="search">
+   <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></g></svg>
+   <input id="search" type="search" placeholder="搜 Serum、Cubase、UKG…" aria-label="Search" autocapitalize="none" autocomplete="off">
+   <kbd>/</kbd>
+  </label>
+  <select id="filter" aria-label="Filter"></select>
+ </div>
+ <div id="tabs" aria-label="Directory sections"></div>
+ <div class="explain"><div id="note"></div><span id="count" role="status" aria-live="polite"></span></div>
+ <div id="list"></div>
+ <button id="more" type="button">更多</button>
+ <footer>
+  <span data-t="privacy">离线可用。点外部链接才会打开上游网站。复制命令不会运行任何程序。</span>
+  <a href="https://github.com/skitse/VSTudio-MCPs/tree/main/docs/research" target="_blank" rel="noopener" data-t="methods">资料与方法 ↗</a>
+ </footer>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="explore-data.js"></script>
+<script src="explore.js"></script>
+</body>
+</html>

@@ -8,7 +8,7 @@ import anyio
 from mcp.server.fastmcp import FastMCP
 from mcp.types import AudioContent, ImageContent, TextContent, ToolAnnotations
 
-from . import bridges, compatibility, host, mixes, modules, providers, registry, song
+from . import bridges, compatibility, host, mixes, modules, providers, registry, song, styles
 from .config import settings
 from .profiles import cards, session
 from .session import decide, render
@@ -33,11 +33,17 @@ async def discover(
     profile: str | None = None,
     catalog: bool = False,
     tested: bool = False,
+    style: str | None = None,
+    revision: str | None = None,
 ) -> str:
-    """Set tested=true for published plugin compatibility. Set catalog=true to search DAW and plugin modules. Otherwise browse installed VST3/AU names, ready recipes and modules. Set plugin to inspect 16
+    """Page a revision's tracks with query and start, or give style="*" for genre layers and an ID for one guide. tested=true lists published plugin checks. catalog=true searches DAW and plugin modules. Otherwise browse installed VST3/AU names, ready recipes and modules. Set plugin to inspect 16
     parameters filtered by query, in native units. Use member for bundles or profile for a recipe and its helpers."""
     if start < 0:
         raise ValueError("Start at zero or later")
+    if revision is not None:
+        return json.dumps(song.track_page(revision, query, start), ensure_ascii=False)
+    if style is not None:
+        return json.dumps(styles.describe(style, query, start), ensure_ascii=False)
     if tested:
         checks = compatibility.index(query)
         return json.dumps(
@@ -181,16 +187,21 @@ async def arrange(
     inline: bool = True,
     punches: list[dict] | None = None,
     pull: list[dict] | None = None,
+    mode: str = "auto",
+    layers: list[dict] | None = None,
+    focus: list[str] | None = None,
 ) -> list:
     """Compose from scratch or import .mid, .flp (pattern number), .als (clip number).
     Or pull=[{"module":"ableton","name":"Lead","args":{"track_index":0,"clip_index":0}}]
     from configured ableton, fl or cubase note readers. Give changes.bpm for live imports.
+    Optional layers=[{"style":"uk-garage","roles":["kick","hats"],"sections":["A"]}].
+    Use prefix or targets to layer, replace=true to overwrite named parts.
     Empty starts an original 8-bar demo. New song example changes={"bpm":140,"sections":{"A":4},
     "tracks":{"Bass":{"voice":"bass","parts":{"A":{"beats":4,"notes":[[36,0,1,99]]}}}}}.
     Notes = pitch, beat, length beats, velocity. Voices keys/bass/kit/pluck or plugin with fixed
     chain as in play. Pass revision + nested changes to branch. null removes a key. To replace
     onsets only: punches=[{"track":"Bass","first":3,"bars":1,"notes":[[36,0,1,99]]}].
-    first/bars select preview (1-based). Returns timeline+stereo, project folder, MIDI,
+    mode=auto/full/window/score. first/bars select audio. focus highlights tracks or groups. Returns timeline+stereo, project folder, MIDI,
     DAWproject notes, mix and stems. No live writes. inline=false keeps both media local."""
     params = locals().copy()
     params.pop("pull")
@@ -199,7 +210,22 @@ async def arrange(
             raise ValueError("Pull starts a new song, specify changes.bpm")
         params["changes"] = song.patch(await bridges.pull(pull), changes)
     details, image, wav = await anyio.to_thread.run_sync(lambda: song.arrange(**params))
+    if len(details["tracks"]) > 16:
+        details["track_count"] = len(details["tracks"])
+        details["reused_count"] = len(details.pop("reused"))
+        details["tracks"] = dict(
+            [
+                (name, data)
+                for name, data in details["tracks"].items()
+                if name in (focus or []) or data.get("group") in (focus or [])
+            ][:16]
+        )
+        details["more"] = "discover(revision=..., query=track or group, start=0)"
     out = [TextContent(type="text", text=json.dumps(details, ensure_ascii=False))]
+    if inline and not wav:
+        out.append(
+            ImageContent(type="image", mimeType="image/png", data=base64.b64encode(image).decode())
+        )
     if wav:
         out.extend(
             [
@@ -221,7 +247,8 @@ async def batch(plan: dict) -> list:
     {"tracks":{"D":{"source":"drums"},"L":{"source":"lead"}},"mixes":{"original":{},
     "wet":{"L":{"chain":[{"plugin":"@room","params":{"wet_level":0.3}}]}}},
     "points":[{"start":0,"end":1,"cue":"kick vs lead","tracks":["D","L"]}]}.
-    Tracks can use $job:1 for WAV outputs or start from revision stems. Use seconds and offset.
+    Tracks can use $job:1 for WAV outputs or start from revision stems. Use seconds and offset,
+    or revision with first and bars for a song range.
     Recall without rerender: {"recall":"RUN","slots":["A"],"listen":"solo"}.
     listen=mix (default), points or solo. inline=false keeps WAVs local. choose reveals labels."""
     return media(*await mixes.run(mixes.Batch.model_validate(plan)))

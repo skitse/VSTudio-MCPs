@@ -1,0 +1,42 @@
+{
+  "muser": {
+    "level": "audio",
+    "en": "Synth audition and WAV import with muser 0.10.2",
+    "zh": "用 muser 0.10.2 试听合成器并读回 WAV"
+  },
+  "hph": {
+    "level": "audio",
+    "en": "Headless Plugin Host 0.2.0 rendered OTT at 48 kHz",
+    "zh": "用 Headless Plugin Host 0.2.0 把 OTT 的输出渲染为 48 kHz WAV"
+  },
+  "serum": {
+    "level": "read",
+    "en": "Factory preset search in the Serum MCP fork. Direct VST3 render tested separately",
+    "zh": "在 Serum MCP 分支中搜到原厂预设。另有独立的 VST3 渲染实测"
+  },
+  "vital": {
+    "level": "read",
+    "en": "Detected LFO changes in synthetic presets on the PR 2 + 3 build. No Vital audio test",
+    "zh": "在叠加 PR 2、3 的版本上读出两个测试预设的 LFO 差异。未测 Vital 发声"
+  },
+  "ableton": {
+    "level": "listed",
+    "en": "MCP 1.5.0 listed tools. Live offline. Clip adapter tested on fixtures",
+    "zh": "MCP 1.5.0 已列工具，Live 离线。用样例验证了 clip 音符转换"
+  },
+  "ableton-plus": {
+    "level": "listed",
+    "en": "PR 212 advertised all 21 allowlisted reads. Selection tested with simulated Live objects",
+    "zh": "PR 212 版本列出白名单里的 21 个读取工具。选区逻辑通过模拟 Live 对象验证"
+  },
+  "fl": {
+    "level": "fixture",
+    "en": "Piano-roll note conversion tested on fixtures. No live connection",
+    "zh": "用样例验证钢琴卷帘音符转换，未连接运行中的 FL Studio"
+  },
+  "cubase": {
+    "level": "fixture",
+    "en": "Parts and muted-note conversion tested on fixtures. No live connection",
+    "zh": "用样例验证片段及静音音符转换，未连接运行中的 Cubase"
+  }
+}

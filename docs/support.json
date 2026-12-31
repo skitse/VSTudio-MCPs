@@ -1,0 +1,2491 @@
+{
+  "plugins": [
+    {
+      "product": "YMCK Magical 8bit Plug 2",
+      "id": "magical-8bit",
+      "recipe": "4768d0942b9f7792",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.1.0",
+      "takes": 3,
+      "min_difference_db": -14.45,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "en": "MIDI attack 0 / 18 / 65 ms.",
+      "zh": "MIDI 起音 0 / 18 / 65 毫秒。",
+      "plugin": "Magical8bitPlug2.vst3",
+      "profile": "magical-8bit",
+      "source": "midi",
+      "recipe_values": {
+        "attack": [
+          0.0,
+          0.018,
+          0.065
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "product": "iZotope Neutron 4 Equalizer",
+      "id": "neutron-4-equalizer",
+      "recipe": "a01b6cd13ea8ad2b",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "4.5.0",
+      "takes": 4,
+      "min_difference_db": -15.68,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "en": "Band 2 near 500 Hz, gain −8 / −3 / +4 dB.",
+      "zh": "第 2 频段约 500 Hz，增益 −8 / −3 / +4 dB。",
+      "plugin": "Neutron 4 Equalizer.vst3",
+      "profile": "neutron-4-equalizer",
+      "source": "lead",
+      "recipe_values": {
+        "eq_b2_frequency_hz": [
+          500.0
+        ],
+        "eq_b2_gain_db": [
+          -8.0,
+          -3.0,
+          4.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "product": "iZotope Neutron 4 Exciter",
+      "id": "neutron-4-exciter",
+      "recipe": "d5862f0be7afb4ba",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "4.5.0",
+      "takes": 4,
+      "min_difference_db": -19.74,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "en": "Band 1 drive 2 / 6 / 11 on a kick and bass loop.",
+      "zh": "底鼓和低音循环，第 1 频段 Drive 2 / 6 / 11。",
+      "plugin": "Neutron 4 Exciter.vst3",
+      "profile": "neutron-4-exciter",
+      "source": "bed",
+      "recipe_values": {
+        "exc_b1_drive": [
+          2.0,
+          6.0,
+          11.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "product": "iZotope Neutron 4 Gate",
+      "id": "neutron-4-gate",
+      "recipe": "389299eca08f1ccb",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "4.5.0",
+      "takes": 4,
+      "min_difference_db": -27.38,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "en": "Gate open threshold −38 / −24 / −16 dB on drums.",
+      "zh": "鼓组开门阈值 −38 / −24 / −16 dB。",
+      "plugin": "Neutron 4 Gate.vst3",
+      "profile": "neutron-4-gate",
+      "source": "drums",
+      "recipe_values": {
+        "g1_b1_open_db": [
+          -38.0,
+          -24.0,
+          -16.0
+        ],
+        "g1_b1_release_ms": [
+          25.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "product": "iZotope Neutron 4 Transient Shaper",
+      "id": "neutron-4-transient-shaper",
+      "recipe": "991a6bae5669cd79",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "4.5.0",
+      "takes": 4,
+      "min_difference_db": -20.12,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "en": "Attack −9 / −4 / +4 with −6 dB fixed output trim.",
+      "zh": "Attack −9 / −4 / +4，输出固定衰减 6 dB。",
+      "plugin": "Neutron 4 Transient Shaper.vst3",
+      "profile": "neutron-4-transient-shaper",
+      "source": "drums",
+      "recipe_values": {
+        "ts_b1_attack": [
+          -9.0,
+          -4.0,
+          4.0
+        ],
+        "global_output_gain": [
+          -6.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "product": "Xfer Records OTT",
+      "id": "ott-au",
+      "recipe": "59a43bbb4fa77270",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.3.7",
+      "takes": 3,
+      "min_difference_db": -11.67,
+      "max_repeat_db": -27.24,
+      "result": "distinct",
+      "en": "Depth 15 / 60%. AU enumeration failed in a restricted context; retested in the normal host.",
+      "zh": "Depth 15 / 60%。受限环境扫描失败，常规宿主重测通过。",
+      "plugin": "OTT.component",
+      "profile": "ott-au",
+      "source": "drums",
+      "recipe_values": {
+        "depth": [
+          15.0,
+          60.0
+        ]
+      },
+      "format": "AU"
+    },
+    {
+      "product": "Xfer Records OTT",
+      "id": "ott",
+      "recipe": "ffd9c5bc4e1bffd0",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.3.1",
+      "takes": 4,
+      "min_difference_db": -14.55,
+      "max_repeat_db": -34.95,
+      "result": "distinct",
+      "en": "Depth 12 / 40 / 85%. Small changes between identical renders.",
+      "zh": "Depth 12 / 40 / 85%。同参数重复渲染有小幅波形差异。",
+      "plugin": "OTT.vst3",
+      "profile": "ott",
+      "source": "drums",
+      "recipe_values": {
+        "depth": [
+          12.0,
+          40.0,
+          85.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "product": "Xfer Records Serum 2",
+      "id": "serum-2",
+      "recipe": "9596a3b9f78f9027",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "2.0.16",
+      "takes": 3,
+      "min_difference_db": 2.42,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "en": "Oscillator A unison 1 / 4 / 7. Select the Serum 2 instrument member. Allow time on cold load.",
+      "zh": "振荡器 A 的 Unison 1 / 4 / 7。选 Serum 2 乐器成员，首次加载可能较慢。",
+      "plugin": "Serum2.vst3",
+      "profile": "serum-2",
+      "source": "midi",
+      "recipe_values": {
+        "a_unison": [
+          1.0,
+          4.0,
+          7.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "id": "neutron-4-compressor",
+      "product": "iZotope Neutron 4 Compressor",
+      "plugin": "Neutron 4 Compressor.vst3",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "4.5.0",
+      "result": "inconclusive",
+      "en": "Attack readback changed. Three attack settings produced matching output.",
+      "zh": "读回的攻击时间改变了，三档设置产生相同音频。",
+      "format": "VST3"
+    },
+    {
+      "id": "kickstart-2",
+      "product": "Nicky Romero Kickstart 2",
+      "plugin": "Kickstart 2.vst3",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "2.0",
+      "result": "silent",
+      "en": "Mix control exposed. The latest three processed versions were silent.",
+      "zh": "可读取 Mix 参数，最近三组处理结果均为静音。",
+      "format": "VST3"
+    },
+    {
+      "id": "ozone-11-equalizer",
+      "product": "iZotope Ozone 11 Equalizer",
+      "plugin": "Ozone 11 Equalizer.vst3",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "11.0.0",
+      "result": "timeout",
+      "en": "Timed out during the load and parameter probe.",
+      "zh": "加载和参数探测超时。",
+      "format": "VST3"
+    },
+    {
+      "id": "nectar-4-delay",
+      "product": "iZotope Nectar 4 Delay",
+      "plugin": "Nectar 4 Delay.vst3",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "4.0.1",
+      "result": "timeout",
+      "en": "No response to the 24 s probe.",
+      "zh": "24 秒内未返回参数。",
+      "format": "VST3"
+    },
+    {
+      "id": "nectar-4-reverb",
+      "product": "iZotope Nectar 4 Reverb",
+      "plugin": "Nectar 4 Reverb.vst3",
+      "date": "2026-12-31",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "4.0.1",
+      "result": "timeout",
+      "en": "No response to the 24 s probe.",
+      "zh": "24 秒内未返回参数。",
+      "format": "VST3"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "ableton",
+      "product": "Ableton Live",
+      "family": "daw",
+      "provider": "ableton",
+      "url": "https://github.com/ahujasid/ableton-mcp",
+      "aliases": {
+        "song": "get_session_info",
+        "tracks": "get_track_info",
+        "notes": "get_clip_notes",
+        "params": "get_device_parameters",
+        "arrangement": "get_arrangement_clips",
+        "version": "get_remote_script_info"
+      },
+      "level": "listed",
+      "en": "MCP 1.5.0 listed tools. Live offline. Clip adapter tested on fixtures",
+      "zh": "MCP 1.5.0 已列工具，Live 离线。用样例验证了 clip 音符转换"
+    },
+    {
+      "id": "ableton-plus",
+      "product": "Ableton Live selection and envelopes (PR 212)",
+      "family": "daw",
+      "provider": "ableton-plus",
+      "url": "https://github.com/glassdimly/ableton-mcp",
+      "aliases": {
+        "song": "get_session_info",
+        "status": "get_remote_script_info",
+        "tracks": "get_tracks_overview",
+        "focus": "get_view",
+        "clip": "get_clip_info",
+        "notes": "get_notes",
+        "params": "get_device_parameters",
+        "envelope": "get_clip_envelope",
+        "warp": "get_warp_markers",
+        "sidechain": "get_device_routing",
+        "devices": "get_device_chain",
+        "automation": "get_automation_overrides",
+        "mixer": "get_mixer_state",
+        "meters": "get_track_meters",
+        "path": "get_signal_path",
+        "undo_state": "get_undo_state",
+        "grooves": "get_grooves",
+        "takes": "get_take_lanes",
+        "rack": "get_rack",
+        "settings": "get_transport",
+        "scenes": "get_scenes"
+      },
+      "level": "listed",
+      "en": "PR 212 advertised all 21 allowlisted reads. Selection tested with simulated Live objects",
+      "zh": "PR 212 版本列出白名单里的 21 个读取工具。选区逻辑通过模拟 Live 对象验证"
+    },
+    {
+      "id": "live-ear",
+      "product": "Ableton Live Ear",
+      "family": "daw",
+      "provider": "live-ear",
+      "url": "https://github.com/buntec/live-mcp",
+      "aliases": {
+        "song": "session",
+        "notes": "read_clip",
+        "params": "device_parameters",
+        "measure": "analyze_file"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "live-extension",
+      "product": "Ableton Live Extension",
+      "family": "daw",
+      "provider": "live-extension",
+      "url": "https://github.com/ulm0/ableton-live-mcp",
+      "aliases": {
+        "tracks": "track_get",
+        "render": "render_track_audio"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "live-vital",
+      "product": "Ableton Live + Vital",
+      "family": "daw",
+      "provider": "live-vital",
+      "url": "https://github.com/ok2ju/ableton-mcp",
+      "aliases": {
+        "song": "get_set_overview",
+        "notes": "read_notes",
+        "params": "read_device",
+        "samples": "list_samples"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "live-extended",
+      "product": "Ableton Live Extended",
+      "family": "daw",
+      "provider": "live-extended",
+      "url": "https://github.com/staminna/ableton-mcp-extended",
+      "aliases": {
+        "tracks": "get_track_info",
+        "mixer": "get_mixer",
+        "version": "get_remote_script_info"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fl",
+      "product": "FL Studio live",
+      "family": "daw",
+      "provider": "fl",
+      "url": "https://github.com/DylanCop/fl-studio-mcp",
+      "aliases": {
+        "song": "fl_status",
+        "tracks": "fl_playlist_tracks",
+        "mixer": "fl_mixer_overview",
+        "plugins": "fl_plugins_overview",
+        "params": "fl_plugin_params",
+        "notes": "fl_read_piano_roll",
+        "channels": "fl_channels_overview",
+        "patterns": "fl_patterns_overview"
+      },
+      "level": "fixture",
+      "en": "Piano-roll note conversion tested on fixtures. No live connection",
+      "zh": "用样例验证钢琴卷帘音符转换，未连接运行中的 FL Studio"
+    },
+    {
+      "id": "fl-files",
+      "product": "FL Studio FLP offline + live",
+      "family": "daw",
+      "provider": "fl-files",
+      "url": "https://github.com/dawhubapp/flstudio-mcp",
+      "aliases": {
+        "offline": "offline_execute",
+        "live": "live_execute"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "cubase",
+      "product": "Cubase 16 Project Plug-in",
+      "family": "daw",
+      "provider": "cubase",
+      "url": "https://github.com/johannhartmann/cubase-mcp",
+      "aliases": {
+        "song": "project_overview",
+        "tracks": "find_tracks",
+        "notes": "get_notes",
+        "params": "get_plugin_params",
+        "chords": "get_chords_and_keys",
+        "devices": "get_inserts",
+        "plugins": "list_plugins"
+      },
+      "level": "fixture",
+      "en": "Parts and muted-note conversion tested on fixtures. No live connection",
+      "zh": "用样例验证片段及静音音符转换，未连接运行中的 Cubase"
+    },
+    {
+      "id": "cubase-mcu",
+      "product": "Cubase and Live MIDI Remote",
+      "family": "daw",
+      "provider": "cubase-mcu",
+      "url": "https://github.com/yokadeeds-dev/yoka-cubase-mcp",
+      "aliases": {
+        "song": "get_daw_state",
+        "tracks": "list_tracks",
+        "plugins": "get_active_plugin"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "logic",
+      "product": "Logic Pro Conductor",
+      "family": "daw",
+      "provider": "logic",
+      "url": "https://github.com/ion-cascade/conductor",
+      "aliases": {
+        "presets": "list_alchemy_presets"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "logic-pro",
+      "product": "Logic Pro",
+      "family": "daw",
+      "provider": "logic-pro",
+      "url": "https://github.com/koltyj/logic-pro-mcp",
+      "aliases": {
+        "tracks": "logic_tracks"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "reaper",
+      "product": "REAPER",
+      "family": "daw",
+      "provider": "reaper",
+      "url": "https://github.com/shiehn/total-reaper-mcp",
+      "aliases": {
+        "song": "get_project_snapshot",
+        "notes": "midi_read_notes",
+        "plugins": "list_installed_fx",
+        "devices": "inspect_track_fx"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "reaper-fx",
+      "product": "REAPER FX",
+      "family": "daw",
+      "provider": "reaper-fx",
+      "url": "https://github.com/T-Rzeznik/reaper-mcp",
+      "aliases": {
+        "status": "reaper_ping",
+        "plugins": "reaper_list_installed_fx"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "reaper-mix",
+      "product": "REAPER mixing",
+      "family": "daw",
+      "provider": "reaper-mix",
+      "url": "https://github.com/mthines/reaper-mcp",
+      "aliases": {
+        "catalog": "list_tool_categories"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "bitwig",
+      "product": "Bitwig Studio 6",
+      "family": "daw",
+      "provider": "bitwig",
+      "url": "https://github.com/LogicCuteGuy/bitwig-mcp",
+      "aliases": {
+        "song": "bitwig_snapshot",
+        "catalog": "bitwig_describe"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "pro-tools",
+      "product": "Avid Pro Tools",
+      "family": "daw",
+      "provider": "pro-tools",
+      "url": "https://github.com/BlueElevatorProductions/protools-mcp",
+      "aliases": {
+        "song": "get_session_info",
+        "tracks": "get_track_list",
+        "markers": "get_markers",
+        "clips": "get_clips_in_range"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "studio-one",
+      "product": "PreSonus Studio One",
+      "family": "daw",
+      "provider": "studio-one",
+      "url": "https://github.com/NeanderthalMan/studio-one-mcp",
+      "aliases": {
+        "status": "live_status",
+        "projects": "song_list",
+        "song": "song_read"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fender",
+      "product": "Fender Studio Pro",
+      "family": "daw",
+      "provider": "fender",
+      "url": "https://github.com/dev-universe/fender-studio-pro-mcp",
+      "aliases": {
+        "song": "host_status",
+        "tracks": "tracks_list",
+        "catalog": "operations_list"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "garageband",
+      "product": "GarageBand macOS",
+      "family": "daw",
+      "provider": "garageband",
+      "url": "https://github.com/garageband-mcp/garageband-mcp",
+      "aliases": {
+        "projects": "list_documents",
+        "inspect": "inspect_file"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "cakewalk",
+      "product": "Cakewalk Next",
+      "family": "daw",
+      "provider": "cakewalk",
+      "url": "https://github.com/x7-u/cakewalk-next-mcp",
+      "aliases": {
+        "projects": "next_list_projects",
+        "song": "next_read_project",
+        "ports": "next_list_midi_ports"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "renoise",
+      "product": "Renoise OSC",
+      "family": "daw",
+      "provider": "renoise",
+      "url": "https://github.com/zakhap/renoise-mcp",
+      "aliases": {
+        "write": "set_note",
+        "tempo": "set_bpm"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "ardour",
+      "product": "Ardour",
+      "family": "daw",
+      "provider": "ardour",
+      "url": "https://github.com/raibid-entertainment/ardour-mcp",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "lmms",
+      "product": "LMMS",
+      "family": "daw",
+      "provider": "lmms",
+      "url": "https://github.com/ZipseLu/lmms-mcp",
+      "aliases": {
+        "song": "get_project",
+        "tracks": "get_track",
+        "notes": "get_notes",
+        "plugins": "plugin_inventory_status",
+        "presets": "list_presets"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "audacity",
+      "product": "Audacity 4",
+      "family": "daw",
+      "provider": "audacity",
+      "url": "https://github.com/xDarkzx/Audacity4-MCP",
+      "aliases": {
+        "presets": "list_effect_presets"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "resolve",
+      "product": "DaVinci Resolve timeline",
+      "family": "daw",
+      "provider": "resolve",
+      "url": "https://github.com/au-yong/davinci-resolve-mcp",
+      "aliases": {
+        "status": "get_resolve_status",
+        "projects": "list_projects",
+        "tracks": "get_track_items",
+        "timeline": "get_timeline_info"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "bandlab",
+      "product": "BandLab cloud",
+      "family": "daw",
+      "provider": "bandlab",
+      "url": "https://github.com/BerkantACUN/bandlab-mcp",
+      "aliases": {
+        "mixer": "bandlab_get_mix"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "tsov",
+      "product": "TSOV",
+      "family": "daw",
+      "provider": "tsov",
+      "url": "https://github.com/luolianst/tsov",
+      "aliases": {
+        "song": "project_context"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "droplets",
+      "product": "Simply Droplets",
+      "family": "daw",
+      "provider": "droplets",
+      "url": "https://github.com/simply-audio/droplets",
+      "aliases": {
+        "song": "get_project_state",
+        "transport": "get_transport",
+        "instruments": "list_instances"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "muser",
+      "product": "muser",
+      "family": "host",
+      "provider": "muser",
+      "url": "https://github.com/muser-audio/muser",
+      "aliases": {
+        "render": "audition",
+        "instruments": "list_instruments",
+        "effects": "list_effects",
+        "params": "list_plugin_params",
+        "inspect": "plugin_info"
+      },
+      "level": "audio",
+      "en": "Synth audition and WAV import with muser 0.10.2",
+      "zh": "用 muser 0.10.2 试听合成器并读回 WAV"
+    },
+    {
+      "id": "hph",
+      "product": "Headless Plugin Host",
+      "family": "host",
+      "provider": "hph",
+      "url": "https://github.com/cyrillsemenov/headless-plugin-host",
+      "aliases": {
+        "render": "hph_render",
+        "inspect": "hph_inspect",
+        "plugins": "hph_list",
+        "sweep": "hph_sweep"
+      },
+      "level": "audio",
+      "en": "Headless Plugin Host 0.2.0 rendered OTT at 48 kHz",
+      "zh": "用 Headless Plugin Host 0.2.0 把 OTT 的输出渲染为 48 kHz WAV"
+    },
+    {
+      "id": "nexus",
+      "product": "Simply Nexus VST3 CLAP",
+      "family": "host",
+      "provider": "nexus",
+      "url": "https://github.com/simply-audio/nexus",
+      "aliases": {
+        "render": "render_audio",
+        "plugins": "list_plugins",
+        "params": "list_params"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "sidechain",
+      "product": "Sidechain VST3 AU",
+      "family": "host",
+      "provider": "sidechain",
+      "url": "https://github.com/blackwell-systems/mcp-vst-sidechain",
+      "aliases": {
+        "measure": "render_and_measure",
+        "tune": "tune_params"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "carla",
+      "product": "Carla",
+      "family": "host",
+      "provider": "carla",
+      "url": "https://github.com/agrathwohl/carla-mcp-server",
+      "aliases": {
+        "plugins": "list_plugins",
+        "inspect": "get_plugin_info"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "audioplugin",
+      "product": "AudioPlugInMCP",
+      "family": "host",
+      "provider": "audioplugin",
+      "url": "https://github.com/Vybecode-LTD/AudioPlugInMCP",
+      "aliases": {
+        "render": "batch_render",
+        "plugins": "scan_plugins",
+        "compare": "compare_audio"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "vst3",
+      "product": "AgentAudio VST3",
+      "family": "host",
+      "provider": "vst3",
+      "url": "https://github.com/joshuapointer/vst3-mcp",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "plugshell",
+      "product": "PlugShell",
+      "family": "host",
+      "provider": "plugshell",
+      "url": "https://github.com/enkerewpo/plugshell",
+      "aliases": {
+        "inspect": "state",
+        "params": "params",
+        "render": "render"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "plugprobe",
+      "product": "PlugProbe",
+      "family": "host",
+      "provider": "plugprobe",
+      "url": "https://github.com/lucianodato/plugprobe",
+      "aliases": {
+        "inspect": "inspect",
+        "render": "render"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "vst-presets",
+      "product": "VST3 parameter snapshots",
+      "family": "host",
+      "provider": "vst-presets",
+      "url": "https://github.com/zapadiot/vstXpresets-mcp",
+      "aliases": {
+        "params": "vst_list_parameters"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "serum",
+      "product": "Serum 2",
+      "family": "synth",
+      "provider": "serum",
+      "url": "https://github.com/skitse/serum-mcp",
+      "aliases": {
+        "render": "audition",
+        "search": "find_reference_presets",
+        "inspect": "describe_preset"
+      },
+      "level": "read",
+      "en": "Factory preset search in the Serum MCP fork. Direct VST3 render tested separately",
+      "zh": "在 Serum MCP 分支中搜到原厂预设。另有独立的 VST3 渲染实测"
+    },
+    {
+      "id": "serum-core",
+      "product": "Serum 2 editor",
+      "family": "synth",
+      "provider": "serum-core",
+      "url": "https://github.com/Celian-mrc/serum-mcp",
+      "aliases": {
+        "search": "find_reference_presets",
+        "inspect": "describe_preset"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "vital",
+      "product": "Vital",
+      "family": "synth",
+      "provider": "vital",
+      "url": "https://github.com/mard4/vital-mcp",
+      "aliases": {
+        "render": "render_preset",
+        "presets": "list_presets",
+        "inspect": "describe_preset",
+        "params": "get_preset_parameters",
+        "compare": "compare_presets"
+      },
+      "level": "read",
+      "en": "Detected LFO changes in synthetic presets on the PR 2 + 3 build. No Vital audio test",
+      "zh": "在叠加 PR 2、3 的版本上读出两个测试预设的 LFO 差异。未测 Vital 发声"
+    },
+    {
+      "id": "surge",
+      "product": "Surge XT",
+      "family": "synth",
+      "provider": "surge",
+      "url": "https://github.com/RandyNorthrup/surge-xt-mcp",
+      "aliases": {
+        "inspect": "describe_patch",
+        "presets": "list_patches",
+        "params": "get_parameter",
+        "effects": "list_effects"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "uhe",
+      "product": "u-he Diva, Repro, Bazille and Zebra preset libraries",
+      "family": "synth",
+      "provider": "uhe",
+      "url": "https://github.com/Fannon/u-he-preset-randomizer",
+      "aliases": {
+        "instruments": "list_synths",
+        "presets": "list_presets",
+        "search": "search_presets",
+        "inspect": "explain_preset"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "erra",
+      "product": "ErraSynth",
+      "family": "synth",
+      "provider": "erra",
+      "url": "https://github.com/Erraticer/errasynth",
+      "aliases": {
+        "instruments": "list_instances"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "cardinal",
+      "product": "Cardinal VCV Rack",
+      "family": "synth",
+      "provider": "cardinal",
+      "url": "https://github.com/minimaltek/cardinal-mcp-server",
+      "aliases": {
+        "inspect": "analyze_patch"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "vcv",
+      "product": "VCV Rack 2 patch cards",
+      "family": "synth",
+      "provider": "vcv",
+      "url": "https://github.com/sandraschi/vcv-rack-mcp",
+      "aliases": {
+        "inspect": "show_patch_card",
+        "catalog": "show_catalog_card"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "vcv-live",
+      "product": "VCV Rack 2 live",
+      "family": "synth",
+      "provider": "vcv-live",
+      "url": "https://github.com/kevleyski/vcv-rack-plugin-mcp-server",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "synthlab",
+      "product": "SynthLab modular patches",
+      "family": "synth",
+      "provider": "synthlab",
+      "url": "https://github.com/j0KZ/synthlab-mcp-server",
+      "aliases": {
+        "inspect": "analyze_patch",
+        "catalog": "list_vcv_modules"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "synth-v",
+      "product": "Synthesizer V Studio 2",
+      "family": "vocal",
+      "provider": "synth-v",
+      "url": "https://github.com/shotarokawade/SV-MCP",
+      "aliases": {
+        "status": "get_server_status",
+        "song": "get_project_info",
+        "tracks": "list_tracks",
+        "notes": "get_notes",
+        "phonemes": "get_phonemes"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "synth-v1",
+      "product": "Synthesizer V 1 bridge",
+      "family": "vocal",
+      "provider": "synth-v1",
+      "url": "https://github.com/alichicken/sv1-agent-bridge",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "superduper",
+      "product": "SuperDuper DSP",
+      "family": "fx",
+      "provider": "superduper",
+      "url": "https://github.com/fortunto2/superduper-dsp",
+      "aliases": {
+        "tracks": "bus_list",
+        "spectrum": "track_spectrum",
+        "params": "plugin_params"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "chroma",
+      "product": "Chroma Audio catalog",
+      "family": "fx",
+      "provider": "chroma",
+      "url": "https://github.com/haidood/chroma-audio-mcp",
+      "aliases": {
+        "search": "search_chroma_plugins",
+        "inspect": "get_plugin_details"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "phantom",
+      "product": "Phantom mixing",
+      "family": "analysis",
+      "provider": "phantom",
+      "url": "https://github.com/fadelabs/phantom",
+      "aliases": {
+        "spectrum": "analyze_spectrum",
+        "loudness": "analyze_loudness",
+        "stereo": "analyze_stereo",
+        "masking": "analyze_masking"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "stems",
+      "product": "HTDemucs stems",
+      "family": "analysis",
+      "provider": "stems",
+      "url": "https://github.com/sandraschi/stems-mcp",
+      "aliases": {
+        "separate": "stems_separate"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "digr",
+      "product": "Digr sample library",
+      "family": "samples",
+      "provider": "digr",
+      "url": "https://github.com/sentinel-protocol-lab/digr",
+      "aliases": {
+        "search": "search_samples",
+        "tempo": "search_samples_by_bpm",
+        "libraries": "list_libraries",
+        "inspect": "analyze_sample"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "music21",
+      "product": "music21 harmony",
+      "family": "midi",
+      "provider": "music21",
+      "url": "https://github.com/SimonsonM/music21-mcp",
+      "aliases": {
+        "key": "detect_key",
+        "chords": "analyze_chord_progression",
+        "inspect": "analyze_score_file",
+        "render": "render_audio"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "midi-control",
+      "product": "MIDI control",
+      "family": "midi",
+      "provider": "midi-control",
+      "url": "https://github.com/TheAndrewStaker/mcp-midi-control",
+      "aliases": {
+        "ports": "list_midi_ports",
+        "inspect": "describe_device"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "muse",
+      "product": "MCP Muse",
+      "family": "midi",
+      "provider": "muse",
+      "url": "https://github.com/alextrzyna/mcp-muse",
+      "aliases": {
+        "patterns": "list_patterns",
+        "presets": "list_sounds"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fm1",
+      "product": "M-VAVE FM-1",
+      "family": "midi",
+      "provider": "fm1",
+      "url": "https://github.com/elyal2/synthfm1-mcp",
+      "aliases": {
+        "ports": "list_midi_ports"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "elektron",
+      "product": "Digitakt Digitone",
+      "family": "midi",
+      "provider": "elektron",
+      "url": "https://github.com/jamiew/digitakt-digitone-mcp",
+      "aliases": {
+        "patterns": "list_patterns",
+        "params": "list_parameters",
+        "samples": "list_sample_slots"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "rekordbox",
+      "product": "rekordbox 7 DJ Setbox",
+      "family": "dj",
+      "provider": "rekordbox",
+      "url": "https://github.com/tgf-between-your-legs/dj-setbox",
+      "aliases": {
+        "tracks": "search_tracks",
+        "inspect": "get_track",
+        "playlists": "list_playlists",
+        "grid": "get_beat_grid"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "pazo",
+      "product": "Pazo • Arturia instruments, Vital, Surge XT, Trado, Reza, Casal",
+      "family": "synth",
+      "provider": "pazo",
+      "url": "https://github.com/valongo-audio/pazo",
+      "aliases": {
+        "catalog": "list_catalog",
+        "instruments": "arturia_instruments",
+        "presets": "arturia_presets",
+        "params": "list_arturia_parameters",
+        "inspect": "describe_arturia_preset",
+        "compare": "compare_preset_audio"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "konisynth",
+      "product": "KoniSynth VST3 and CLAP",
+      "family": "synth",
+      "provider": "konisynth",
+      "url": "https://github.com/k0n1m4k1/KoniSynth",
+      "aliases": {
+        "instances": "list_instances",
+        "params": "get_parameters",
+        "presets": "list_presets",
+        "status": "control_status"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "vital-harness",
+      "product": "Vital source build and patch search",
+      "family": "synth",
+      "provider": "vital-harness",
+      "url": "https://github.com/romanbelaire/vital-synth-harness",
+      "aliases": {
+        "inspect": "describe_patch",
+        "params": "list_parameters",
+        "render": "render_patch",
+        "search": "search_patch_library"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "amorph",
+      "product": "Artists in DSP Amorph Instrument, FX and MIDI",
+      "family": "host",
+      "provider": "amorph",
+      "url": "https://github.com/Artists-in-DSP/amorph-for-agents",
+      "aliases": {
+        "status": "get_host_status",
+        "measure": "run_qa_probe"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "analyzer",
+      "product": "AI Audio Analyzer VST3",
+      "family": "analysis",
+      "provider": "analyzer",
+      "url": "https://github.com/DebuNeko233/AI-Audio-Analyzer.vst3",
+      "aliases": {
+        "status": "audio_project_status",
+        "tracks": "audio_list_tracks",
+        "references": "audio_list_references",
+        "compare": "audio_compare_reference"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "scythe",
+      "product": "REAPER Scythe guitar tone and FX",
+      "family": "daw",
+      "provider": "scythe",
+      "url": "https://github.com/Sezergumus/scythe-mcp",
+      "aliases": {
+        "status": "reaper_ping_and_status",
+        "song": "get_project_state",
+        "devices": "get_track_fx_chain",
+        "params": "inspect_fx_parameters",
+        "measure": "analyze_track_audio"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "cubase-15",
+      "product": "Cubase Pro 15",
+      "family": "daw",
+      "provider": "cubase-15",
+      "url": "https://github.com/XDSK-Phase/cubase-mcp",
+      "aliases": {
+        "song": "project_overview",
+        "arrangement": "arrangement_read",
+        "search": "media_search"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fl-mcp",
+      "product": "FL Studio controller and audio",
+      "family": "daw",
+      "provider": "fl-mcp",
+      "url": "https://github.com/Rtur2003/FL-MCP",
+      "aliases": {
+        "status": "fl_status",
+        "catalog": "fl_list",
+        "audio": "fl_audio"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "producer-pal",
+      "product": "Ableton Live Max for Live Producer Pal",
+      "family": "daw",
+      "provider": "producer-pal",
+      "url": "https://github.com/adamjmurray/producer-pal",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "cavi",
+      "product": "Ableton Live Cavi",
+      "family": "daw",
+      "provider": "cavi",
+      "url": "https://github.com/cavi-ai/ableton-mcp",
+      "aliases": {
+        "song": "get_live_state",
+        "overview": "get_session_orientation"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "magda",
+      "product": "MAGDA ComposerBench",
+      "family": "daw",
+      "provider": "magda",
+      "url": "https://github.com/newmattock/ComposerBench",
+      "aliases": {
+        "status": "music_status",
+        "capabilities": "music_capabilities",
+        "inspect": "music_project_inspect",
+        "plugins": "music_device_catalog",
+        "presets": "music_presets"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "synthv-pipe",
+      "product": "Synthesizer V Studio 2 Lua bridge",
+      "family": "vocal",
+      "provider": "synthv-pipe",
+      "url": "https://github.com/MetaMikuAI/SynthV-MCP",
+      "aliases": {
+        "status": "get_host_info",
+        "song": "get_project_overview",
+        "tracks": "list_tracks",
+        "notes": "get_track_notes"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "synthv-copilot",
+      "product": "Synthesizer V Studio Agent Bridge",
+      "family": "vocal",
+      "provider": "synthv-copilot",
+      "url": "https://github.com/SynthVCopilot/synthv-agent-bridge",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "jam",
+      "product": "AI Jam Sessions • piano and guitar",
+      "family": "midi",
+      "provider": "jam",
+      "url": "https://github.com/mcp-tool-shop-org/ai-jam-sessions",
+      "aliases": {
+        "measure": "analyze_audio",
+        "songs": "list_songs",
+        "presets": "list_guitar_voices",
+        "inspect": "get_events_in_measure"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "apc",
+      "product": "Audio plugin development and validation",
+      "family": "tools",
+      "provider": "apc",
+      "url": "https://github.com/sgm-audio/apc-mcp",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "betterfl",
+      "product": "BetterFL MCP Bridge + plugin extensions",
+      "family": "daw",
+      "provider": "betterfl",
+      "url": "https://github.com/BetterInc/mcp-bridge-serum2",
+      "aliases": {
+        "extensions": "fl_extensions"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fl-serum",
+      "product": "Xfer Serum 2 in FL Studio",
+      "family": "synth",
+      "provider": "betterfl",
+      "url": "https://github.com/BetterInc/mcp-bridge-serum2",
+      "aliases": {
+        "params": "fl_serum_params",
+        "presets": "fl_serum_presets",
+        "inspect": "fl_serum_state",
+        "recipes": "fl_serum_recipes"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fl-omnisphere",
+      "product": "Spectrasonics Omnisphere 2 in FL Studio",
+      "family": "synth",
+      "provider": "betterfl",
+      "url": "https://github.com/BetterInc/mcp-bridge-omnisphere",
+      "aliases": {
+        "search": "fl_omnisphere_search",
+        "params": "fl_omnisphere_params",
+        "inspect": "fl_omnisphere_state"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fl-fabfilter",
+      "product": "FabFilter Pro-Q 3/4, Pro-C 2, Pro-L 2, Pro-R, Pro-MB, Pro-DS, Pro-G, Saturn 2, Timeless 3, Volcano 3, Twin in FL Studio",
+      "family": "fx",
+      "provider": "betterfl",
+      "url": "https://github.com/BetterInc/mcp-bridge-fabfilter2",
+      "aliases": {
+        "plugins": "fl_fabfilter_list",
+        "params": "fl_fabfilter_params",
+        "presets": "fl_fabfilter_presets",
+        "inspect": "fl_fabfilter_state"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fl-playbox",
+      "product": "Native Instruments Playbox in FL Studio",
+      "family": "synth",
+      "provider": "betterfl",
+      "url": "https://github.com/BetterInc/mcp-bridge-playbox",
+      "aliases": {
+        "search": "fl_playbox_search",
+        "chords": "fl_playbox_chords",
+        "inspect": "fl_playbox_state"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fl-newtone",
+      "product": "Image-Line Newtone in FL Studio",
+      "family": "vocal",
+      "provider": "betterfl",
+      "url": "https://github.com/BetterInc/mcp-bridge-newtone",
+      "aliases": {
+        "notes": "fl_newtone_notes",
+        "inspect": "fl_newtone_state",
+        "render": "fl_newtone_render"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fl-toxic",
+      "product": "Image-Line Toxic Biohazard in FL Studio",
+      "family": "synth",
+      "provider": "betterfl",
+      "url": "https://github.com/BetterInc/mcp-bridge-toxic-biohazard",
+      "aliases": {
+        "presets": "fl_toxic_presets",
+        "inspect": "fl_toxic_state"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "mcpsynth",
+      "product": "McpSynth VST3 and CLAP",
+      "family": "synth",
+      "provider": "mcpsynth",
+      "url": "https://github.com/MomoPewpew/McpSynth",
+      "aliases": {
+        "presets": "list_presets",
+        "validate": "validate_patch",
+        "render": "render_batch",
+        "match": "match_audio"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "zederia",
+      "product": "Zederia wavetable synth",
+      "family": "synth",
+      "provider": "zederia",
+      "url": "https://github.com/LesToqz/zederia",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "smelter",
+      "product": "Smelter VST3 and CLAP",
+      "family": "synth",
+      "provider": "smelter",
+      "url": "https://github.com/smeltersynth/smelter",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "noryn",
+      "product": "Noryn synth and drum kits",
+      "family": "synth",
+      "provider": "noryn",
+      "url": "https://github.com/stevenmcsorley/noryn",
+      "aliases": {
+        "drums": "drums",
+        "studio": "studio"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "midimcp",
+      "product": "MidiMCP • Serum 2 and FL Studio",
+      "family": "synth",
+      "provider": "midimcp",
+      "url": "https://github.com/vladvrx/MidiMCP",
+      "aliases": {
+        "inspect": "serum_describe_preset",
+        "notes": "midi_inspect",
+        "compare": "audio_compare"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "soko",
+      "product": "Audio Plugin Soko-kun VST3, CLAP, LV2 and AU search",
+      "family": "tools",
+      "provider": "soko",
+      "url": "https://github.com/AllegroMoltoV/audio-plugin-soko-kun",
+      "aliases": {
+        "search": "search_plugins",
+        "inspect": "get_plugin"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "vst-view",
+      "product": "VST View native plugin editors",
+      "family": "host",
+      "provider": "vst-view",
+      "url": "https://github.com/TLBtianhu/vst-view",
+      "aliases": {
+        "plugins": "vst_list_plugins",
+        "effects": "vst_list_fx",
+        "render": "vst_render"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "plugindyno",
+      "product": "Plugin Dyno",
+      "family": "analysis",
+      "provider": "plugindyno",
+      "url": "https://github.com/asterix-sh/plugindyno",
+      "aliases": {
+        "plugins": "list_plugins",
+        "inspect": "describe_plugin",
+        "report": "read_report"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "analyzer-cli",
+      "product": "Plugin Analyzer VST3 AU AAX",
+      "family": "analysis",
+      "provider": "analyzer-cli",
+      "url": "https://github.com/Hikari-Tsai/plugin-analyzer",
+      "aliases": {
+        "measure": "instance_measure"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "clearing",
+      "product": "CLEARING EQ for Logic Pro AU",
+      "family": "fx",
+      "provider": "clearing",
+      "url": "https://github.com/robcawley/clearing",
+      "aliases": {
+        "tracks": "list_tracks",
+        "roles": "list_roles",
+        "suggestions": "get_suggestions"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "piapro",
+      "product": "Piapro Studio V4X VSQX (archived experiment)",
+      "family": "vocal",
+      "provider": "piapro",
+      "url": "https://github.com/Parumezatizu/piapro-v4x-mcp",
+      "aliases": {
+        "instruments": "list_instruments",
+        "presets": "list_instrument_presets",
+        "voices": "list_voicebanks",
+        "render": "render_vocal"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "waveform",
+      "product": "Tracktion Waveform 13",
+      "family": "daw",
+      "provider": "waveform",
+      "url": "https://github.com/jarmstrong158/waveform-MCP",
+      "aliases": {
+        "inspect": "edit_inspect",
+        "clips": "clip_list"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "studio-pro",
+      "product": "Studio Pro 8 and Studio One snapshot bridge",
+      "family": "daw",
+      "provider": "studio-pro",
+      "url": "https://github.com/luvdoping/studio-pro-mcp",
+      "aliases": {
+        "song": "live_mix_snapshot",
+        "compare": "audio_compare_windows"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "dada-vibe",
+      "product": "Dada Vibe Connector (commercial native companion)",
+      "family": "daw",
+      "provider": "dada-vibe",
+      "url": "https://github.com/dadavibe/dada-vibe-connector",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "bitwig-agent",
+      "product": "Bitwig Studio 6 agent bridge",
+      "family": "daw",
+      "provider": "bitwig-agent",
+      "url": "https://github.com/zkyron-de/agent-bridge-for-bitwig",
+      "aliases": {
+        "status": "bitwig_status",
+        "notes": "bitwig_read_clip",
+        "search": "bitwig_browser_search"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "mixbridge",
+      "product": "MixBridge VST3 in Bitwig and Ableton",
+      "family": "analysis",
+      "provider": "mixbridge",
+      "url": "https://github.com/rkkmkkfx/MixBridge",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "livebridge",
+      "product": "LiveBridge for Ableton Live",
+      "family": "daw",
+      "provider": "livebridge",
+      "url": "https://github.com/valentijnh/livebridge-ableton-mcp",
+      "aliases": {
+        "status": "live_status",
+        "catalog": "live_discover",
+        "params": "live_plugin_param_map",
+        "presets": "live_plugin_preset_files"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "live-ears",
+      "product": "Live Ears for Max for Live",
+      "family": "analysis",
+      "provider": "live-ears",
+      "url": "https://github.com/o0509daiki-jpg/live-ears",
+      "aliases": {
+        "catalog": "live_ears_list"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "live-monitor",
+      "product": "Ableton audio monitor",
+      "family": "analysis",
+      "provider": "live-monitor",
+      "url": "https://github.com/hongye489/ableton-audio-monitor-mcp",
+      "aliases": {
+        "status": "monitor_status"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "live-studio",
+      "product": "Ableton Studio",
+      "family": "daw",
+      "provider": "live-studio",
+      "url": "https://github.com/cedrati/ableton-studio-mcp",
+      "aliases": {
+        "song": "get_session_info",
+        "snapshot": "get_session_snapshot",
+        "tracks": "get_track_info"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "live-mind",
+      "product": "Ableton Mind",
+      "family": "daw",
+      "provider": "live-mind",
+      "url": "https://github.com/Pantani/ableton-mind",
+      "aliases": {
+        "song": "session_snapshot",
+        "compare": "session_diff"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "live-notation",
+      "product": "Ableton Live notation and A/B",
+      "family": "daw",
+      "provider": "live-notation",
+      "url": "https://github.com/wstierhout/ableton-live-mcp",
+      "aliases": {
+        "notes": "read_clip_notation",
+        "compare": "compare_audio_files",
+        "measure": "analyze_audio_file"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "live-rack",
+      "product": "Ultimate Ableton MCP • Serum 2 and racks",
+      "family": "daw",
+      "provider": "live-rack",
+      "url": "https://github.com/nafianjaaay/ultimate-ableton-mcp",
+      "aliases": {
+        "search": "search_sample_index",
+        "inspect": "analyze_serum2_patch"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "syncfl",
+      "product": "SyncFL for FL Studio",
+      "family": "daw",
+      "provider": "syncfl",
+      "url": "https://github.com/ALX-CODE/SyncFL-MCP",
+      "aliases": {
+        "status": "fl_connection_status",
+        "song": "fl_session_inspect",
+        "tempo": "fl_audio_bpm"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fl-mix",
+      "product": "FL Studio mix diagnostics",
+      "family": "daw",
+      "provider": "fl-mix",
+      "url": "https://github.com/rosasynthesiz/flstudio-mcp",
+      "aliases": {
+        "tempo": "fl_get_tempo",
+        "song": "fl_get_project_state",
+        "mixer": "fl_get_mixer_state"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "reaper-plugins",
+      "product": "REAPER plugin inventory",
+      "family": "daw",
+      "provider": "reaper-plugins",
+      "url": "https://github.com/xDarkzx/Reaper-MCP",
+      "aliases": {
+        "song": "project_get_overview",
+        "plugins": "fx_list_installed",
+        "instruments": "get_track_instruments"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "logic-bridge",
+      "product": "Logic Pro project and plug-in inspector",
+      "family": "daw",
+      "provider": "logic-bridge",
+      "url": "https://github.com/MongLong0214/logic-pro-mcp",
+      "aliases": {
+        "plugins": "logic_plugins"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "aura",
+      "product": "AURA headless DAW",
+      "family": "daw",
+      "provider": "aura",
+      "url": "https://github.com/knobo/aura-daw",
+      "aliases": {
+        "song": "get_project_state",
+        "meters": "read_meters",
+        "status": "get_job_status"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "kabelsalat",
+      "product": "Kabelsalat live audio and MIDI wiring",
+      "family": "host",
+      "provider": "kabelsalat",
+      "url": "https://github.com/ssalentin/kabelsalat",
+      "aliases": {
+        "listen": "listen_master"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "snappysnap",
+      "product": "SnappySnap snapshots and hosted plugin control",
+      "family": "host",
+      "provider": "snappysnap",
+      "url": "https://electricsmudge.com/mcp-guide",
+      "aliases": {
+        "inspect": "get_loaded_plugin_info",
+        "snapshots": "list_snapshots"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "pam",
+      "product": "MAP Audio PAM",
+      "family": "synth",
+      "provider": "pam",
+      "url": "https://map.audio/developers",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "mfx",
+      "product": "MAP Audio MFX",
+      "family": "fx",
+      "provider": "mfx",
+      "url": "https://map.audio/developers",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "space-dust",
+      "product": "Space Dust Synthesizer",
+      "family": "synth",
+      "provider": "space-dust",
+      "url": "https://github.com/jwang47/Space_Dust_Synthesizer_MCP",
+      "aliases": {
+        "params": "list_parameters",
+        "presets": "list_presets",
+        "inspect": "read_preset",
+        "current": "read_current_sound"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "valis",
+      "product": "Valis virtual analog editor",
+      "family": "synth",
+      "provider": "valis",
+      "url": "https://github.com/danja/valis",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "band-drums",
+      "product": "Drummer • EZdrummer 3 or GM",
+      "family": "midi",
+      "provider": "band-drums",
+      "url": "https://github.com/erodriguez-studio/music-production-mcp",
+      "aliases": {
+        "map": "drums_map"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "band-bass",
+      "product": "Bassist • EZbass and bass instrument ranges",
+      "family": "midi",
+      "provider": "band-bass",
+      "url": "https://github.com/erodriguez-studio/music-production-mcp",
+      "aliases": {
+        "map": "bass_map"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "band-keys",
+      "product": "Keyboardist • EZkeys and piano parts",
+      "family": "midi",
+      "provider": "band-keys",
+      "url": "https://github.com/erodriguez-studio/music-production-mcp",
+      "aliases": {
+        "map": "keys_map",
+        "perform": "keys_perform"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "band-guitar",
+      "product": "Guitarist • tunings and tab",
+      "family": "midi",
+      "provider": "band-guitar",
+      "url": "https://github.com/erodriguez-studio/music-production-mcp",
+      "aliases": {
+        "map": "guitar_map"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "band-vocals",
+      "product": "Vocalist • harmony and vocal melody parts",
+      "family": "midi",
+      "provider": "band-vocals",
+      "url": "https://github.com/erodriguez-studio/music-production-mcp",
+      "aliases": {
+        "map": "vocal_map"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "band-analyze",
+      "product": "Single-instrument audio to MIDI",
+      "family": "analysis",
+      "provider": "band-analyze",
+      "url": "https://github.com/erodriguez-studio/music-production-mcp",
+      "aliases": {
+        "measure": "audio_analyze"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "band-studio",
+      "product": "Music Production Toolkit • Studio Pro 8",
+      "family": "daw",
+      "provider": "band-studio",
+      "url": "https://github.com/erodriguez-studio/music-production-mcp",
+      "aliases": {
+        "notes": "fender_read_midi"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fm1-lab",
+      "product": "FM-1 Workbench hardware editor",
+      "family": "midi",
+      "provider": "fm1-lab",
+      "url": "https://github.com/thegiantsnail/fm1-workbench-public",
+      "aliases": {
+        "status": "fm1_status",
+        "inspect": "fm1_read_voice",
+        "preset": "fm1_read_preset"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "powerwave",
+      "product": "PowerWave macOS vocal chain and mixer",
+      "family": "host",
+      "provider": "powerwave",
+      "url": "https://github.com/kitze/powerwave",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "daw-agent",
+      "product": "DAW Agent MCP plugin shell for Logic Pro",
+      "family": "host",
+      "provider": "daw-agent",
+      "url": "https://github.com/Jest-Test-Team/DAW-Plugin-MCP",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "soundbed",
+      "product": "Soundbed ambient synthesis",
+      "family": "synth",
+      "provider": "soundbed",
+      "url": "https://github.com/shimco/soundbed",
+      "aliases": {
+        "presets": "list_presets",
+        "inspect": "get_preset",
+        "render": "render_soundbed"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "pluginbridge",
+      "product": "PluginBridge wrapper (check instance port)",
+      "family": "host",
+      "provider": "pluginbridge",
+      "url": "https://github.com/MadeByAdi/pluginbridge",
+      "aliases": {
+        "plugins": "list_plugins",
+        "instances": "list_instances",
+        "search": "search_param",
+        "params": "get_params",
+        "measure": "get_analysis"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "canwesynth",
+      "product": "CanWeSynth instrument files",
+      "family": "synth",
+      "provider": "canwesynth",
+      "url": "https://github.com/Zacxxx/canwesynth",
+      "aliases": {
+        "instruments": "instrument_list",
+        "inspect": "instrument_read",
+        "check": "instrument_validate"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "pedaleira",
+      "product": "Pedaleira guitar tones",
+      "family": "fx",
+      "provider": "pedaleira",
+      "url": "https://github.com/TheIcarusWings/pedaleira",
+      "aliases": {
+        "catalog": "tone_describe_capabilities",
+        "render": "tone_render"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "vocalsynth",
+      "product": "VocalSynth with DiffSinger and RVC",
+      "family": "vocal",
+      "provider": "vocalsynth",
+      "url": "https://github.com/edukmx/vocal-synth",
+      "aliases": {
+        "status": "vocalsynth_status",
+        "voices": "vocalsynth_list_voices"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "silverwave",
+      "product": "SilverWave live coding and patterns",
+      "family": "synth",
+      "provider": "silverwave",
+      "url": "https://github.com/jxoesneon/silverwave",
+      "aliases": {
+        "check": "validate_syntax",
+        "inspect": "query_pattern_arc"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "ghostwrite",
+      "product": "GhostWrite drum sequencer",
+      "family": "midi",
+      "provider": "ghostwrite",
+      "url": "https://github.com/DimosAndronoudis/GhostWrite",
+      "aliases": {
+        "song": "get_state",
+        "styles": "list_styles",
+        "grid": "grid_language"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "berry",
+      "product": "Berry vocal plugin companion",
+      "family": "vocal",
+      "provider": "berry",
+      "url": "https://github.com/ottiwroteit/berry-plugin",
+      "aliases": {
+        "song": "get_berry_session_state",
+        "library": "list_sonic_memories"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "meierduo",
+      "product": "Meierduo Tune (Windows VST3 capture or Cubase ARA)",
+      "family": "vocal",
+      "provider": "meierduo",
+      "url": "https://github.com/meierduo1/Meierduo-Tune",
+      "aliases": {
+        "instances": "list_instances",
+        "clips": "list_clips",
+        "notes": "read_notes",
+        "pitch": "read_f0",
+        "status": "clip_status"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "sso-kiwi-3p",
+      "product": "Smooth Synth Operator • Kiwi-3P hardware",
+      "family": "midi",
+      "provider": "sso-kiwi-3p",
+      "url": "https://github.com/Helge666/smooth-synth-operator",
+      "aliases": {
+        "inspect": "synth_info",
+        "presets": "list_presets",
+        "sound": "get_sound"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "sso-kiwisix",
+      "product": "Smooth Synth Operator • KiwiSix hardware",
+      "family": "midi",
+      "provider": "sso-kiwisix",
+      "url": "https://github.com/Helge666/smooth-synth-operator",
+      "aliases": {
+        "inspect": "synth_info",
+        "presets": "list_presets",
+        "sound": "get_sound"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "sso-hawk-800",
+      "product": "Smooth Synth Operator • Hawk-800 hardware",
+      "family": "midi",
+      "provider": "sso-hawk-800",
+      "url": "https://github.com/Helge666/smooth-synth-operator",
+      "aliases": {
+        "inspect": "synth_info",
+        "presets": "list_presets",
+        "sound": "get_sound"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "acid-circuit",
+      "product": "Acid Circuit standalone app only (requires MCP 2026-07-28)",
+      "family": "synth",
+      "provider": "acid-circuit",
+      "url": "https://github.com/Shuichi346/Techno-music-plugins",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "audiorouter",
+      "product": "AudioRouter for Windows • local client permissions",
+      "family": "tools",
+      "provider": "audiorouter",
+      "url": "https://github.com/MrDesjardins/audiorouter",
+      "aliases": {
+        "sessions": "list_sessions",
+        "devices": "list_devices"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "soon-link",
+      "product": "Soon Link Pro routing for Windows",
+      "family": "tools",
+      "provider": "soon-link",
+      "url": "https://github.com/akamstsu/Soon-Link-Pro",
+      "aliases": {
+        "routing": "get_routing_state"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "svix",
+      "product": "SVIXAGENT for Synthesizer V and Instrument X",
+      "family": "vocal",
+      "provider": "svix",
+      "url": "https://github.com/Akunda123/SVIXAGENT",
+      "aliases": {
+        "score": "sv_omr_image"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "vwa",
+      "product": "Better Vocaloid Workflow Assistant • score tools",
+      "family": "vocal",
+      "provider": "vwa",
+      "url": "https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant",
+      "aliases": {
+        "status": "get_diagnostics",
+        "projects": "list_projects",
+        "song": "get_project_summary"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "vcv-models",
+      "product": "VCV Rack MCP live models and patches",
+      "family": "synth",
+      "provider": "vcv-models",
+      "url": "https://github.com/ColonelKernel/vcv-rack-mcp",
+      "aliases": {
+        "instances": "list_rack_instances",
+        "status": "get_rack_status",
+        "catalog": "list_installed_models",
+        "inspect": "describe_patch"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "sv-sharp",
+      "product": "Synthesizer V Sharp • SVP files",
+      "family": "vocal",
+      "provider": "sv-sharp",
+      "url": "https://github.com/HertaTeam/Synthesizer-V-Sharp-MCP",
+      "aliases": {
+        "voices": "list_voices",
+        "song": "read_song",
+        "status": "app_status"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "cardinal-osc",
+      "product": "Cardinal modular via OSC",
+      "family": "synth",
+      "provider": "cardinal-osc",
+      "url": "https://github.com/akx/cardinal-mcp",
+      "aliases": {
+        "catalog": "get_available_modules",
+        "devices": "get_modules",
+        "inputs": "get_module_inputs",
+        "outputs": "get_module_outputs"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "juce-osc",
+      "product": "MCP Synth Controller for JUCE and OSC",
+      "family": "synth",
+      "provider": "juce-osc",
+      "url": "https://github.com/TYLERSFOSTER/MCPSynthController",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "surge-print",
+      "product": "Surge XT headless render and VST presets",
+      "family": "synth",
+      "provider": "surge-print",
+      "url": "https://github.com/redsquidleader/surge-xt-mcp",
+      "aliases": {
+        "params": "list_parameters",
+        "inspect": "get_parameter",
+        "info": "get_plugin_info",
+        "cc": "list_cc_names",
+        "render": "render_note",
+        "chord": "render_chord"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "sv-mac",
+      "product": "Synthesizer V Studio 2 Pro macOS Lua server",
+      "family": "vocal",
+      "provider": "sv-mac",
+      "url": "https://github.com/miyabisun/synthv-server",
+      "aliases": {
+        "status": "synthv_status",
+        "song": "synthv_get_project",
+        "tracks": "synthv_list_tracks",
+        "notes": "synthv_get_notes",
+        "params": "synthv_get_parameter"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "sv-copilot",
+      "product": "SVCopilot • local Lua execution, review scripts first",
+      "family": "vocal",
+      "provider": "sv-copilot",
+      "url": "https://github.com/Criogaid/SVCopilot",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "sv-lhai",
+      "product": "LHai Synthesizer V live Lua bridge",
+      "family": "vocal",
+      "provider": "sv-lhai",
+      "url": "https://github.com/ppzbr/lh-synthv-mcp",
+      "aliases": {
+        "status": "synthv_live_status",
+        "version": "synthv_live_version",
+        "song": "synthv_live_state"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "sv-akd",
+      "product": "AKDAgent for Synthesizer V",
+      "family": "vocal",
+      "provider": "sv-akd",
+      "url": "https://github.com/littleclock2/AKDAgent-Plugin",
+      "aliases": {
+        "status": "akdagent_status",
+        "skill": "akdagent_read_workflow",
+        "reference": "akdagent_read_reference"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "sv-assistant",
+      "product": "Synthesizer V 2 Pro tuning assistant",
+      "family": "vocal",
+      "provider": "sv-assistant",
+      "url": "https://github.com/blockshy/synthv-assistant",
+      "aliases": {
+        "status": "status",
+        "song": "get_project",
+        "focus": "get_selection",
+        "params": "get_parameter_catalog"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "bespoke",
+      "product": "Bespoke Synth patch and plugin inspection",
+      "family": "synth",
+      "provider": "bespoke",
+      "url": "https://github.com/adamribaudo/bespoke-mcp",
+      "aliases": {
+        "status": "ping",
+        "inspect": "dump_patch",
+        "devices": "list_modules",
+        "plugins": "list_plugins",
+        "params": "get_plugin_parameters"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "postfader",
+      "product": "FL Studio PostFader • configure its MIDI endpoint",
+      "family": "daw",
+      "provider": "postfader",
+      "url": "https://github.com/synopsys0/postfader-fl-studio-mcp",
+      "aliases": {
+        "status": "session_get_capabilities",
+        "song": "project_get_summary",
+        "tracks": "mixer_list_tracks",
+        "plugins": "plugin_list_loaded",
+        "params": "plugin_list_parameters",
+        "notes": "piano_roll_read_notes"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "logician",
+      "product": "Logician for Logic Pro • health check creates MIDI ports",
+      "family": "daw",
+      "provider": "logician",
+      "url": "https://github.com/BanneBanning/logician-mcp",
+      "aliases": {},
+      "level": "discovery"
+    },
+    {
+      "id": "reaper-twelve",
+      "product": "TwelveTake REAPER • groups and stem rendering",
+      "family": "daw",
+      "provider": "reaper-twelve",
+      "url": "https://github.com/TwelveTake-Studios/reaper-mcp",
+      "aliases": {
+        "song": "get_project_summary",
+        "tracks": "get_all_tracks",
+        "params": "get_fx_params",
+        "presets": "get_fx_presets",
+        "meter": "get_track_peak",
+        "render": "render_stems"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "unidaw",
+      "product": "UniDAW Linux VST3 and LV2",
+      "family": "daw",
+      "provider": "unidaw",
+      "url": "https://github.com/unihad/unidaw",
+      "aliases": {
+        "catalog": "unidaw_ops"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "soniq",
+      "product": "Soniq Max for Live VST wrapper",
+      "family": "host",
+      "provider": "soniq",
+      "url": "https://github.com/enkerewpo/soniq",
+      "aliases": {
+        "inspect": "read_vst_schema",
+        "params": "read_vst_params"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "live-jt",
+      "product": "Ableton Live project and workflow checks",
+      "family": "daw",
+      "provider": "live-jt",
+      "url": "https://github.com/jterratsdev/ableton-live-mcp",
+      "aliases": {
+        "status": "ableton_get_status",
+        "song": "ableton_get_project",
+        "risk": "ableton_list_risk_policy",
+        "plans": "ableton_list_workflow_plans"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "reaper-ab",
+      "product": "REAPER offline projects and live mixing",
+      "family": "daw",
+      "provider": "reaper-ab",
+      "url": "https://github.com/SarutobiSasuke8/reaper-mcp",
+      "aliases": {
+        "catalog": "reaper_describe",
+        "inspect": "reaper_get",
+        "measure": "reaper_analyze"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "cubase-tw",
+      "product": "Trackwright MIDI Remote for Cubase 15+",
+      "family": "daw",
+      "provider": "cubase-tw",
+      "url": "https://github.com/impalah/trackwright",
+      "aliases": {
+        "status": "cubase_status",
+        "song": "cubase_get_project",
+        "tracks": "cubase_list_tracks",
+        "focus": "cubase_get_selected_channel",
+        "plugins": "cubase_list_available_plugins",
+        "params": "cubase_list_parameters"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "live-worm",
+      "product": "Gabriel Worm Ableton MCP Server for Windows",
+      "family": "daw",
+      "provider": "live-worm",
+      "url": "https://github.com/ntworm/ableton-mcp-server",
+      "aliases": {
+        "song": "get_session_overview",
+        "tracks": "get_track_list",
+        "devices": "get_device_list",
+        "params": "list_device_params",
+        "notes": "get_clip_notes"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "air",
+      "product": "Planetary air VST3 • Windows companion",
+      "family": "synth",
+      "provider": "air",
+      "url": "https://air.planetary.music/manual",
+      "aliases": {
+        "instances": "list_instances"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "rackwright",
+      "product": "Rackwright offline VST3 effects (paid, Windows)",
+      "family": "host",
+      "provider": "rackwright",
+      "url": "https://tavlas.xyz/rackwright",
+      "aliases": {
+        "status": "rack_status",
+        "plugins": "find_plugins",
+        "params": "plugin_controls",
+        "measure": "measure_audio",
+        "compare": "compare_audio",
+        "render": "process_audio"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "fl-tw",
+      "product": "Trackwright FLP inspector (paid, Windows)",
+      "family": "daw",
+      "provider": "fl-tw",
+      "url": "https://tavlas.xyz/trackwright",
+      "aliases": {
+        "status": "flp_status",
+        "song": "read_project",
+        "mixer": "read_mixer",
+        "arrangement": "read_arrangement",
+        "notes": "read_notes"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "pw-serum-1",
+      "product": "Presetwright Serum 1 (paid, Windows)",
+      "family": "synth",
+      "provider": "pw-serum-1",
+      "url": "https://tavlas.xyz/serum-1",
+      "aliases": {
+        "status": "serum_status",
+        "params": "list_parameters",
+        "inspect": "read_preset",
+        "search": "search_presets",
+        "tables": "list_wavetables",
+        "render": "preview_preset"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "pw-serum-2",
+      "product": "Presetwright Serum 2 (paid, Windows)",
+      "family": "synth",
+      "provider": "pw-serum-2",
+      "url": "https://tavlas.xyz/",
+      "aliases": {
+        "status": "serum_status",
+        "params": "list_parameters",
+        "inspect": "read_preset",
+        "search": "search_presets",
+        "tables": "list_wavetables",
+        "render": "preview_preset"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "pw-vital",
+      "product": "Presetwright Vital (paid, Windows)",
+      "family": "synth",
+      "provider": "pw-vital",
+      "url": "https://tavlas.xyz/vital",
+      "aliases": {
+        "status": "vital_status",
+        "params": "list_controls",
+        "inspect": "read_preset",
+        "search": "search_library",
+        "compare": "compare_presets",
+        "render": "preview_preset"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "groovewright",
+      "product": "Groovewright for Serum and Vital (paid, Windows)",
+      "family": "midi",
+      "provider": "groovewright",
+      "url": "https://tavlas.xyz/groovewright",
+      "aliases": {
+        "status": "midi_status",
+        "notes": "read_midi",
+        "song": "show_song",
+        "search": "find_sounds"
+      },
+      "level": "mapped"
+    },
+    {
+      "id": "midiflow",
+      "product": "midiflow pro • MIDI to VST3 and AU on Mac",
+      "family": "host",
+      "provider": "midiflow",
+      "url": "https://www.midiflow.pro/",
+      "aliases": {},
+      "level": "discovery"
+    }
+  ]
+}

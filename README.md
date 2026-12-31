@@ -5,9 +5,12 @@ Connect VST3 instruments, effects, macOS Audio Units and independent music MCPs
 through community modules. A listening AI can change several tracks together, compare
 complete stereo mixes and zoom into a specific beat without rendering again.
 
-[中文](README.zh-CN.md) · [Hear this sketch](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/sketch.mp3) · [Arrange a song](docs/arrange.md) · [VST compatibility](docs/compatibility.md) · [Module directory](docs/catalog.md) · [Contribute a plugin](CONTRIBUTING.md)
+[中文](README.zh-CN.md) · [Which VSTs and DAWs work?](docs/support.md) · [36 genre studies](docs/styles.md) · [Listen to three mixes](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/relay-mixes.mp3) · [Contribute a plugin](CONTRIBUTING.md)
 
-![Three-track arrangement with the audible first four bars highlighted](docs/timeline.png)
+**[Hear Relay Bloom](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/relay-bloom.mp3)** · An original 144-bar study with garage drums, a drum and bass break, Hi-Tech bass and a Hyperflip response.
+[Open the plan](examples/relay-bloom.json) · [MIDI](docs/relay-bloom.mid) · [DAWproject](docs/relay-bloom.dawproject) · [What to listen for](docs/layers.md)
+
+![Bars 25–28 from a 28-track electronic arrangement with two stereo returns](docs/relay-bloom.png)
 
 **Try it** with [uv](https://docs.astral.sh/uv/), no plugin or DAW required.
 
@@ -24,10 +27,38 @@ by eight bars, replace just the bass at bar 9, then play that passage.
 
 **Connect your studio** · [Ableton Live](docs/ableton.md) · [FL Studio](docs/fl-studio.md) · [Cubase](docs/cubase.md) · [Other DAWs](docs/daws.md) · [Helper MCPs](docs/modules.md)
 
-The catalog has 76 integration profiles. Each gives upstream instructions, a local
-connection template and, where documented, capability aliases. Five external MCP
-servers were probed locally. The others are starting points for community testing.
-A profile is not an installation or a live compatibility guarantee.
+## Which integrations are available?
+
+| What you need | Start here |
+|---|---|
+| Verified audio from installed plugins | [7 VST3 builds plus OTT AU on one Mac, with 5 other probes that need work](docs/compatibility.md) |
+| A DAW, plugin host, synth or specialist helper | [173 optional profiles](docs/support.md) across 167 backend IDs. 152 have named mappings and 21 provide discovery templates |
+| A command or source reference | [479 tool mappings](docs/catalog.md) and [the upstream names we found](docs/research/tool-sources.tsv) |
+| Actual provider checks | [Seven external MCP processes probed](docs/modules.md), including two Ableton versions and one private helper. Tool listing, data reads and WAV renders are reported separately |
+| Projects to build on | [614 candidate identifiers](docs/research/README.md) and [83 open Ableton PRs reviewed by topic](docs/ableton-prs.md) |
+
+Open [docs/index.html](docs/index.html) in your local checkout for a searchable directory
+and an offline player with 38 original audio files. GitHub shows the source of this page.
+The [support table](docs/support.md) works directly on GitHub.
+
+Use `uv run vstudio support serum` to see plugin tests and MCP routes together.
+An installed VST may work through the generic host without a dedicated MCP. A community
+profile is a starting configuration. It does not install software or grant permissions.
+
+## Can I combine musical styles?
+
+[Listen to the original studies](docs/styles.md). Borrow the drums from UK garage,
+a Reese line from drum and bass and a few pitched edits from Hyperflip. Keep your project's
+tempo and choose where each phrase enters. [Layering guide](docs/layers.md)
+
+```sh
+uv run vstudio styles --query UKG
+uv run vstudio arrange --plan examples/relay-bloom.json
+```
+
+This prints four bars for listening while exporting the full editable score.
+[Try a shorter sketch](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/sketch.mp3)
+or [import a project](docs/arrange.md).
 
 ## One call, several mixes, many things to listen for
 
@@ -67,7 +98,7 @@ D uses 321 ms at 52%, E is the original lead, F uses 321 ms at 32%.
 Labels are shuffled again on every new run. The demo uses the built-in synth loop and delay.
 </details>
 
-To try the blind experiment with a fresh shuffle:
+Run these commands to try the blind experiment with a fresh shuffle.
 
 ```sh
 uv run vstudio play echo
@@ -93,7 +124,7 @@ path from the checkout. Keep the server running to reuse plugin instances.
 }
 ```
 
-Try asking: **“Play the echo profile over the backing, hide a repeat and tell me
+Try asking **“Play the echo profile over the backing, hide a repeat and tell me
 which delay leaves room for the next note. Let me choose before revealing.”**
 
 For listening, we recommend GPT-6.3 Astra or a newer model with audio and image input.
@@ -119,6 +150,8 @@ compressor, distortion or effect that deserves to be heard, **teach us to hear i
 
 - [Suggest a plugin or report a silent render](https://github.com/skitse/VSTudio-MCPs/issues/new?template=plugin.yml). No code required.
 - [Send one plugin card](CONTRIBUTING.md). A recipe describes knobs, values and a listening question.
+- [Request a new module](https://github.com/skitse/VSTudio-MCPs/issues/new?template=module.yml) or [suggest a study](https://github.com/skitse/VSTudio-MCPs/issues/new?template=study.yml).
+- [Contribute a genre skill](CONTRIBUTING.md#add-a-genre-study) with original notes and a listening question.
 - [Connect your own helper](docs/modules.md). Keep your preset editor, sequencer or patch browser independent.
 
 [Read the full roadmap (中文)](docs/ROADMAP.zh-CN.md) · [Share a DAW adapter](docs/daws.md)

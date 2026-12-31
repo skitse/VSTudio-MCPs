@@ -39,7 +39,7 @@ tool-call wall time, excluding model inference. Startup and machine load can dom
 For context size, count instructions plus compact JSON tool definitions (exclude nulls)
 with o200k_base. In one local setup muser, hph, Serum MCP, DAW Tools and Ableton MCP exposed
 140 tools in total (~100,727 tokens if eagerly included). The six VSTudio tools took about
-2.1k tokens. This compares serialized definitions, not billing. A client with its own
+2,310 tokens with revision paging and song-bar addressing enabled. This compares serialized definitions, not billing. A client with its own
 tool search may already defer definitions. Results and audio still have a cost.
 
 ## Related work we learned from

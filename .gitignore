@@ -11,6 +11,9 @@ build/
 .env
 *.wav
 *.mp3
+!docs/audio/*.mp3
+!docs/relay-bloom.mp3
+!docs/relay-mixes.mp3
 *.vstpreset
 *.SerumPreset
 *.fxp
@@ -18,3 +21,5 @@ build/
 *.bin
 *.state
 local.toml
+.playwright-cli/
+output/playwright/

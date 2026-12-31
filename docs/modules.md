@@ -49,7 +49,9 @@ omit compare, then use the render step's sources.
 | [headless-plugin-host](https://github.com/cyrillsemenov/headless-plugin-host) v0.2.0 | Rendered OTT through hph_render, 48 kHz WAV |
 | [Serum MCP fork](https://github.com/skitse/serum-mcp) | Tool discovery and factory preset search |
 | [Ableton MCP](https://github.com/ahujasid/ableton-mcp) | Server reported tools. Live's Remote Script was offline |
-| Local DAW Tools | Tool discovery. This private helper is optional |
+| [Ableton PR 212 stack](upstream.md) | 119 tools, all 21 selected read tools listed. Detail clip tests used simulated Live objects |
+| [Vital MCP plus PRs 2 and 3](upstream.md) | Eight tools, three selected. Detected a changed LFO in two generated presets. No Vital audio test |
+| Local DAW Tools | Tool discovery. This private helper is optional and has no catalog ID |
 
 Additional launch templates cover [Sidechain](https://github.com/blackwell-systems/mcp-vst-sidechain),
 [Simply Nexus](https://github.com/simply-audio/nexus), [Carla](https://github.com/agrathwohl/carla-mcp-server),
@@ -57,6 +59,33 @@ Additional launch templates cover [Sidechain](https://github.com/blackwell-syste
 [PlugShell](https://github.com/enkerewpo/plugshell) and [PlugProbe](https://github.com/lucianodato/plugprobe).
 These are protocol examples. Their actual binaries were not tested here. We welcome
 verified configurations. No external provider is bundled or downloaded on first use.
+
+## A single connection can serve multiple VST modules
+
+The [BetterFL extensions](https://github.com/BetterInc/mcp-bridge-serum2) illustrate
+the design. Generate `vstudio config fl-serum` and `vstudio config fl-fabfilter`. Both refer
+to **one** `[modules.betterfl]` table. Configure its local command once, then choose the
+permitted operations on that shared table. This is a setup example. Check the installed
+extensions and current tool names in your own FL Studio environment.
+
+```toml
+active_daw = "betterfl"
+
+[modules.betterfl]
+command = "/path/to/your/local/bridge"
+allow = ["fl_extensions","fl_serum_params","fl_fabfilter_params"]
+```
+
+Use `module(name="daw",calls=[{"tool":"@extensions"}])` to check the bridge's extensions.
+Use `module(name="fl-serum",describe="@params")` for Serum or
+`module(name="fl-fabfilter",describe="@params")` for the FabFilter schema.
+VSTudio resolves the aliases against the specific profile, checks the backend allowlist and
+orders both requests on the same DAW. Omnisphere 2, Playbox, Newtone and Toxic Biohazard
+have separate profiles as well. Grant their tools individually if present.
+
+For an independent [Vital MCP](https://github.com/mard4/vital-mcp), use a different
+provider. Import only the WAVs it returns or places under the per-call output folder.
+The [support matrix](support.md) separates source references and actual runtime results.
 
 ## Trust boundary
 

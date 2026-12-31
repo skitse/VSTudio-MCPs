@@ -23,7 +23,7 @@ def isolated(tmp_path, monkeypatch):
 
 def test_every_module_has_a_unique_opt_in_recipe():
     for name, profile in registry.registry().items():
-        cfg = tomllib.loads(registry.template(name))["modules"][name]
+        cfg = tomllib.loads(registry.template(name))["modules"][profile["provider"]]
         assert cfg["allow"] == []
         for alias, tool in profile["bindings"].items():
             assert registry.resolve(name, "@" + alias) == tool

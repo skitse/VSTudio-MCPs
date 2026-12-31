@@ -20,6 +20,9 @@ def main():
     cmd.add_parser("probe").add_argument("module")
     cmd.add_parser("schema")
     cmd.add_parser("catalog").add_argument("query", nargs="?", default="")
+    cmd.add_parser(
+        "support", help="Find matching plugin checks and provider evidence"
+    ).add_argument("query", nargs="?", default="")
     cmd.add_parser("config").add_argument("module")
     listing = cmd.add_parser(
         "plugins", help="Search published plugin checks without loading any plugin"
@@ -27,6 +30,12 @@ def main():
     listing.add_argument("query", nargs="?", default="")
     listing.add_argument("--table", choices=("en", "zh"))
     cmd.add_parser("verify", help="Locally render a trusted card twice").add_argument("profile")
+    music = cmd.add_parser("styles", help="List musical studies or open one style guide")
+    music.add_argument("style", nargs="?", default="*")
+    music.add_argument("--query", default="", help="Filter by name, tag or musical role")
+    cmd.add_parser(
+        "stage-ableton", help="Prepare a separate selection script, never install"
+    ).add_argument("checkout", type=Path)
     cmd.add_parser("directory")
     cmd.add_parser("arrange").add_argument("--plan", type=Path)
     cmd.add_parser("batch").add_argument("plan", type=Path)
@@ -35,7 +44,11 @@ def main():
         from . import profiles
     if a.op in {"verify", "plugins"}:
         from . import compatibility
-    if a.op == "batch":
+    if a.op == "stage-ableton":
+        from .ableton import stage
+
+        item = stage(a.checkout)
+    elif a.op == "batch":
         from . import mixes
 
         spec = mixes.Batch.model_validate(json.loads(a.plan.read_text()) | {"inline": False})
@@ -51,8 +64,16 @@ def main():
 
         args = json.loads(a.plan.read_text()) if a.plan else {}
         item = arrange(**(args | {"inline": False}))[0]
+    elif a.op == "styles":
+        from . import styles
+
+        item = styles.describe(a.style, a.query, limit=None)
     elif a.op == "catalog":
         item = registry.routes(a.query)
+    elif a.op == "support":
+        from . import support
+
+        item = support.report(a.query)
     elif a.op == "directory":
         return print(registry.guide())
     elif a.op == "config":

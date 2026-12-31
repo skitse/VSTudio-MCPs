@@ -1,0 +1,501 @@
+profile	capability	tool	file_blob_sha	reference
+ableton	song	get_session_info	ca82d669ad7a4569e738d84a9b49b2a44ae4fe53	https://github.com/ahujasid/ableton-mcp/blob/main/MCP_Server/server.py#L428
+ableton	tracks	get_track_info	ca82d669ad7a4569e738d84a9b49b2a44ae4fe53	https://github.com/ahujasid/ableton-mcp/blob/main/MCP_Server/server.py#L468
+ableton	notes	get_clip_notes	ca82d669ad7a4569e738d84a9b49b2a44ae4fe53	https://github.com/ahujasid/ableton-mcp/blob/main/MCP_Server/server.py#L497
+ableton	params	get_device_parameters	ca82d669ad7a4569e738d84a9b49b2a44ae4fe53	https://github.com/ahujasid/ableton-mcp/blob/main/MCP_Server/server.py#L544
+ableton	arrangement	get_arrangement_clips	ca82d669ad7a4569e738d84a9b49b2a44ae4fe53	https://github.com/ahujasid/ableton-mcp/blob/main/MCP_Server/server.py#L1313
+ableton	version	get_remote_script_info	ca82d669ad7a4569e738d84a9b49b2a44ae4fe53	https://github.com/ahujasid/ableton-mcp/blob/main/MCP_Server/server.py#L446
+ableton-plus	song	get_session_info	ca82d669ad7a4569e738d84a9b49b2a44ae4fe53	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/server.py#L428
+ableton-plus	status	get_remote_script_info	ca82d669ad7a4569e738d84a9b49b2a44ae4fe53	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/server.py#L446
+ableton-plus	tracks	get_tracks_overview	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L14
+ableton-plus	focus	get_view	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L70
+ableton-plus	clip	get_clip_info	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L56
+ableton-plus	notes	get_notes	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L17
+ableton-plus	params	get_device_parameters	ca82d669ad7a4569e738d84a9b49b2a44ae4fe53	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/server.py#L544
+ableton-plus	envelope	get_clip_envelope	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L66
+ableton-plus	warp	get_warp_markers	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L64
+ableton-plus	sidechain	get_device_routing	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L44
+ableton-plus	devices	get_device_chain	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L19
+ableton-plus	automation	get_automation_overrides	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L35
+ableton-plus	mixer	get_mixer_state	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L29
+ableton-plus	meters	get_track_meters	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L34
+ableton-plus	path	get_signal_path	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L69
+ableton-plus	undo_state	get_undo_state	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L31
+ableton-plus	grooves	get_grooves	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L82
+ableton-plus	takes	get_take_lanes	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L79
+ableton-plus	rack	get_rack	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L21
+ableton-plus	settings	get_transport	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L10
+ableton-plus	scenes	get_scenes	eb885c7ed61a7d70ab2e295f4fecf080966d7bba	https://github.com/glassdimly/ableton-mcp/blob/ad0473766e607a7586e8333ff55439972e29613c/MCP_Server/integration_tools.py#L53
+live-ear	song	session	59993d4ed7b72641dfb4a431c071213790fe9f71	https://github.com/buntec/live-mcp/blob/main/README.md#L55
+live-ear	notes	read_clip	59993d4ed7b72641dfb4a431c071213790fe9f71	https://github.com/buntec/live-mcp/blob/main/README.md#L57
+live-ear	params	device_parameters	59993d4ed7b72641dfb4a431c071213790fe9f71	https://github.com/buntec/live-mcp/blob/main/README.md#L59
+live-ear	measure	analyze_file	59993d4ed7b72641dfb4a431c071213790fe9f71	https://github.com/buntec/live-mcp/blob/main/README.md#L62
+live-extension	tracks	track_get	25553fdadd1b426b4c3f46feecfc2392191ec932	https://github.com/ulm0/ableton-live-mcp/blob/main/README.md#L161
+live-extension	render	render_track_audio	25553fdadd1b426b4c3f46feecfc2392191ec932	https://github.com/ulm0/ableton-live-mcp/blob/main/README.md#L419
+live-vital	song	get_set_overview	32aa33da3ad817d855a20883b39a645c7d38d49e	https://github.com/ok2ju/ableton-mcp/blob/main/README.md#L64
+live-vital	notes	read_notes	32aa33da3ad817d855a20883b39a645c7d38d49e	https://github.com/ok2ju/ableton-mcp/blob/main/README.md#L73
+live-vital	params	read_device	32aa33da3ad817d855a20883b39a645c7d38d49e	https://github.com/ok2ju/ableton-mcp/blob/main/README.md#L83
+live-vital	samples	list_samples	32aa33da3ad817d855a20883b39a645c7d38d49e	https://github.com/ok2ju/ableton-mcp/blob/main/README.md#L85
+live-extended	tracks	get_track_info	fae6245463705a7f87da33916f58a1c4d6d3fcdc	https://github.com/staminna/ableton-mcp-extended/blob/main/README.md#L114
+live-extended	mixer	get_mixer	fae6245463705a7f87da33916f58a1c4d6d3fcdc	https://github.com/staminna/ableton-mcp-extended/blob/main/README.md#L117
+live-extended	version	get_remote_script_info	fae6245463705a7f87da33916f58a1c4d6d3fcdc	https://github.com/staminna/ableton-mcp-extended/blob/main/README.md#L239
+fl	song	fl_status	58afa1fa71de6f2f6b57514d3dbe739f51b99227	https://github.com/DylanCop/fl-studio-mcp/blob/main/docs/TOOLS.md#L215
+fl	tracks	fl_playlist_tracks	58afa1fa71de6f2f6b57514d3dbe739f51b99227	https://github.com/DylanCop/fl-studio-mcp/blob/main/docs/TOOLS.md#L97
+fl	mixer	fl_mixer_overview	58afa1fa71de6f2f6b57514d3dbe739f51b99227	https://github.com/DylanCop/fl-studio-mcp/blob/main/docs/TOOLS.md#L25
+fl	plugins	fl_plugins_overview	58afa1fa71de6f2f6b57514d3dbe739f51b99227	https://github.com/DylanCop/fl-studio-mcp/blob/main/docs/TOOLS.md#L159
+fl	params	fl_plugin_params	58afa1fa71de6f2f6b57514d3dbe739f51b99227	https://github.com/DylanCop/fl-studio-mcp/blob/main/docs/TOOLS.md#L116
+fl	notes	fl_read_piano_roll	58afa1fa71de6f2f6b57514d3dbe739f51b99227	https://github.com/DylanCop/fl-studio-mcp/blob/main/docs/TOOLS.md#L169
+fl	channels	fl_channels_overview	58afa1fa71de6f2f6b57514d3dbe739f51b99227	https://github.com/DylanCop/fl-studio-mcp/blob/main/docs/TOOLS.md#L21
+fl	patterns	fl_patterns_overview	58afa1fa71de6f2f6b57514d3dbe739f51b99227	https://github.com/DylanCop/fl-studio-mcp/blob/main/docs/TOOLS.md#L70
+fl-files	offline	offline_execute	fb752c4e1f76d501c91a89e9a58dc987d7f4258e	https://github.com/dawhubapp/flstudio-mcp/blob/main/README.md#L22
+fl-files	live	live_execute	fb752c4e1f76d501c91a89e9a58dc987d7f4258e	https://github.com/dawhubapp/flstudio-mcp/blob/main/README.md#L21
+cubase	song	project_overview	d00cbe5bdc3444cf014b662b8827bf601eea142e	https://github.com/johannhartmann/cubase-mcp/blob/main/docs/tools.md#L29
+cubase	tracks	find_tracks	d00cbe5bdc3444cf014b662b8827bf601eea142e	https://github.com/johannhartmann/cubase-mcp/blob/main/docs/tools.md#L54
+cubase	notes	get_notes	d00cbe5bdc3444cf014b662b8827bf601eea142e	https://github.com/johannhartmann/cubase-mcp/blob/main/docs/tools.md#L30
+cubase	params	get_plugin_params	d00cbe5bdc3444cf014b662b8827bf601eea142e	https://github.com/johannhartmann/cubase-mcp/blob/main/docs/tools.md#L83
+cubase	chords	get_chords_and_keys	d00cbe5bdc3444cf014b662b8827bf601eea142e	https://github.com/johannhartmann/cubase-mcp/blob/main/docs/tools.md#L31
+cubase	devices	get_inserts	d00cbe5bdc3444cf014b662b8827bf601eea142e	https://github.com/johannhartmann/cubase-mcp/blob/main/docs/tools.md#L75
+cubase	plugins	list_plugins	d00cbe5bdc3444cf014b662b8827bf601eea142e	https://github.com/johannhartmann/cubase-mcp/blob/main/docs/tools.md#L74
+cubase-mcu	song	get_daw_state	8bf5bb0671ecd377d3b89b3a5e1777c1bfd2606f	https://github.com/yokadeeds-dev/yoka-cubase-mcp/blob/main/README.md#L72
+cubase-mcu	tracks	list_tracks	8bf5bb0671ecd377d3b89b3a5e1777c1bfd2606f	https://github.com/yokadeeds-dev/yoka-cubase-mcp/blob/main/README.md#L72
+cubase-mcu	plugins	get_active_plugin	8bf5bb0671ecd377d3b89b3a5e1777c1bfd2606f	https://github.com/yokadeeds-dev/yoka-cubase-mcp/blob/main/README.md#L72
+logic	presets	list_alchemy_presets	38fba02cb5c45d9bc0554890210e20e9eb908f19	https://github.com/ion-cascade/conductor/blob/main/README.md#L38
+logic-pro	tracks	logic_tracks	3178cf5675dbc2079695a3cb7ea624e570ec24f0	https://github.com/koltyj/logic-pro-mcp/blob/main/README.md#L94
+reaper	song	get_project_snapshot	79a8a926e182b3a47e774a38846a015645909c3f	https://github.com/shiehn/total-reaper-mcp/blob/main/README.md#L95
+reaper	notes	midi_read_notes	79a8a926e182b3a47e774a38846a015645909c3f	https://github.com/shiehn/total-reaper-mcp/blob/main/README.md#L97
+reaper	plugins	list_installed_fx	79a8a926e182b3a47e774a38846a015645909c3f	https://github.com/shiehn/total-reaper-mcp/blob/main/README.md#L100
+reaper	devices	inspect_track_fx	79a8a926e182b3a47e774a38846a015645909c3f	https://github.com/shiehn/total-reaper-mcp/blob/main/README.md#L102
+reaper-fx	status	reaper_ping	241dbd2af372ec31f637e4f433553423393575d7	https://github.com/T-Rzeznik/reaper-mcp/blob/main/README.md#L75
+reaper-fx	plugins	reaper_list_installed_fx	241dbd2af372ec31f637e4f433553423393575d7	https://github.com/T-Rzeznik/reaper-mcp/blob/main/README.md#L81
+reaper-mix	catalog	list_tool_categories	b646ec2b03cb42f3371d7e5908160c4a9d28d67b	https://github.com/mthines/reaper-mcp/blob/main/README.md#L585
+bitwig	song	bitwig_snapshot	46a303bbb1f926c6706218e68a93b6c99a0e018d	https://github.com/LogicCuteGuy/bitwig-mcp/blob/main/README.md#L172
+bitwig	catalog	bitwig_describe	46a303bbb1f926c6706218e68a93b6c99a0e018d	https://github.com/LogicCuteGuy/bitwig-mcp/blob/main/README.md#L172
+pro-tools	song	get_session_info	5a301e6b094bead4b1a2d619bd8bbb405d513aeb	https://github.com/BlueElevatorProductions/protools-mcp/blob/main/README.md#L33
+pro-tools	tracks	get_track_list	5a301e6b094bead4b1a2d619bd8bbb405d513aeb	https://github.com/BlueElevatorProductions/protools-mcp/blob/main/README.md#L33
+pro-tools	markers	get_markers	5a301e6b094bead4b1a2d619bd8bbb405d513aeb	https://github.com/BlueElevatorProductions/protools-mcp/blob/main/README.md#L33
+pro-tools	clips	get_clips_in_range	5a301e6b094bead4b1a2d619bd8bbb405d513aeb	https://github.com/BlueElevatorProductions/protools-mcp/blob/main/README.md#L34
+studio-one	status	live_status	412d2bb16043ca4f60bd43bdb3c0b00a9b473af0	https://github.com/NeanderthalMan/studio-one-mcp/blob/main/README.md#L49
+studio-one	projects	song_list	412d2bb16043ca4f60bd43bdb3c0b00a9b473af0	https://github.com/NeanderthalMan/studio-one-mcp/blob/main/README.md#L20
+studio-one	song	song_read	412d2bb16043ca4f60bd43bdb3c0b00a9b473af0	https://github.com/NeanderthalMan/studio-one-mcp/blob/main/README.md#L21
+fender	song	host_status	a41ce019a1a8b7401710050652dd73e6671a007b	https://github.com/dev-universe/fender-studio-pro-mcp/blob/main/README.md#L79
+fender	tracks	tracks_list	a41ce019a1a8b7401710050652dd73e6671a007b	https://github.com/dev-universe/fender-studio-pro-mcp/blob/main/README.md#L92
+fender	catalog	operations_list	a41ce019a1a8b7401710050652dd73e6671a007b	https://github.com/dev-universe/fender-studio-pro-mcp/blob/main/README.md#L88
+garageband	projects	list_documents	324ef075e02390edbd158bea4a9d2202e9a9a1d7	https://github.com/garageband-mcp/garageband-mcp/blob/main/README.md#L676
+garageband	inspect	inspect_file	324ef075e02390edbd158bea4a9d2202e9a9a1d7	https://github.com/garageband-mcp/garageband-mcp/blob/main/README.md#L372
+cakewalk	projects	next_list_projects	a043e0c2d2de000287f29448721b192749f962c2	https://github.com/x7-u/cakewalk-next-mcp/blob/main/README.md#L100
+cakewalk	song	next_read_project	a043e0c2d2de000287f29448721b192749f962c2	https://github.com/x7-u/cakewalk-next-mcp/blob/main/README.md#L101
+cakewalk	ports	next_list_midi_ports	a043e0c2d2de000287f29448721b192749f962c2	https://github.com/x7-u/cakewalk-next-mcp/blob/main/README.md#L94
+renoise	write	set_note	71a9e0a57bbdbd3438e27bf9f4c83270b36fc9e4	https://github.com/zakhap/renoise-mcp/blob/main/README.md#L62
+renoise	tempo	set_bpm	71a9e0a57bbdbd3438e27bf9f4c83270b36fc9e4	https://github.com/zakhap/renoise-mcp/blob/main/README.md#L56
+ardour			1330f2d1586d48a7f77bbf67b90c08e8925ea242	https://github.com/raibid-entertainment/ardour-mcp/blob/main/README.md
+lmms	song	get_project	9d1cb2540ba91951fea3ad83b47d095595db91a9	https://github.com/ZipseLu/lmms-mcp/blob/master/README.md#L137
+lmms	tracks	get_track	9d1cb2540ba91951fea3ad83b47d095595db91a9	https://github.com/ZipseLu/lmms-mcp/blob/master/README.md#L138
+lmms	notes	get_notes	9d1cb2540ba91951fea3ad83b47d095595db91a9	https://github.com/ZipseLu/lmms-mcp/blob/master/README.md#L140
+lmms	plugins	plugin_inventory_status	9d1cb2540ba91951fea3ad83b47d095595db91a9	https://github.com/ZipseLu/lmms-mcp/blob/master/README.md#L84
+lmms	presets	list_presets	9d1cb2540ba91951fea3ad83b47d095595db91a9	https://github.com/ZipseLu/lmms-mcp/blob/master/README.md#L145
+audacity	presets	list_effect_presets	f6309b54aed31d92d76be107f208787575aa0337	https://github.com/xDarkzx/Audacity4-MCP/blob/main/README.md#L285
+resolve	status	get_resolve_status	9a6491d8cfe4cd225443ab0d408e65cbd9479378	https://github.com/au-yong/davinci-resolve-mcp/blob/main/README.md#L293
+resolve	projects	list_projects	9a6491d8cfe4cd225443ab0d408e65cbd9479378	https://github.com/au-yong/davinci-resolve-mcp/blob/main/README.md#L294
+resolve	tracks	get_track_items	9a6491d8cfe4cd225443ab0d408e65cbd9479378	https://github.com/au-yong/davinci-resolve-mcp/blob/main/README.md#L320
+resolve	timeline	get_timeline_info	9a6491d8cfe4cd225443ab0d408e65cbd9479378	https://github.com/au-yong/davinci-resolve-mcp/blob/main/README.md#L319
+bandlab	mixer	bandlab_get_mix	b320d9d4fca37a7dad6401bca94c4d6ccadd4231	https://github.com/BerkantACUN/bandlab-mcp/blob/main/README.md#L159
+tsov	song	project_context	ad8f1cea19cf9442d42fd060cc81d610270d97b5	https://github.com/luolianst/tsov/blob/main/README.md#L144
+droplets	song	get_project_state	50845d09a9cb1de336a463e866bd86c86edee273	https://github.com/simply-audio/droplets/blob/main/README.md#L184
+droplets	transport	get_transport	50845d09a9cb1de336a463e866bd86c86edee273	https://github.com/simply-audio/droplets/blob/main/README.md#L183
+droplets	instruments	list_instances	50845d09a9cb1de336a463e866bd86c86edee273	https://github.com/simply-audio/droplets/blob/main/README.md#L189
+muser	render	audition	9e853b709ea07e0b7b2f233f8b08b814ebec8d69	https://github.com/muser-audio/muser/blob/main/crates/muser-mcp/src/main.rs#L1369
+muser	instruments	list_instruments	9e853b709ea07e0b7b2f233f8b08b814ebec8d69	https://github.com/muser-audio/muser/blob/main/crates/muser-mcp/src/main.rs#L1158
+muser	effects	list_effects	9e853b709ea07e0b7b2f233f8b08b814ebec8d69	https://github.com/muser-audio/muser/blob/main/crates/muser-mcp/src/main.rs#L1661
+muser	params	list_plugin_params	9e853b709ea07e0b7b2f233f8b08b814ebec8d69	https://github.com/muser-audio/muser/blob/main/crates/muser-mcp/src/main.rs#L1339
+muser	inspect	plugin_info	9e853b709ea07e0b7b2f233f8b08b814ebec8d69	https://github.com/muser-audio/muser/blob/main/crates/muser-mcp/src/main.rs#L1329
+hph	render	hph_render	236febf2fb3a1d328ad5ccf185bd08e879b19de0	https://github.com/cyrillsemenov/headless-plugin-host/blob/main/README.md#L198
+hph	inspect	hph_inspect	236febf2fb3a1d328ad5ccf185bd08e879b19de0	https://github.com/cyrillsemenov/headless-plugin-host/blob/main/README.md#L198
+hph	plugins	hph_list	236febf2fb3a1d328ad5ccf185bd08e879b19de0	https://github.com/cyrillsemenov/headless-plugin-host/blob/main/README.md#L198
+hph	sweep	hph_sweep	236febf2fb3a1d328ad5ccf185bd08e879b19de0	https://github.com/cyrillsemenov/headless-plugin-host/blob/main/README.md#L198
+nexus	render	render_audio	0998825aa0883f38ff7795bd9a297316ca5edd2f	https://github.com/simply-audio/nexus/blob/main/README.md#L97
+nexus	plugins	list_plugins	0998825aa0883f38ff7795bd9a297316ca5edd2f	https://github.com/simply-audio/nexus/blob/main/README.md#L94
+nexus	params	list_params	0998825aa0883f38ff7795bd9a297316ca5edd2f	https://github.com/simply-audio/nexus/blob/main/README.md#L96
+sidechain	measure	render_and_measure	2b6269d2af6b132077ae32288f1a4d74f3112a70	https://github.com/blackwell-systems/mcp-vst-sidechain/blob/main/README.md#L140
+sidechain	tune	tune_params	2b6269d2af6b132077ae32288f1a4d74f3112a70	https://github.com/blackwell-systems/mcp-vst-sidechain/blob/main/README.md#L142
+carla	plugins	list_plugins	710b3dc6a594ab9f7602c90dd1cd2da9016506f3	https://github.com/agrathwohl/carla-mcp-server/blob/master/README.md#L412
+carla	inspect	get_plugin_info	710b3dc6a594ab9f7602c90dd1cd2da9016506f3	https://github.com/agrathwohl/carla-mcp-server/blob/master/README.md#L413
+audioplugin	render	batch_render	58d51b57c58b23c288f3b8b66b3fad8efee4b150	https://github.com/Vybecode-LTD/AudioPlugInMCP/blob/main/README.md#L70
+audioplugin	plugins	scan_plugins	58d51b57c58b23c288f3b8b66b3fad8efee4b150	https://github.com/Vybecode-LTD/AudioPlugInMCP/blob/main/README.md#L59
+audioplugin	compare	compare_audio	58d51b57c58b23c288f3b8b66b3fad8efee4b150	https://github.com/Vybecode-LTD/AudioPlugInMCP/blob/main/README.md#L83
+vst3			4d928d2c74e5c2b04984f82f74587674b08d4801	https://github.com/joshuapointer/vst3-mcp/blob/master/README.md
+plugshell	inspect	state	4e7b47ec5d68a9c27f623961b4b87cb3255c3ee9	https://github.com/enkerewpo/plugshell/blob/main/README.md#L157
+plugshell	params	params	4e7b47ec5d68a9c27f623961b4b87cb3255c3ee9	https://github.com/enkerewpo/plugshell/blob/main/README.md#L158
+plugshell	render	render	4e7b47ec5d68a9c27f623961b4b87cb3255c3ee9	https://github.com/enkerewpo/plugshell/blob/main/README.md#L159
+plugprobe	inspect	inspect	a8a49da2462df438a2b3323afaa521b700e19ce4	https://github.com/lucianodato/plugprobe/blob/main/README.md#L41
+plugprobe	render	render	a8a49da2462df438a2b3323afaa521b700e19ce4	https://github.com/lucianodato/plugprobe/blob/main/README.md#L44
+vst-presets	params	vst_list_parameters	20519c4cea6564a377f803f4d6cedd7316b884bb	https://github.com/zapadiot/vstXpresets-mcp/blob/main/README.md#L13
+serum	render	audition	80f681b81de1cbe3d39fba4885779ec8b31536c9	https://github.com/skitse/serum-mcp/blob/main/docs/AUDITION.md#L3
+serum	search	find_reference_presets	3a712a985eb4abaa93339b868ebf2ce8b7194cd3	https://github.com/skitse/serum-mcp/blob/main/README.md#L299
+serum	inspect	describe_preset	3a712a985eb4abaa93339b868ebf2ce8b7194cd3	https://github.com/skitse/serum-mcp/blob/main/README.md#L302
+serum-core	search	find_reference_presets	3a315214aceba2d46ac5a068159bdb104706a327	https://github.com/Celian-mrc/serum-mcp/blob/main/README.md#L297
+serum-core	inspect	describe_preset	3a315214aceba2d46ac5a068159bdb104706a327	https://github.com/Celian-mrc/serum-mcp/blob/main/README.md#L300
+vital	render	render_preset	631bd3b2330efe9df68e5740634df48048428c16	https://github.com/mard4/vital-mcp/blob/main/README.md#L41
+vital	presets	list_presets	631bd3b2330efe9df68e5740634df48048428c16	https://github.com/mard4/vital-mcp/blob/main/README.md#L128
+vital	inspect	describe_preset	631bd3b2330efe9df68e5740634df48048428c16	https://github.com/mard4/vital-mcp/blob/main/README.md#L129
+vital	params	get_preset_parameters	631bd3b2330efe9df68e5740634df48048428c16	https://github.com/mard4/vital-mcp/blob/main/README.md#L130
+vital	compare	compare_presets	631bd3b2330efe9df68e5740634df48048428c16	https://github.com/mard4/vital-mcp/blob/main/README.md#L134
+surge	inspect	describe_patch	f68867ad93c643082f3fe05351cef1ee5adf6acc	https://github.com/RandyNorthrup/surge-xt-mcp/blob/main/README.md#L341
+surge	presets	list_patches	f68867ad93c643082f3fe05351cef1ee5adf6acc	https://github.com/RandyNorthrup/surge-xt-mcp/blob/main/README.md#L342
+surge	params	get_parameter	f68867ad93c643082f3fe05351cef1ee5adf6acc	https://github.com/RandyNorthrup/surge-xt-mcp/blob/main/README.md#L341
+surge	effects	list_effects	f68867ad93c643082f3fe05351cef1ee5adf6acc	https://github.com/RandyNorthrup/surge-xt-mcp/blob/main/README.md#L341
+uhe	instruments	list_synths	e56114950a1d8f7c808a42d052617be547b862c3	https://github.com/Fannon/u-he-preset-randomizer/blob/main/src/mcp-server.ts#L188
+uhe	presets	list_presets	e56114950a1d8f7c808a42d052617be547b862c3	https://github.com/Fannon/u-he-preset-randomizer/blob/main/src/mcp-server.ts#L229
+uhe	search	search_presets	e56114950a1d8f7c808a42d052617be547b862c3	https://github.com/Fannon/u-he-preset-randomizer/blob/main/src/mcp-server.ts#L250
+uhe	inspect	explain_preset	e56114950a1d8f7c808a42d052617be547b862c3	https://github.com/Fannon/u-he-preset-randomizer/blob/main/src/mcp-server.ts#L301
+erra	instruments	list_instances	7019a877c691d75ba31d4c5f251737bedd795e51	https://github.com/Erraticer/errasynth/blob/main/README.md#L109
+cardinal	inspect	analyze_patch	58ad83485f27e7b1409c52488bbb933a2c14f9ff	https://github.com/minimaltek/cardinal-mcp-server/blob/main/README.md#L49
+vcv	inspect	show_patch_card	5032b445391c7c5903ecc58660113cba78b2ac04	https://github.com/sandraschi/vcv-rack-mcp/blob/main/README.md#L24
+vcv	catalog	show_catalog_card	5032b445391c7c5903ecc58660113cba78b2ac04	https://github.com/sandraschi/vcv-rack-mcp/blob/main/README.md#L24
+vcv-live			8011f86d9042d9c56fbfec5709d9a6c0cc45f703	https://github.com/kevleyski/vcv-rack-plugin-mcp-server/blob/main/README.md
+synthlab	inspect	analyze_patch	e2146d06c6cb7f8c81eef889d4ba7c32efc5e63c	https://github.com/j0KZ/synthlab-mcp-server/blob/main/README.md#L414
+synthlab	catalog	list_vcv_modules	e2146d06c6cb7f8c81eef889d4ba7c32efc5e63c	https://github.com/j0KZ/synthlab-mcp-server/blob/main/README.md#L464
+synth-v	status	get_server_status	bd44c16789356b51566fe5fb60547464064db39b	https://github.com/shotarokawade/SV-MCP/blob/main/README.md#L113
+synth-v	song	get_project_info	bd44c16789356b51566fe5fb60547464064db39b	https://github.com/shotarokawade/SV-MCP/blob/main/README.md#L114
+synth-v	tracks	list_tracks	bd44c16789356b51566fe5fb60547464064db39b	https://github.com/shotarokawade/SV-MCP/blob/main/README.md#L115
+synth-v	notes	get_notes	bd44c16789356b51566fe5fb60547464064db39b	https://github.com/shotarokawade/SV-MCP/blob/main/README.md#L117
+synth-v	phonemes	get_phonemes	bd44c16789356b51566fe5fb60547464064db39b	https://github.com/shotarokawade/SV-MCP/blob/main/README.md#L122
+synth-v1			1b66c8932300047b1ea567d117774690ea32e267	https://github.com/alichicken/sv1-agent-bridge/blob/main/README.md
+superduper	tracks	bus_list	401486bd2ae1408061a8a640eb61ceead630b31e	https://github.com/fortunto2/superduper-dsp/blob/main/README.md#L50
+superduper	spectrum	track_spectrum	401486bd2ae1408061a8a640eb61ceead630b31e	https://github.com/fortunto2/superduper-dsp/blob/main/README.md#L50
+superduper	params	plugin_params	401486bd2ae1408061a8a640eb61ceead630b31e	https://github.com/fortunto2/superduper-dsp/blob/main/README.md#L51
+chroma	search	search_chroma_plugins	bdfee6202421124ae41292d7e2503e06d1a0c6aa	https://github.com/haidood/chroma-audio-mcp/blob/main/README.md#L104
+chroma	inspect	get_plugin_details	bdfee6202421124ae41292d7e2503e06d1a0c6aa	https://github.com/haidood/chroma-audio-mcp/blob/main/README.md#L110
+phantom	spectrum	analyze_spectrum	10b9f7dcdb552e879791a0408a907d0c150e2a38	https://github.com/fadelabs/phantom/blob/main/README.md#L43
+phantom	loudness	analyze_loudness	10b9f7dcdb552e879791a0408a907d0c150e2a38	https://github.com/fadelabs/phantom/blob/main/README.md#L43
+phantom	stereo	analyze_stereo	10b9f7dcdb552e879791a0408a907d0c150e2a38	https://github.com/fadelabs/phantom/blob/main/README.md#L43
+phantom	masking	analyze_masking	10b9f7dcdb552e879791a0408a907d0c150e2a38	https://github.com/fadelabs/phantom/blob/main/README.md#L44
+stems	separate	stems_separate	7e2a0028777367404aa8f05692a53f5d9ffd0203	https://github.com/sandraschi/stems-mcp/blob/master/README.md#L31
+digr	search	search_samples	6f77f495cbce35ff17917981cc1ed08e2d90611f	https://github.com/sentinel-protocol-lab/digr/blob/main/README.md#L91
+digr	tempo	search_samples_by_bpm	6f77f495cbce35ff17917981cc1ed08e2d90611f	https://github.com/sentinel-protocol-lab/digr/blob/main/README.md#L105
+digr	libraries	list_libraries	6f77f495cbce35ff17917981cc1ed08e2d90611f	https://github.com/sentinel-protocol-lab/digr/blob/main/README.md#L92
+digr	inspect	analyze_sample	6f77f495cbce35ff17917981cc1ed08e2d90611f	https://github.com/sentinel-protocol-lab/digr/blob/main/README.md#L104
+music21	key	detect_key	b0775936f4b72e49b2903cf2cdfca5ff61376ada	https://github.com/SimonsonM/music21-mcp/blob/main/README.md#L18
+music21	chords	analyze_chord_progression	b0775936f4b72e49b2903cf2cdfca5ff61376ada	https://github.com/SimonsonM/music21-mcp/blob/main/README.md#L18
+music21	inspect	analyze_score_file	b0775936f4b72e49b2903cf2cdfca5ff61376ada	https://github.com/SimonsonM/music21-mcp/blob/main/README.md#L24
+music21	render	render_audio	b0775936f4b72e49b2903cf2cdfca5ff61376ada	https://github.com/SimonsonM/music21-mcp/blob/main/README.md#L27
+midi-control	ports	list_midi_ports	9b978978a37753d3a62e1410d28227a5e2fa361a	https://github.com/TheAndrewStaker/mcp-midi-control/blob/main/README.md#L298
+midi-control	inspect	describe_device	9b978978a37753d3a62e1410d28227a5e2fa361a	https://github.com/TheAndrewStaker/mcp-midi-control/blob/main/README.md#L339
+muse	patterns	list_patterns	af77480e437ddeef8b173e7e17e2dd77190db9c5	https://github.com/alextrzyna/mcp-muse/blob/main/README.md#L54
+muse	presets	list_sounds	af77480e437ddeef8b173e7e17e2dd77190db9c5	https://github.com/alextrzyna/mcp-muse/blob/main/README.md#L56
+fm1	ports	list_midi_ports	f17636096e13f06230591845a2ce184022986f61	https://github.com/elyal2/synthfm1-mcp/blob/main/README.md#L60
+elektron	patterns	list_patterns	e584b60873d12c8620996d4b9b3cd71e2ceddc15	https://github.com/jamiew/digitakt-digitone-mcp/blob/main/README.md#L208
+elektron	params	list_parameters	e584b60873d12c8620996d4b9b3cd71e2ceddc15	https://github.com/jamiew/digitakt-digitone-mcp/blob/main/README.md#L205
+elektron	samples	list_sample_slots	e584b60873d12c8620996d4b9b3cd71e2ceddc15	https://github.com/jamiew/digitakt-digitone-mcp/blob/main/README.md#L237
+rekordbox	tracks	search_tracks	ad509cd99b0181aea8d40c15cc8b5913af24e634	https://github.com/tgf-between-your-legs/dj-setbox/blob/main/README.md#L102
+rekordbox	inspect	get_track	ad509cd99b0181aea8d40c15cc8b5913af24e634	https://github.com/tgf-between-your-legs/dj-setbox/blob/main/README.md#L102
+rekordbox	playlists	list_playlists	ad509cd99b0181aea8d40c15cc8b5913af24e634	https://github.com/tgf-between-your-legs/dj-setbox/blob/main/README.md#L103
+rekordbox	grid	get_beat_grid	ad509cd99b0181aea8d40c15cc8b5913af24e634	https://github.com/tgf-between-your-legs/dj-setbox/blob/main/README.md#L102
+pazo	catalog	list_catalog	14464c644260eca1f2cef3a4c22afbe8e555b68f	https://github.com/valongo-audio/pazo/blob/main/src/pazo/mcp_server.py#L1418
+pazo	instruments	arturia_instruments	3417762ca1c1bc2a3e86f80a445e4e70b343cadd	https://github.com/valongo-audio/pazo/blob/main/README.md#L123
+pazo	presets	arturia_presets	3417762ca1c1bc2a3e86f80a445e4e70b343cadd	https://github.com/valongo-audio/pazo/blob/main/README.md#L123
+pazo	params	list_arturia_parameters	14464c644260eca1f2cef3a4c22afbe8e555b68f	https://github.com/valongo-audio/pazo/blob/main/src/pazo/mcp_server.py#L1589
+pazo	inspect	describe_arturia_preset	14464c644260eca1f2cef3a4c22afbe8e555b68f	https://github.com/valongo-audio/pazo/blob/main/src/pazo/mcp_server.py#L1602
+pazo	compare	compare_preset_audio	14464c644260eca1f2cef3a4c22afbe8e555b68f	https://github.com/valongo-audio/pazo/blob/main/src/pazo/mcp_server.py#L1479
+konisynth	instances	list_instances	c4129a200ca0da66a724e5c6f63358b9524f7caf	https://github.com/k0n1m4k1/KoniSynth/blob/main/Agent/KoniSynth-mcp/konisynth_mcp.py#L200
+konisynth	params	get_parameters	c4129a200ca0da66a724e5c6f63358b9524f7caf	https://github.com/k0n1m4k1/KoniSynth/blob/main/Agent/KoniSynth-mcp/konisynth_mcp.py#L245
+konisynth	presets	list_presets	c4129a200ca0da66a724e5c6f63358b9524f7caf	https://github.com/k0n1m4k1/KoniSynth/blob/main/Agent/KoniSynth-mcp/konisynth_mcp.py#L266
+konisynth	status	control_status	c4129a200ca0da66a724e5c6f63358b9524f7caf	https://github.com/k0n1m4k1/KoniSynth/blob/main/Agent/KoniSynth-mcp/konisynth_mcp.py#L424
+vital-harness	inspect	describe_patch	de33794265c804fe036f18fbaf26d78e12ea0c42	https://github.com/romanbelaire/vital-synth-harness/blob/main/README.md#L51
+vital-harness	params	list_parameters	de33794265c804fe036f18fbaf26d78e12ea0c42	https://github.com/romanbelaire/vital-synth-harness/blob/main/README.md#L51
+vital-harness	render	render_patch	de33794265c804fe036f18fbaf26d78e12ea0c42	https://github.com/romanbelaire/vital-synth-harness/blob/main/README.md#L52
+vital-harness	search	search_patch_library	de33794265c804fe036f18fbaf26d78e12ea0c42	https://github.com/romanbelaire/vital-synth-harness/blob/main/README.md#L54
+amorph	status	get_host_status	0dc72355343d11a28fd4e30b37148edb4f506b6d	https://github.com/Artists-in-DSP/amorph-for-agents/blob/main/README.md#L78
+amorph	measure	run_qa_probe	0dc72355343d11a28fd4e30b37148edb4f506b6d	https://github.com/Artists-in-DSP/amorph-for-agents/blob/main/README.md#L30
+analyzer	status	audio_project_status	7d6af73263a0d975fc97653db305c008f947cc0d	https://github.com/DebuNeko233/AI-Audio-Analyzer.vst3/blob/main/mcp/project_tools.py#L181
+analyzer	tracks	audio_list_tracks	332738d29ca3c0cca65e8a866d37b539d39f5788	https://github.com/DebuNeko233/AI-Audio-Analyzer.vst3/blob/main/mcp/server.py#L99
+analyzer	references	audio_list_references	332738d29ca3c0cca65e8a866d37b539d39f5788	https://github.com/DebuNeko233/AI-Audio-Analyzer.vst3/blob/main/mcp/server.py#L143
+analyzer	compare	audio_compare_reference	332738d29ca3c0cca65e8a866d37b539d39f5788	https://github.com/DebuNeko233/AI-Audio-Analyzer.vst3/blob/main/mcp/server.py#L144
+scythe	status	reaper_ping_and_status	8aa2c81fa72f2d2f0f41d0391737a726e11858fc	https://github.com/Sezergumus/scythe-mcp/blob/main/README.md#L115
+scythe	song	get_project_state	8aa2c81fa72f2d2f0f41d0391737a726e11858fc	https://github.com/Sezergumus/scythe-mcp/blob/main/README.md#L116
+scythe	devices	get_track_fx_chain	8aa2c81fa72f2d2f0f41d0391737a726e11858fc	https://github.com/Sezergumus/scythe-mcp/blob/main/README.md#L135
+scythe	params	inspect_fx_parameters	8aa2c81fa72f2d2f0f41d0391737a726e11858fc	https://github.com/Sezergumus/scythe-mcp/blob/main/README.md#L135
+scythe	measure	analyze_track_audio	8aa2c81fa72f2d2f0f41d0391737a726e11858fc	https://github.com/Sezergumus/scythe-mcp/blob/main/README.md#L126
+cubase-15	song	project_overview	014df3931d04563a4da7d319c4968622ff85b761	https://github.com/XDSK-Phase/cubase-mcp/blob/main/README.md#L211
+cubase-15	arrangement	arrangement_read	014df3931d04563a4da7d319c4968622ff85b761	https://github.com/XDSK-Phase/cubase-mcp/blob/main/README.md#L242
+cubase-15	search	media_search	014df3931d04563a4da7d319c4968622ff85b761	https://github.com/XDSK-Phase/cubase-mcp/blob/main/README.md#L209
+fl-mcp	status	fl_status	5ae88b9078d2ee033a877b5c5e26266b27818bcf	https://github.com/Rtur2003/FL-MCP/blob/main/README.md#L114
+fl-mcp	catalog	fl_list	5ae88b9078d2ee033a877b5c5e26266b27818bcf	https://github.com/Rtur2003/FL-MCP/blob/main/README.md#L111
+fl-mcp	audio	fl_audio	5ae88b9078d2ee033a877b5c5e26266b27818bcf	https://github.com/Rtur2003/FL-MCP/blob/main/README.md#L109
+producer-pal			b82f168fafa9db7bfdb42213f90562b829b968db	https://github.com/adamjmurray/producer-pal/blob/main/README.md
+cavi	song	get_live_state	c35bf41ba043903754f995c62ff97418ded059e9	https://github.com/cavi-ai/ableton-mcp/blob/main/README.md#L50
+cavi	overview	get_session_orientation	c35bf41ba043903754f995c62ff97418ded059e9	https://github.com/cavi-ai/ableton-mcp/blob/main/README.md#L70
+magda	status	music_status	4fc00400f7dfd0863b0e25ac125fe8b30d28a3c0	https://github.com/newmattock/ComposerBench/blob/main/README.md#L102
+magda	capabilities	music_capabilities	4fc00400f7dfd0863b0e25ac125fe8b30d28a3c0	https://github.com/newmattock/ComposerBench/blob/main/README.md#L102
+magda	inspect	music_project_inspect	4fc00400f7dfd0863b0e25ac125fe8b30d28a3c0	https://github.com/newmattock/ComposerBench/blob/main/README.md#L102
+magda	plugins	music_device_catalog	4fc00400f7dfd0863b0e25ac125fe8b30d28a3c0	https://github.com/newmattock/ComposerBench/blob/main/README.md#L102
+magda	presets	music_presets	4fc00400f7dfd0863b0e25ac125fe8b30d28a3c0	https://github.com/newmattock/ComposerBench/blob/main/README.md#L102
+synthv-pipe	status	get_host_info	00c561bd259b63b6c0b9389b3270fc3f04e637f6	https://github.com/MetaMikuAI/SynthV-MCP/blob/main/README.md#L140
+synthv-pipe	song	get_project_overview	00c561bd259b63b6c0b9389b3270fc3f04e637f6	https://github.com/MetaMikuAI/SynthV-MCP/blob/main/README.md#L173
+synthv-pipe	tracks	list_tracks	00c561bd259b63b6c0b9389b3270fc3f04e637f6	https://github.com/MetaMikuAI/SynthV-MCP/blob/main/README.md#L187
+synthv-pipe	notes	get_track_notes	00c561bd259b63b6c0b9389b3270fc3f04e637f6	https://github.com/MetaMikuAI/SynthV-MCP/blob/main/README.md#L196
+synthv-copilot			b7d32029e2f4453bc43b6906b9d8011e581235d4	https://github.com/SynthVCopilot/synthv-agent-bridge/blob/main/README.md
+jam	measure	analyze_audio	d7ed369c46923793bc27b20fde0a98e20e5fae9d	https://github.com/mcp-tool-shop-org/ai-jam-sessions/blob/main/README.md#L540
+jam	songs	list_songs	d7ed369c46923793bc27b20fde0a98e20e5fae9d	https://github.com/mcp-tool-shop-org/ai-jam-sessions/blob/main/README.md#L438
+jam	presets	list_guitar_voices	d7ed369c46923793bc27b20fde0a98e20e5fae9d	https://github.com/mcp-tool-shop-org/ai-jam-sessions/blob/main/README.md#L500
+jam	inspect	get_events_in_measure	d7ed369c46923793bc27b20fde0a98e20e5fae9d	https://github.com/mcp-tool-shop-org/ai-jam-sessions/blob/main/README.md#L291
+apc			e9108d561fcbf8b98492431e1320067b6d62659a	https://github.com/sgm-audio/apc-mcp/blob/main/README.md
+betterfl	extensions	fl_extensions	3995fce4c981451ce4ff2d531e92e3014f8fc718	https://github.com/BetterInc/mcp-bridge-serum2/blob/main/README.md#L40
+fl-serum	params	fl_serum_params	3995fce4c981451ce4ff2d531e92e3014f8fc718	https://github.com/BetterInc/mcp-bridge-serum2/blob/main/README.md#L8
+fl-serum	presets	fl_serum_presets	3995fce4c981451ce4ff2d531e92e3014f8fc718	https://github.com/BetterInc/mcp-bridge-serum2/blob/main/README.md#L12
+fl-serum	inspect	fl_serum_state	3995fce4c981451ce4ff2d531e92e3014f8fc718	https://github.com/BetterInc/mcp-bridge-serum2/blob/main/README.md#L10
+fl-serum	recipes	fl_serum_recipes	3995fce4c981451ce4ff2d531e92e3014f8fc718	https://github.com/BetterInc/mcp-bridge-serum2/blob/main/README.md#L13
+fl-omnisphere	search	fl_omnisphere_search	34008cd7688e8571850d1569187e089054243975	https://github.com/BetterInc/mcp-bridge-omnisphere/blob/main/README.md#L11
+fl-omnisphere	params	fl_omnisphere_params	34008cd7688e8571850d1569187e089054243975	https://github.com/BetterInc/mcp-bridge-omnisphere/blob/main/README.md#L14
+fl-omnisphere	inspect	fl_omnisphere_state	34008cd7688e8571850d1569187e089054243975	https://github.com/BetterInc/mcp-bridge-omnisphere/blob/main/README.md#L12
+fl-fabfilter	plugins	fl_fabfilter_list	f736619491bffefb58b17c66a20e085962284599	https://github.com/BetterInc/mcp-bridge-fabfilter2/blob/main/README.md#L10
+fl-fabfilter	params	fl_fabfilter_params	f736619491bffefb58b17c66a20e085962284599	https://github.com/BetterInc/mcp-bridge-fabfilter2/blob/main/README.md#L14
+fl-fabfilter	presets	fl_fabfilter_presets	f736619491bffefb58b17c66a20e085962284599	https://github.com/BetterInc/mcp-bridge-fabfilter2/blob/main/README.md#L15
+fl-fabfilter	inspect	fl_fabfilter_state	f736619491bffefb58b17c66a20e085962284599	https://github.com/BetterInc/mcp-bridge-fabfilter2/blob/main/README.md#L11
+fl-playbox	search	fl_playbox_search	28090f8aaaa855bdb657aca68f34cbdd66aa42a9	https://github.com/BetterInc/mcp-bridge-playbox/blob/main/README.md#L11
+fl-playbox	chords	fl_playbox_chords	28090f8aaaa855bdb657aca68f34cbdd66aa42a9	https://github.com/BetterInc/mcp-bridge-playbox/blob/main/README.md#L12
+fl-playbox	inspect	fl_playbox_state	28090f8aaaa855bdb657aca68f34cbdd66aa42a9	https://github.com/BetterInc/mcp-bridge-playbox/blob/main/README.md#L15
+fl-newtone	notes	fl_newtone_notes	517aae9c18f619c89e30c0a0d2bd8235c136f495	https://github.com/BetterInc/mcp-bridge-newtone/blob/main/README.md#L10
+fl-newtone	inspect	fl_newtone_state	517aae9c18f619c89e30c0a0d2bd8235c136f495	https://github.com/BetterInc/mcp-bridge-newtone/blob/main/README.md#L15
+fl-newtone	render	fl_newtone_render	517aae9c18f619c89e30c0a0d2bd8235c136f495	https://github.com/BetterInc/mcp-bridge-newtone/blob/main/README.md#L13
+fl-toxic	presets	fl_toxic_presets	0e4b2491cf5bf83d02a15cc708ab7bdb9d8aacd3	https://github.com/BetterInc/mcp-bridge-toxic-biohazard/blob/main/README.md#L15
+fl-toxic	inspect	fl_toxic_state	0e4b2491cf5bf83d02a15cc708ab7bdb9d8aacd3	https://github.com/BetterInc/mcp-bridge-toxic-biohazard/blob/main/README.md#L17
+mcpsynth	presets	list_presets	d19232c4cbb2087911ff5413fc384cce75c58036	https://github.com/MomoPewpew/McpSynth/blob/main/README.md#L175
+mcpsynth	validate	validate_patch	d19232c4cbb2087911ff5413fc384cce75c58036	https://github.com/MomoPewpew/McpSynth/blob/main/README.md#L163
+mcpsynth	render	render_batch	d19232c4cbb2087911ff5413fc384cce75c58036	https://github.com/MomoPewpew/McpSynth/blob/main/README.md#L164
+mcpsynth	match	match_audio	d19232c4cbb2087911ff5413fc384cce75c58036	https://github.com/MomoPewpew/McpSynth/blob/main/README.md#L166
+zederia			d7ac285886117a564cd4d93b515904b5291d9b5a	https://github.com/LesToqz/zederia/blob/master/README.md
+smelter			fb33d535ca87c2f79ada07bd1fbb1a096ea94d8b	https://github.com/smeltersynth/smelter/blob/main/README.md
+noryn	drums	drums	c65babda3c1b6bd3f591ca013620da8e34ce984f	https://github.com/stevenmcsorley/noryn/blob/main/README.md#L30
+noryn	studio	studio	c65babda3c1b6bd3f591ca013620da8e34ce984f	https://github.com/stevenmcsorley/noryn/blob/main/README.md#L14
+midimcp	inspect	serum_describe_preset	4ea705a7c0f0fb622e90cc0f3d7e9585891761e3	https://github.com/vladvrx/MidiMCP/blob/main/README.md#L27
+midimcp	notes	midi_inspect	4ea705a7c0f0fb622e90cc0f3d7e9585891761e3	https://github.com/vladvrx/MidiMCP/blob/main/README.md#L29
+midimcp	compare	audio_compare	4ea705a7c0f0fb622e90cc0f3d7e9585891761e3	https://github.com/vladvrx/MidiMCP/blob/main/README.md#L31
+soko	search	search_plugins	e143789b155fca077c459f3d386b97d03ce22b9e	https://github.com/AllegroMoltoV/audio-plugin-soko-kun/blob/main/README.md#L305
+soko	inspect	get_plugin	e143789b155fca077c459f3d386b97d03ce22b9e	https://github.com/AllegroMoltoV/audio-plugin-soko-kun/blob/main/README.md#L305
+vst-view	plugins	vst_list_plugins	b68864b2505c1ad4d64602d92e6109fe53135f0e	https://github.com/TLBtianhu/vst-view/blob/main/README.md#L49
+vst-view	effects	vst_list_fx	b68864b2505c1ad4d64602d92e6109fe53135f0e	https://github.com/TLBtianhu/vst-view/blob/main/README.md#L50
+vst-view	render	vst_render	b68864b2505c1ad4d64602d92e6109fe53135f0e	https://github.com/TLBtianhu/vst-view/blob/main/README.md#L51
+plugindyno	plugins	list_plugins	18fe4fee48125c47f03f2ea366dd987344a0f554	https://github.com/asterix-sh/plugindyno/blob/main/README.md#L71
+plugindyno	inspect	describe_plugin	18fe4fee48125c47f03f2ea366dd987344a0f554	https://github.com/asterix-sh/plugindyno/blob/main/README.md#L71
+plugindyno	report	read_report	18fe4fee48125c47f03f2ea366dd987344a0f554	https://github.com/asterix-sh/plugindyno/blob/main/README.md#L72
+analyzer-cli	measure	instance_measure	6cccb70942047bc59592634b3e9a8c3b7a620cca	https://github.com/Hikari-Tsai/plugin-analyzer/blob/main/README.md#L51
+clearing	tracks	list_tracks	758be5b703e00d75a949bfebda8eb4c0a09a3060	https://github.com/robcawley/clearing/blob/main/README.md#L36
+clearing	roles	list_roles	758be5b703e00d75a949bfebda8eb4c0a09a3060	https://github.com/robcawley/clearing/blob/main/README.md#L36
+clearing	suggestions	get_suggestions	758be5b703e00d75a949bfebda8eb4c0a09a3060	https://github.com/robcawley/clearing/blob/main/README.md#L36
+piapro	instruments	list_instruments	8b1548503d4d94c0cbcf2027759337ff99bfa5e6	https://github.com/Parumezatizu/piapro-v4x-mcp/blob/main/README.md#L45
+piapro	presets	list_instrument_presets	8b1548503d4d94c0cbcf2027759337ff99bfa5e6	https://github.com/Parumezatizu/piapro-v4x-mcp/blob/main/README.md#L45
+piapro	voices	list_voicebanks	8b1548503d4d94c0cbcf2027759337ff99bfa5e6	https://github.com/Parumezatizu/piapro-v4x-mcp/blob/main/README.md#L43
+piapro	render	render_vocal	8b1548503d4d94c0cbcf2027759337ff99bfa5e6	https://github.com/Parumezatizu/piapro-v4x-mcp/blob/main/README.md#L43
+waveform	inspect	edit_inspect	746629e4622c09e65d321160771a674ac5f8e7b5	https://github.com/jarmstrong158/waveform-MCP/blob/main/README.md#L129
+waveform	clips	clip_list	746629e4622c09e65d321160771a674ac5f8e7b5	https://github.com/jarmstrong158/waveform-MCP/blob/main/README.md#L143
+studio-pro	song	live_mix_snapshot	3475da63a4f9ea5fa55b3042aeb94db9b45023bb	https://github.com/luvdoping/studio-pro-mcp/blob/main/README.md#L24
+studio-pro	compare	audio_compare_windows	3475da63a4f9ea5fa55b3042aeb94db9b45023bb	https://github.com/luvdoping/studio-pro-mcp/blob/main/README.md#L27
+dada-vibe			98fb4d5e0019b5134c7cc2e9abbcb527d859b0a7	https://github.com/dadavibe/dada-vibe-connector/blob/main/README.md
+bitwig-agent	status	bitwig_status	9006404e3b9197c828a1b67bff54496bed7addda	https://github.com/zkyron-de/agent-bridge-for-bitwig/blob/main/README.md#L74
+bitwig-agent	notes	bitwig_read_clip	9006404e3b9197c828a1b67bff54496bed7addda	https://github.com/zkyron-de/agent-bridge-for-bitwig/blob/main/README.md#L83
+bitwig-agent	search	bitwig_browser_search	9006404e3b9197c828a1b67bff54496bed7addda	https://github.com/zkyron-de/agent-bridge-for-bitwig/blob/main/README.md#L92
+mixbridge			6a04880812b5d77c3d4366c042f57a14b871ff8a	https://github.com/rkkmkkfx/MixBridge/blob/main/README.md
+livebridge	status	live_status	8d27ae7dc34dc80bffe48e42da7d187c7b5f0c0d	https://github.com/valentijnh/livebridge-ableton-mcp/blob/main/README.md#L234
+livebridge	catalog	live_discover	8d27ae7dc34dc80bffe48e42da7d187c7b5f0c0d	https://github.com/valentijnh/livebridge-ableton-mcp/blob/main/README.md#L234
+livebridge	params	live_plugin_param_map	8d27ae7dc34dc80bffe48e42da7d187c7b5f0c0d	https://github.com/valentijnh/livebridge-ableton-mcp/blob/main/README.md#L215
+livebridge	presets	live_plugin_preset_files	8d27ae7dc34dc80bffe48e42da7d187c7b5f0c0d	https://github.com/valentijnh/livebridge-ableton-mcp/blob/main/README.md#L214
+live-ears	catalog	live_ears_list	38ae56b6a006050f8a48a4730564702676c510dc	https://github.com/o0509daiki-jpg/live-ears/blob/main/README.md#L35
+live-monitor	status	monitor_status	ccd9b49c30e95961488c193dd65c17bea643e167	https://github.com/hongye489/ableton-audio-monitor-mcp/blob/main/README.md#L52
+live-studio	song	get_session_info	cb706844416c08297ede809f1b44fe1d64431148	https://github.com/cedrati/ableton-studio-mcp/blob/main/README.md#L189
+live-studio	snapshot	get_session_snapshot	cb706844416c08297ede809f1b44fe1d64431148	https://github.com/cedrati/ableton-studio-mcp/blob/main/README.md#L189
+live-studio	tracks	get_track_info	cb706844416c08297ede809f1b44fe1d64431148	https://github.com/cedrati/ableton-studio-mcp/blob/main/README.md#L203
+live-mind	song	session_snapshot	7fad8640d0115f626370eb0c6fe30363c1f4f27b	https://github.com/Pantani/ableton-mind/blob/main/README.md#L38
+live-mind	compare	session_diff	7fad8640d0115f626370eb0c6fe30363c1f4f27b	https://github.com/Pantani/ableton-mind/blob/main/README.md#L38
+live-notation	notes	read_clip_notation	149d54bae3265b7cd308077c24c7ac945d07c45a	https://github.com/wstierhout/ableton-live-mcp/blob/main/README.md#L121
+live-notation	compare	compare_audio_files	149d54bae3265b7cd308077c24c7ac945d07c45a	https://github.com/wstierhout/ableton-live-mcp/blob/main/README.md#L126
+live-notation	measure	analyze_audio_file	149d54bae3265b7cd308077c24c7ac945d07c45a	https://github.com/wstierhout/ableton-live-mcp/blob/main/README.md#L126
+live-rack	search	search_sample_index	a0024a3b44c70f11773c51a52468f6b13cf83ccd	https://github.com/nafianjaaay/ultimate-ableton-mcp/blob/main/README.md#L95
+live-rack	inspect	analyze_serum2_patch	a0024a3b44c70f11773c51a52468f6b13cf83ccd	https://github.com/nafianjaaay/ultimate-ableton-mcp/blob/main/README.md#L95
+syncfl	status	fl_connection_status	ead6c909cbcf270679daba6d345954bfd422983e	https://github.com/ALX-CODE/SyncFL-MCP/blob/main/README.md#L79
+syncfl	song	fl_session_inspect	ead6c909cbcf270679daba6d345954bfd422983e	https://github.com/ALX-CODE/SyncFL-MCP/blob/main/README.md#L79
+syncfl	tempo	fl_audio_bpm	ead6c909cbcf270679daba6d345954bfd422983e	https://github.com/ALX-CODE/SyncFL-MCP/blob/main/README.md#L115
+fl-mix	tempo	fl_get_tempo	4c01903c5331cb357386dda2729f9e8e776810e9	https://github.com/rosasynthesiz/flstudio-mcp/blob/main/README.md#L279
+fl-mix	song	fl_get_project_state	4c01903c5331cb357386dda2729f9e8e776810e9	https://github.com/rosasynthesiz/flstudio-mcp/blob/main/README.md#L291
+fl-mix	mixer	fl_get_mixer_state	4c01903c5331cb357386dda2729f9e8e776810e9	https://github.com/rosasynthesiz/flstudio-mcp/blob/main/README.md#L292
+reaper-plugins	song	project_get_overview	74e03686254bc5e9c5ba8df5a210e8861ec7e8ff	https://github.com/xDarkzx/Reaper-MCP/blob/main/README.md#L176
+reaper-plugins	plugins	fx_list_installed	74e03686254bc5e9c5ba8df5a210e8861ec7e8ff	https://github.com/xDarkzx/Reaper-MCP/blob/main/README.md#L187
+reaper-plugins	instruments	get_track_instruments	74e03686254bc5e9c5ba8df5a210e8861ec7e8ff	https://github.com/xDarkzx/Reaper-MCP/blob/main/README.md#L191
+logic-bridge	plugins	logic_plugins	74c0bbe8162b92b9682a4ee4f6533b4402054810	https://github.com/MongLong0214/logic-pro-mcp/blob/main/README.md#L216
+aura	song	get_project_state	2e2178a973938abc68e5a5014c3510f3f393d6cc	https://github.com/knobo/aura-daw/blob/main/README.md#L472
+aura	meters	read_meters	2e2178a973938abc68e5a5014c3510f3f393d6cc	https://github.com/knobo/aura-daw/blob/main/README.md#L472
+aura	status	get_job_status	2e2178a973938abc68e5a5014c3510f3f393d6cc	https://github.com/knobo/aura-daw/blob/main/README.md#L473
+kabelsalat	listen	listen_master	b8b6a310f4807a5f4b21b9bab7f52522ed44e802	https://github.com/ssalentin/kabelsalat/blob/main/README.md#L115
+snappysnap	inspect	get_loaded_plugin_info		https://electricsmudge.com/mcp-guide
+snappysnap	snapshots	list_snapshots		https://electricsmudge.com/mcp-guide
+pam				https://map.audio/developers
+mfx				https://map.audio/developers
+space-dust	params	list_parameters	7ff92563fb4b57148d364d0c3df021eb0c801e5f	https://github.com/jwang47/Space_Dust_Synthesizer_MCP/blob/main/README.md#L71
+space-dust	presets	list_presets	7ff92563fb4b57148d364d0c3df021eb0c801e5f	https://github.com/jwang47/Space_Dust_Synthesizer_MCP/blob/main/README.md#L69
+space-dust	inspect	read_preset	7ff92563fb4b57148d364d0c3df021eb0c801e5f	https://github.com/jwang47/Space_Dust_Synthesizer_MCP/blob/main/README.md#L70
+space-dust	current	read_current_sound	7ff92563fb4b57148d364d0c3df021eb0c801e5f	https://github.com/jwang47/Space_Dust_Synthesizer_MCP/blob/main/README.md#L67
+valis			6a8cfa15b45d24b57dccdcf8e0841ab2a8cdb25f	https://github.com/danja/valis/blob/main/README.md
+band-drums	map	drums_map	bc6ec8613028faf7dae88e95e0f63b2b31891939	https://github.com/erodriguez-studio/music-production-mcp/blob/main/mcps/drummer/tools/map.tool.ts#L11
+band-bass	map	bass_map	fc05df33385c5a0e60d9adb814d551ef12f53b3e	https://github.com/erodriguez-studio/music-production-mcp/blob/main/mcps/bassist/tools/map.tool.ts#L8
+band-keys	map	keys_map	bfd506be171917e3275bb9a8af744ad0da984e07	https://github.com/erodriguez-studio/music-production-mcp/blob/main/mcps/keyboardist/tools/map.tool.ts#L11
+band-keys	perform	keys_perform	781c9335e7c62aaaf7180cc4c31133ca2df317b8	https://github.com/erodriguez-studio/music-production-mcp/blob/main/mcps/keyboardist/README.md#L7
+band-guitar	map	guitar_map	07abbd711bcc3e6a6ad85752919a09b11bc91644	https://github.com/erodriguez-studio/music-production-mcp/blob/main/mcps/guitarist/tools/map.tool.ts#L9
+band-vocals	map	vocal_map	1dd88adf26bb1baa79a9aa68f1f14663a74c608a	https://github.com/erodriguez-studio/music-production-mcp/blob/main/mcps/vocalist/tools/map.tool.ts#L12
+band-analyze	measure	audio_analyze	79cea950de6d7db7ed31ffdb8036985e9f260741	https://github.com/erodriguez-studio/music-production-mcp/blob/main/mcps/audio-analysis/tools/analyze.tool.ts#L40
+band-studio	notes	fender_read_midi	74efe21e92b6b98f1080592d8522f43f54f84c9c	https://github.com/erodriguez-studio/music-production-mcp/blob/main/mcps/studio-pro/README.md#L10
+fm1-lab	status	fm1_status	07e942108e252b3dab2333c9899a9840afc3a239	https://github.com/thegiantsnail/fm1-workbench-public/blob/main/mcp_server/fm1_mcp.py#L351
+fm1-lab	inspect	fm1_read_voice	07e942108e252b3dab2333c9899a9840afc3a239	https://github.com/thegiantsnail/fm1-workbench-public/blob/main/mcp_server/fm1_mcp.py#L561
+fm1-lab	preset	fm1_read_preset	07e942108e252b3dab2333c9899a9840afc3a239	https://github.com/thegiantsnail/fm1-workbench-public/blob/main/mcp_server/fm1_mcp.py#L580
+powerwave			d2f64dd5ac8f066208c6ab315518609a765ba24b	https://github.com/kitze/powerwave/blob/main/README.md
+daw-agent			e87242c41e95dc8484eecc5b23322f0db8dd7e9d	https://github.com/Jest-Test-Team/DAW-Plugin-MCP/blob/main/README.md
+soundbed	presets	list_presets	c786de7231a919f7c0e9bbd5caf5c09b5dd48f56	https://github.com/shimco/soundbed/blob/main/README.md#L115
+soundbed	inspect	get_preset	c786de7231a919f7c0e9bbd5caf5c09b5dd48f56	https://github.com/shimco/soundbed/blob/main/README.md#L115
+soundbed	render	render_soundbed	c786de7231a919f7c0e9bbd5caf5c09b5dd48f56	https://github.com/shimco/soundbed/blob/main/README.md#L115
+pluginbridge	plugins	list_plugins	9515076f4e289987c08c1c528dfdd24675b95c25	https://github.com/MadeByAdi/pluginbridge/blob/main/Source/Plugin/McpServer.cpp#L143
+pluginbridge	instances	list_instances	9515076f4e289987c08c1c528dfdd24675b95c25	https://github.com/MadeByAdi/pluginbridge/blob/main/Source/Plugin/McpServer.cpp#L135
+pluginbridge	search	search_param	9515076f4e289987c08c1c528dfdd24675b95c25	https://github.com/MadeByAdi/pluginbridge/blob/main/Source/Plugin/McpServer.cpp#L150
+pluginbridge	params	get_params	9515076f4e289987c08c1c528dfdd24675b95c25	https://github.com/MadeByAdi/pluginbridge/blob/main/Source/Plugin/McpServer.cpp#L165
+pluginbridge	measure	get_analysis	9515076f4e289987c08c1c528dfdd24675b95c25	https://github.com/MadeByAdi/pluginbridge/blob/main/Source/Plugin/McpServer.cpp#L204
+canwesynth	instruments	instrument_list	1207be3abdbb8b9d7d76a8ebd400b67240a74741	https://github.com/Zacxxx/canwesynth/blob/main/plugins/canwesynth/mcp-server/src/index.ts#L94
+canwesynth	inspect	instrument_read	1207be3abdbb8b9d7d76a8ebd400b67240a74741	https://github.com/Zacxxx/canwesynth/blob/main/plugins/canwesynth/mcp-server/src/index.ts#L111
+canwesynth	check	instrument_validate	1207be3abdbb8b9d7d76a8ebd400b67240a74741	https://github.com/Zacxxx/canwesynth/blob/main/plugins/canwesynth/mcp-server/src/index.ts#L137
+pedaleira	catalog	tone_describe_capabilities	a9dbe49ea66b2435b172147b2c9735a333398f9e	https://github.com/TheIcarusWings/pedaleira/blob/main/mcp/README.md#L75
+pedaleira	render	tone_render	a9dbe49ea66b2435b172147b2c9735a333398f9e	https://github.com/TheIcarusWings/pedaleira/blob/main/mcp/README.md#L146
+vocalsynth	status	vocalsynth_status	f6e7e5ba8d4dd55889f5e3db441effd77297781f	https://github.com/edukmx/vocal-synth/blob/main/docs/MCP.md#L68
+vocalsynth	voices	vocalsynth_list_voices	f6e7e5ba8d4dd55889f5e3db441effd77297781f	https://github.com/edukmx/vocal-synth/blob/main/docs/MCP.md#L69
+silverwave	check	validate_syntax	f28e4a4d7bb5db87f08bcd0d4f69a4d44fa410d2	https://github.com/jxoesneon/silverwave/blob/main/docs/specs/07-SPEC-MCP-SERVER-AND-AGENT-SURFACE.md#L70
+silverwave	inspect	query_pattern_arc	f28e4a4d7bb5db87f08bcd0d4f69a4d44fa410d2	https://github.com/jxoesneon/silverwave/blob/main/docs/specs/07-SPEC-MCP-SERVER-AND-AGENT-SURFACE.md#L69
+ghostwrite	song	get_state	4ca17df56ed611a910ef90b5d3dd84f31ff2c7ee	https://github.com/DimosAndronoudis/GhostWrite/blob/master/docs/GUIDE.md#L87
+ghostwrite	styles	list_styles	4ca17df56ed611a910ef90b5d3dd84f31ff2c7ee	https://github.com/DimosAndronoudis/GhostWrite/blob/master/docs/GUIDE.md#L87
+ghostwrite	grid	grid_language	4ca17df56ed611a910ef90b5d3dd84f31ff2c7ee	https://github.com/DimosAndronoudis/GhostWrite/blob/master/docs/GUIDE.md#L87
+berry	song	get_berry_session_state	2a08898bbc9df276381396027d2333ca899c3084	https://github.com/ottiwroteit/berry-plugin/blob/main/companion/mcp_server.py#L120
+berry	library	list_sonic_memories	2a08898bbc9df276381396027d2333ca899c3084	https://github.com/ottiwroteit/berry-plugin/blob/main/companion/mcp_server.py#L50
+meierduo	instances	list_instances	c31cb9f8a4e58ca1d2d80bd6f4445e72c6a63075	https://github.com/meierduo1/Meierduo-Tune/blob/main/Tools/TuneMcp/README.md#L21
+meierduo	clips	list_clips	c31cb9f8a4e58ca1d2d80bd6f4445e72c6a63075	https://github.com/meierduo1/Meierduo-Tune/blob/main/Tools/TuneMcp/README.md#L21
+meierduo	notes	read_notes	c31cb9f8a4e58ca1d2d80bd6f4445e72c6a63075	https://github.com/meierduo1/Meierduo-Tune/blob/main/Tools/TuneMcp/README.md#L23
+meierduo	pitch	read_f0	c31cb9f8a4e58ca1d2d80bd6f4445e72c6a63075	https://github.com/meierduo1/Meierduo-Tune/blob/main/Tools/TuneMcp/README.md#L23
+meierduo	status	clip_status	c31cb9f8a4e58ca1d2d80bd6f4445e72c6a63075	https://github.com/meierduo1/Meierduo-Tune/blob/main/Tools/TuneMcp/README.md#L22
+sso-kiwi-3p	inspect	synth_info	540faacff33dfcbd360c81575247a3d8be98a01f	https://github.com/Helge666/smooth-synth-operator/blob/main/docs/ai-control.md#L12
+sso-kiwi-3p	presets	list_presets	540faacff33dfcbd360c81575247a3d8be98a01f	https://github.com/Helge666/smooth-synth-operator/blob/main/docs/ai-control.md#L15
+sso-kiwi-3p	sound	get_sound	540faacff33dfcbd360c81575247a3d8be98a01f	https://github.com/Helge666/smooth-synth-operator/blob/main/docs/ai-control.md#L13
+sso-kiwisix	inspect	synth_info	540faacff33dfcbd360c81575247a3d8be98a01f	https://github.com/Helge666/smooth-synth-operator/blob/main/docs/ai-control.md#L12
+sso-kiwisix	presets	list_presets	540faacff33dfcbd360c81575247a3d8be98a01f	https://github.com/Helge666/smooth-synth-operator/blob/main/docs/ai-control.md#L15
+sso-kiwisix	sound	get_sound	540faacff33dfcbd360c81575247a3d8be98a01f	https://github.com/Helge666/smooth-synth-operator/blob/main/docs/ai-control.md#L13
+sso-hawk-800	inspect	synth_info	540faacff33dfcbd360c81575247a3d8be98a01f	https://github.com/Helge666/smooth-synth-operator/blob/main/docs/ai-control.md#L12
+sso-hawk-800	presets	list_presets	540faacff33dfcbd360c81575247a3d8be98a01f	https://github.com/Helge666/smooth-synth-operator/blob/main/docs/ai-control.md#L15
+sso-hawk-800	sound	get_sound	540faacff33dfcbd360c81575247a3d8be98a01f	https://github.com/Helge666/smooth-synth-operator/blob/main/docs/ai-control.md#L13
+acid-circuit			85a1e9d6cde0639b38a75a1caa460da859ed7d5e	https://github.com/Shuichi346/Techno-music-plugins/blob/main/README.md
+audiorouter	sessions	list_sessions	2493d8ede3f51b184b039d7538d8dd96ef16598f	https://github.com/MrDesjardins/audiorouter/blob/main/crates/cli/tests/mcp_stdio.rs#L182
+audiorouter	devices	list_devices	2493d8ede3f51b184b039d7538d8dd96ef16598f	https://github.com/MrDesjardins/audiorouter/blob/main/crates/cli/tests/mcp_stdio.rs#L644
+soon-link	routing	get_routing_state	02e198dac470e1e8ac4145377457da0c569dab5d	https://github.com/akamstsu/Soon-Link-Pro/blob/main/README.md#L82
+svix	score	sv_omr_image	807753aba4152534173893d555cb7b49ea1a3531	https://github.com/Akunda123/SVIXAGENT/blob/main/README.md#L324
+vwa	status	get_diagnostics	de274db9b8e43fcb8d4df3d61564d96bdb04fc19	https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant/blob/main/docs/AgentMCP.zh-CN.md#L6
+vwa	projects	list_projects	de274db9b8e43fcb8d4df3d61564d96bdb04fc19	https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant/blob/main/docs/AgentMCP.zh-CN.md#L36
+vwa	song	get_project_summary	de274db9b8e43fcb8d4df3d61564d96bdb04fc19	https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant/blob/main/docs/AgentMCP.zh-CN.md#L18
+vcv-models	instances	list_rack_instances	a95f1679171cde23ad070f606b78e53c3398d494	https://github.com/ColonelKernel/vcv-rack-mcp/blob/main/README.md#L38
+vcv-models	status	get_rack_status	a95f1679171cde23ad070f606b78e53c3398d494	https://github.com/ColonelKernel/vcv-rack-mcp/blob/main/README.md#L40
+vcv-models	catalog	list_installed_models	a95f1679171cde23ad070f606b78e53c3398d494	https://github.com/ColonelKernel/vcv-rack-mcp/blob/main/README.md#L42
+vcv-models	inspect	describe_patch	a95f1679171cde23ad070f606b78e53c3398d494	https://github.com/ColonelKernel/vcv-rack-mcp/blob/main/README.md#L50
+sv-sharp	voices	list_voices	da215587e1e4ab488c1cf5e309ea608bab609edc	https://github.com/HertaTeam/Synthesizer-V-Sharp-MCP/blob/main/README.md#L13
+sv-sharp	song	read_song	da215587e1e4ab488c1cf5e309ea608bab609edc	https://github.com/HertaTeam/Synthesizer-V-Sharp-MCP/blob/main/README.md#L15
+sv-sharp	status	app_status	da215587e1e4ab488c1cf5e309ea608bab609edc	https://github.com/HertaTeam/Synthesizer-V-Sharp-MCP/blob/main/README.md#L17
+cardinal-osc	catalog	get_available_modules	6028ca697bb4ee6b73c5ca02fd9669fda8a00c09	https://github.com/akx/cardinal-mcp/blob/master/cardinal_mcp.py#L24
+cardinal-osc	devices	get_modules	6028ca697bb4ee6b73c5ca02fd9669fda8a00c09	https://github.com/akx/cardinal-mcp/blob/master/cardinal_mcp.py#L33
+cardinal-osc	inputs	get_module_inputs	6028ca697bb4ee6b73c5ca02fd9669fda8a00c09	https://github.com/akx/cardinal-mcp/blob/master/cardinal_mcp.py#L42
+cardinal-osc	outputs	get_module_outputs	6028ca697bb4ee6b73c5ca02fd9669fda8a00c09	https://github.com/akx/cardinal-mcp/blob/master/cardinal_mcp.py#L51
+juce-osc			60b9c056e87f340f895f165862f91797bb5b4ac0	https://github.com/TYLERSFOSTER/MCPSynthController/blob/main/README.md
+surge-print	params	list_parameters	4c11fd9908d80d8e2ca4271cefd66c7597ea2c73	https://github.com/redsquidleader/surge-xt-mcp/blob/main/README.md#L78
+surge-print	inspect	get_parameter	4c11fd9908d80d8e2ca4271cefd66c7597ea2c73	https://github.com/redsquidleader/surge-xt-mcp/blob/main/README.md#L79
+surge-print	info	get_plugin_info	4c11fd9908d80d8e2ca4271cefd66c7597ea2c73	https://github.com/redsquidleader/surge-xt-mcp/blob/main/README.md#L97
+surge-print	cc	list_cc_names	4c11fd9908d80d8e2ca4271cefd66c7597ea2c73	https://github.com/redsquidleader/surge-xt-mcp/blob/main/README.md#L98
+surge-print	render	render_note	4c11fd9908d80d8e2ca4271cefd66c7597ea2c73	https://github.com/redsquidleader/surge-xt-mcp/blob/main/README.md#L84
+surge-print	chord	render_chord	4c11fd9908d80d8e2ca4271cefd66c7597ea2c73	https://github.com/redsquidleader/surge-xt-mcp/blob/main/README.md#L85
+sv-mac	status	synthv_status	7a78f47995972a3c19cc2a4fad97b06d0310d7d9	https://github.com/miyabisun/synthv-server/blob/main/README.md#L40
+sv-mac	song	synthv_get_project	7a78f47995972a3c19cc2a4fad97b06d0310d7d9	https://github.com/miyabisun/synthv-server/blob/main/README.md#L40
+sv-mac	tracks	synthv_list_tracks	7a78f47995972a3c19cc2a4fad97b06d0310d7d9	https://github.com/miyabisun/synthv-server/blob/main/README.md#L41
+sv-mac	notes	synthv_get_notes	7a78f47995972a3c19cc2a4fad97b06d0310d7d9	https://github.com/miyabisun/synthv-server/blob/main/README.md#L42
+sv-mac	params	synthv_get_parameter	7a78f47995972a3c19cc2a4fad97b06d0310d7d9	https://github.com/miyabisun/synthv-server/blob/main/README.md#L43
+sv-copilot			6138bc3bd3ceac15f5e3ef6b5bf3a34f4ac16f8b	https://github.com/Criogaid/SVCopilot/blob/main/README.md
+sv-lhai	status	synthv_live_status	ee5a59c6729ff6731961b3e8b2f5eebcd0630657	https://github.com/ppzbr/lh-synthv-mcp/blob/main/README.md#L44
+sv-lhai	version	synthv_live_version	ee5a59c6729ff6731961b3e8b2f5eebcd0630657	https://github.com/ppzbr/lh-synthv-mcp/blob/main/README.md#L55
+sv-lhai	song	synthv_live_state	ee5a59c6729ff6731961b3e8b2f5eebcd0630657	https://github.com/ppzbr/lh-synthv-mcp/blob/main/README.md#L65
+sv-akd	status	akdagent_status	83a9995a6f7ddd6c45e3c553fabcf3df7ab72002	https://github.com/littleclock2/AKDAgent-Plugin/blob/main/plugins/akdagent-chatgpt-plugin/docs/clients.md#L44
+sv-akd	skill	akdagent_read_workflow	83a9995a6f7ddd6c45e3c553fabcf3df7ab72002	https://github.com/littleclock2/AKDAgent-Plugin/blob/main/plugins/akdagent-chatgpt-plugin/docs/clients.md#L36
+sv-akd	reference	akdagent_read_reference	83a9995a6f7ddd6c45e3c553fabcf3df7ab72002	https://github.com/littleclock2/AKDAgent-Plugin/blob/main/plugins/akdagent-chatgpt-plugin/docs/clients.md#L36
+sv-assistant	status	status	da67f2b9dcf8b54a907ae65f3e30df91ecbc42aa	https://github.com/blockshy/synthv-assistant/blob/main/README.md#L77
+sv-assistant	song	get_project	da67f2b9dcf8b54a907ae65f3e30df91ecbc42aa	https://github.com/blockshy/synthv-assistant/blob/main/README.md#L77
+sv-assistant	focus	get_selection	da67f2b9dcf8b54a907ae65f3e30df91ecbc42aa	https://github.com/blockshy/synthv-assistant/blob/main/README.md#L77
+sv-assistant	params	get_parameter_catalog	da67f2b9dcf8b54a907ae65f3e30df91ecbc42aa	https://github.com/blockshy/synthv-assistant/blob/main/README.md#L77
+bespoke	status	ping	d76e25961662d0fab36727c39dd1844f027e4e00	https://github.com/adamribaudo/bespoke-mcp/blob/main/README.md#L113
+bespoke	inspect	dump_patch	d76e25961662d0fab36727c39dd1844f027e4e00	https://github.com/adamribaudo/bespoke-mcp/blob/main/README.md#L113
+bespoke	devices	list_modules	d76e25961662d0fab36727c39dd1844f027e4e00	https://github.com/adamribaudo/bespoke-mcp/blob/main/README.md#L113
+bespoke	plugins	list_plugins	d76e25961662d0fab36727c39dd1844f027e4e00	https://github.com/adamribaudo/bespoke-mcp/blob/main/README.md#L115
+bespoke	params	get_plugin_parameters	d76e25961662d0fab36727c39dd1844f027e4e00	https://github.com/adamribaudo/bespoke-mcp/blob/main/README.md#L116
+postfader	status	session_get_capabilities	cad6629dab4a1a37f762dd24711ffc4142a5958a	https://github.com/synopsys0/postfader-fl-studio-mcp/blob/main/docs/tools.md#L41
+postfader	song	project_get_summary	cad6629dab4a1a37f762dd24711ffc4142a5958a	https://github.com/synopsys0/postfader-fl-studio-mcp/blob/main/docs/tools.md#L43
+postfader	tracks	mixer_list_tracks	cad6629dab4a1a37f762dd24711ffc4142a5958a	https://github.com/synopsys0/postfader-fl-studio-mcp/blob/main/docs/tools.md#L62
+postfader	plugins	plugin_list_loaded	cad6629dab4a1a37f762dd24711ffc4142a5958a	https://github.com/synopsys0/postfader-fl-studio-mcp/blob/main/docs/tools.md#L103
+postfader	params	plugin_list_parameters	cad6629dab4a1a37f762dd24711ffc4142a5958a	https://github.com/synopsys0/postfader-fl-studio-mcp/blob/main/docs/tools.md#L104
+postfader	notes	piano_roll_read_notes	cad6629dab4a1a37f762dd24711ffc4142a5958a	https://github.com/synopsys0/postfader-fl-studio-mcp/blob/main/docs/tools.md#L179
+logician			e6825a096e16bf71fc7cf3b423d55c270500d705	https://github.com/BanneBanning/logician-mcp/blob/main/README.md
+reaper-twelve	song	get_project_summary	9f5fbd19f7215743a72b13398929bbe5b1c6718b	https://github.com/TwelveTake-Studios/reaper-mcp/blob/main/README.md#L501
+reaper-twelve	tracks	get_all_tracks	9f5fbd19f7215743a72b13398929bbe5b1c6718b	https://github.com/TwelveTake-Studios/reaper-mcp/blob/main/README.md#L354
+reaper-twelve	params	get_fx_params	9f5fbd19f7215743a72b13398929bbe5b1c6718b	https://github.com/TwelveTake-Studios/reaper-mcp/blob/main/README.md#L404
+reaper-twelve	presets	get_fx_presets	9f5fbd19f7215743a72b13398929bbe5b1c6718b	https://github.com/TwelveTake-Studios/reaper-mcp/blob/main/README.md#L407
+reaper-twelve	meter	get_track_peak	9f5fbd19f7215743a72b13398929bbe5b1c6718b	https://github.com/TwelveTake-Studios/reaper-mcp/blob/main/README.md#L368
+reaper-twelve	render	render_stems	9f5fbd19f7215743a72b13398929bbe5b1c6718b	https://github.com/TwelveTake-Studios/reaper-mcp/blob/main/README.md#L295
+unidaw	catalog	unidaw_ops	1b5f4a2845fd98a733b02a893d362ddf48861837	https://github.com/unihad/unidaw/blob/main/README.md#L126
+soniq	inspect	read_vst_schema	b75b7e248beffd0a05d652db40dc84a426e9b144	https://github.com/enkerewpo/soniq/blob/main/README.md#L76
+soniq	params	read_vst_params	b75b7e248beffd0a05d652db40dc84a426e9b144	https://github.com/enkerewpo/soniq/blob/main/README.md#L76
+live-jt	status	ableton_get_status	282c55a62dcf3224e578e67347cbc0872e5bc007	https://github.com/jterratsdev/ableton-live-mcp/blob/main/README.md#L34
+live-jt	song	ableton_get_project	282c55a62dcf3224e578e67347cbc0872e5bc007	https://github.com/jterratsdev/ableton-live-mcp/blob/main/README.md#L35
+live-jt	risk	ableton_list_risk_policy	282c55a62dcf3224e578e67347cbc0872e5bc007	https://github.com/jterratsdev/ableton-live-mcp/blob/main/README.md#L54
+live-jt	plans	ableton_list_workflow_plans	282c55a62dcf3224e578e67347cbc0872e5bc007	https://github.com/jterratsdev/ableton-live-mcp/blob/main/README.md#L56
+reaper-ab	catalog	reaper_describe	b8a2d35340fcf3debbcf5c7913b97873c0d2cee6	https://github.com/SarutobiSasuke8/reaper-mcp/blob/main/README.md#L7
+reaper-ab	inspect	reaper_get	b8a2d35340fcf3debbcf5c7913b97873c0d2cee6	https://github.com/SarutobiSasuke8/reaper-mcp/blob/main/README.md#L12
+reaper-ab	measure	reaper_analyze	b8a2d35340fcf3debbcf5c7913b97873c0d2cee6	https://github.com/SarutobiSasuke8/reaper-mcp/blob/main/README.md#L18
+cubase-tw	status	cubase_status	89fe87b1e2aa7a3b98e7d8b134dc49770433eb0f	https://github.com/impalah/trackwright/blob/main/docs/manual/04-tools.md#L26
+cubase-tw	song	cubase_get_project	89fe87b1e2aa7a3b98e7d8b134dc49770433eb0f	https://github.com/impalah/trackwright/blob/main/docs/manual/04-tools.md#L128
+cubase-tw	tracks	cubase_list_tracks	89fe87b1e2aa7a3b98e7d8b134dc49770433eb0f	https://github.com/impalah/trackwright/blob/main/docs/manual/04-tools.md#L16
+cubase-tw	focus	cubase_get_selected_channel	89fe87b1e2aa7a3b98e7d8b134dc49770433eb0f	https://github.com/impalah/trackwright/blob/main/docs/manual/04-tools.md#L93
+cubase-tw	plugins	cubase_list_available_plugins	89fe87b1e2aa7a3b98e7d8b134dc49770433eb0f	https://github.com/impalah/trackwright/blob/main/docs/manual/04-tools.md#L102
+cubase-tw	params	cubase_list_parameters	89fe87b1e2aa7a3b98e7d8b134dc49770433eb0f	https://github.com/impalah/trackwright/blob/main/docs/manual/04-tools.md#L107
+live-worm	song	get_session_overview	99a552269fb00b1fab5c8a2321bc0d50d7e58373	https://github.com/ntworm/ableton-mcp-server/blob/main/README.md#L270
+live-worm	tracks	get_track_list	99a552269fb00b1fab5c8a2321bc0d50d7e58373	https://github.com/ntworm/ableton-mcp-server/blob/main/README.md#L271
+live-worm	devices	get_device_list	99a552269fb00b1fab5c8a2321bc0d50d7e58373	https://github.com/ntworm/ableton-mcp-server/blob/main/README.md#L271
+live-worm	params	list_device_params	99a552269fb00b1fab5c8a2321bc0d50d7e58373	https://github.com/ntworm/ableton-mcp-server/blob/main/README.md#L271
+live-worm	notes	get_clip_notes	99a552269fb00b1fab5c8a2321bc0d50d7e58373	https://github.com/ntworm/ableton-mcp-server/blob/main/README.md#L271
+air	instances	list_instances		https://air.planetary.music/manual
+rackwright	status	rack_status		https://tavlas.xyz/rackwright
+rackwright	plugins	find_plugins		https://tavlas.xyz/rackwright
+rackwright	params	plugin_controls		https://tavlas.xyz/rackwright
+rackwright	measure	measure_audio		https://tavlas.xyz/rackwright
+rackwright	compare	compare_audio		https://tavlas.xyz/rackwright
+rackwright	render	process_audio		https://tavlas.xyz/rackwright
+fl-tw	status	flp_status		https://tavlas.xyz/trackwright
+fl-tw	song	read_project		https://tavlas.xyz/trackwright
+fl-tw	mixer	read_mixer		https://tavlas.xyz/trackwright
+fl-tw	arrangement	read_arrangement		https://tavlas.xyz/trackwright
+fl-tw	notes	read_notes		https://tavlas.xyz/trackwright
+pw-serum-1	status	serum_status		https://tavlas.xyz/serum-1
+pw-serum-1	params	list_parameters		https://tavlas.xyz/serum-1
+pw-serum-1	inspect	read_preset		https://tavlas.xyz/serum-1
+pw-serum-1	search	search_presets		https://tavlas.xyz/serum-1
+pw-serum-1	tables	list_wavetables		https://tavlas.xyz/serum-1
+pw-serum-1	render	preview_preset		https://tavlas.xyz/serum-1
+pw-serum-2	status	serum_status		https://tavlas.xyz/
+pw-serum-2	params	list_parameters		https://tavlas.xyz/
+pw-serum-2	inspect	read_preset		https://tavlas.xyz/
+pw-serum-2	search	search_presets		https://tavlas.xyz/
+pw-serum-2	tables	list_wavetables		https://tavlas.xyz/
+pw-serum-2	render	preview_preset		https://tavlas.xyz/
+pw-vital	status	vital_status		https://tavlas.xyz/vital
+pw-vital	params	list_controls		https://tavlas.xyz/vital
+pw-vital	inspect	read_preset		https://tavlas.xyz/vital
+pw-vital	search	search_library		https://tavlas.xyz/vital
+pw-vital	compare	compare_presets		https://tavlas.xyz/vital
+pw-vital	render	preview_preset		https://tavlas.xyz/vital
+groovewright	status	midi_status		https://tavlas.xyz/groovewright
+groovewright	notes	read_midi		https://tavlas.xyz/groovewright
+groovewright	song	show_song		https://tavlas.xyz/groovewright
+groovewright	search	find_sounds		https://tavlas.xyz/groovewright
+midiflow				https://www.midiflow.pro/

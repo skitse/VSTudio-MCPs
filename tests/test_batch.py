@@ -201,3 +201,64 @@ def test_pagination():
             return SimpleNamespace(tools=[cursor], nextCursor="more" if cursor is None else None)
 
     assert asyncio.run(modules.list_upstream(Client())) == [None, "more"]
+
+
+def test_extension_keeps_its_own_vocabulary_on_one_provider(tmp_path):
+    (tmp_path / "config.toml").write_text(
+        '[modules.betterfl]\nallow=["fl_serum_params","fl_fabfilter_params"]'
+    )
+    for profile, op in [("fl-serum", "fl_serum_params"), ("fl-fabfilter", "fl_fabfilter_params")]:
+        name, cfg, calls, desc = modules.prepare(profile, [dict(tool="@params")])
+        assert name == "betterfl" and calls[0]["tool"] == op
+    with pytest.raises(ValueError, match="allowed"):
+        modules.prepare("fl-playbox", [dict(tool="@search")])
+
+
+def test_explicit_song_bars_are_aligned_to_window():
+    from vstudio.song import arrange
+
+    original, _, _ = arrange(changes={"bpm": 137, "meter": [7, 8]}, first=3, bars=3, mode="window")
+    spec = dict(revision=original["revision"], first=4, bars=2)
+    text, _ = run(spec)
+    assert text["song_bars"] == [4, 5]
+    offset = round(3 * 3.5 * 60 / 137 * RATE) - original["start_frame"]
+    ref = sf.read(Path(original["folder"]) / "mix.wav", dtype="float32")[0]
+    observed = sf.read(Path(text["folder"]) / "A.wav", dtype="float32")[0]
+    np.testing.assert_array_equal(observed, ref[offset:])
+    with pytest.raises(ValueError, match="outside this print"):
+        run(spec | {"first": 2})
+    with pytest.raises(ValueError, match="either song bars"):
+        run(spec | {"seconds": 2})
+    recall, _ = run(dict(recall=text["run"]))
+    assert recall["song_bars"] == [4, 5] and recall["stats"]["plugin_calls"] == 0
+
+
+def test_budget_is_based_on_printed_material(tmp_path):
+    (tmp_path / "config.toml").write_text("batch_track_seconds=4")
+    spec = dict(
+        seconds=1,
+        tracks={"K": {"source": "drums"}, "L": {"source": "lead"}},
+        mixes={"a": {}, "b": {"K": {"db": -2}}},
+    )
+    assert run(spec)[0]["stats"]["printed_stems"] == 2
+    spec["mixes"]["b"]["K"] = {"chain": [{"plugin": "@drive"}]}
+    with pytest.raises(ValueError, match="print-seconds"):
+        run(spec)
+
+
+def test_recall_large_song_tracks_without_rendering(monkeypatch):
+    from vstudio import song
+
+    original, _, _ = song.arrange(
+        changes={
+            "sections": {"Loop": 4},
+            "tracks": {
+                f"Note {i}": {"parts": {}, "group": "Rhythm" if i % 2 == 1 else "Keys"}
+                for i in range(84)
+            },
+        },
+        mode="score",
+    )
+    monkeypatch.setattr(song.production, "render", lambda *args: pytest.fail("rerendered"))
+    page = song.track_page(original["revision"], "rhythm", 32)
+    assert page["total"] == 42 and len(page["rows"]) == 10 and page["rows"][0][0] == "Note 65"

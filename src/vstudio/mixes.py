@@ -52,6 +52,10 @@ class Stem(Model):
     notes: list[tuple[int, float, float, int]] | None = Field(None, min_length=1, max_length=32768)
     offset: float | None = Field(None, ge=0, le=86400)
 
+    def print_key(self):
+        # Fader, pan and mute are applied after the common audio print.
+        return self.model_dump_json(exclude={"db", "pan", "mute"})
+
     @model_validator(mode="after")
     def valid(self):
         if self.source == "midi" and not self.chain:
@@ -82,6 +86,8 @@ class Stem(Model):
 class Batch(Model):
     jobs: dict[Key, Task] = Field(default_factory=dict, max_length=128)
     revision: str | None = Field(None, pattern="^" + RUN + "$")
+    first: int | None = Field(None, ge=1, le=1024)
+    bars: int | None = Field(None, ge=1, le=1024)
     tracks: dict[Key, Stem] = Field(default_factory=dict, max_length=256)
     mixes: dict[Key, dict[Key, dict]] = Field(default_factory=dict, max_length=128)
     points: list[Point] = Field(default_factory=list, max_length=128)
@@ -102,6 +108,11 @@ class Batch(Model):
 
     @model_validator(mode="after")
     def validate_request(self):
+        if self.first is not None or self.bars is not None:
+            if not self.revision or self.first is None or self.bars is None:
+                raise ValueError("Use first and bars together with an arrangement revision")
+            if {"offset", "seconds"} & self.model_fields_set:
+                raise ValueError("Choose either song bars or print-relative seconds and offset")
         if any(":" in name for name in self.jobs):
             raise ValueError("Use job names without colons")
         if self.recall:
@@ -125,28 +136,56 @@ class Batch(Model):
         return self
 
 
+def song_window(plan):
+    """Translate absolute bar numbers into the revision's local sample clock."""
+    if not plan.revision:
+        return plan
+    manifest = json.loads((run_dir(plan.revision) / "manifest.json").read_text())
+    if manifest.get("mode") == "score":
+        raise ValueError("Score-only revision has no stems. Render a window first.")
+    bpm = manifest["bpm"]
+    changes = {} if "bpm" in plan.model_fields_set else {"bpm": bpm}
+    if plan.first is not None:
+        num, den = manifest.get("meter", [4, 4])
+        bar = num * 4 / den * 60 / bpm
+        start = round((plan.first - 1) * bar * RATE)
+        end = round((plan.first - 1 + plan.bars) * bar * RATE)
+        offset = start - manifest.get("start_frame", 0)
+        seconds = (end - start) / RATE
+        frames = manifest.get("frames", round(sum(manifest["sections"].values()) * bar * RATE))
+        if offset < 0 or offset + end - start > frames:
+            raise ValueError("Requested bars outside this print. Render them with arrange first.")
+        if not 0.5 <= seconds <= 180:
+            raise ValueError("Choose a bar range lasting 0.5..180 seconds")
+        changes.update(offset=offset / RATE, seconds=seconds)
+    return plan.model_copy(update=changes)
+
+
 def stage_plan(plan):
     tracks = dict(plan.tracks)
     if plan.revision:
         folder = run_dir(plan.revision)
         manifest = json.loads((folder / "manifest.json").read_text())
+        if manifest.get("mode") == "score":
+            raise ValueError("Score-only revision has no stems. Render a window first.")
         for name, entry in manifest["tracks"].items():
             tracks.setdefault(name, Stem(source=str(folder / entry["stem"])))
     if not tracks:
         return {}
     patches = plan.mixes or {"Original": {}}
     budget = float(settings().get("batch_track_seconds", 1200))
-    cost = len(tracks) * len(patches) * plan.seconds
-    if not math.isfinite(budget) or not 0 < budget <= 7200 or cost > budget:
-        raise ValueError(
-            f"{cost:g} track-seconds requested, budget {budget:g}. Shorten the window or adjust batch_track_seconds (up to 7200)."
-        )
+    if not math.isfinite(budget) or not 0 < budget <= 7200:
+        raise ValueError("Set batch_track_seconds within 0..7200")
+    unique = set()
+    keys = {name: t.print_key() for name, t in tracks.items()}
     variants = {}
     for label, changes in patches.items():
         if unknown := changes.keys() - tracks.keys():
             raise ValueError(f"Unknown track in mix {label}: {sorted(unknown)}")
         mix = {n: t.change(changes[n]) if n in changes else t for n, t in tracks.items()}
-        for t in mix.values():
+        for name, t in mix.items():
+            if not t.mute:
+                unique.add(t.print_key() if name in changes else keys[name])
             if t.source.startswith("$"):
                 job, sep, idx = t.source[1:].partition(":")
                 if job not in plan.jobs or (sep and (not idx.isdecimal() or int(idx) < 1)):
@@ -154,6 +193,11 @@ def stage_plan(plan):
             if t.source == "midi":
                 note_events(t.notes, plan.bpm, plan.seconds)
         variants[label] = mix
+        cost = (len(unique) + len(patches)) * plan.seconds
+        if cost > budget:
+            raise ValueError(
+                f"{cost:g} print-seconds requested, budget {budget:g}. Shorten the window or adjust batch_track_seconds (up to 7200)."
+            )
     validate_points(plan.points, tracks, plan.seconds)
     return variants
 
@@ -224,7 +268,7 @@ def mixdown(plan, variants, results, root):
     indices = {}
     for mix in variants.values():
         for stem in mix.values():
-            key = stem.model_dump_json(exclude={"db", "pan", "mute"})
+            key = stem.print_key()
             if not stem.mute and key not in indices:
                 indices[key] = len(stems)
                 stems.append(resolve_source(stem, results))
@@ -246,7 +290,7 @@ def mixdown(plan, variants, results, root):
         for name, stem in variants[label].items():
             if stem.mute:
                 continue
-            n = indices[stem.model_dump_json(exclude={"db", "pan", "mute"})]
+            n = indices[stem.print_key()]
             _, x, values = states[n]
             if not np.isfinite(x).all():
                 raise ValueError("Invalid audio samples")
@@ -290,6 +334,8 @@ def mixdown(plan, variants, results, root):
             for name, task in plan.jobs.items()
         },
         revision=plan.revision,
+        first=plan.first,
+        bars=plan.bars,
         bpm=plan.bpm,
     )
 
@@ -333,6 +379,8 @@ def audition(folder, data, plan, key):
         points=[p.model_dump() for p in points],
         stats=data["stats"] if not plan.recall else {"plugin_calls": 0, "recalled": True},
     )
+    if data.get("first"):
+        result["song_bars"] = [data["first"], data["first"] + data["bars"] - 1]
     if not plan.blind:
         result["slots"] = {s: data["slots"][s] for s in slots}
     result["folder"] = str(run_dir(key))
@@ -388,6 +436,7 @@ def print_mixes(plan, variants, results):
 
 async def run(plan: Batch):
     t = time.monotonic()
+    plan = song_window(plan)
     variants = {} if plan.recall else stage_plan(plan)
     results = await fanout(plan.jobs)
     failed = any(

@@ -140,6 +140,8 @@ def prepare(name, calls=None, describe=None, chars=2400):
         if not name:
             raise ValueError("Set active_daw to one configured module ID")
     name = conf.get("aliases", {}).get(name, name)
+    profile = name
+    name = registry().get(profile, {}).get("provider", profile)
     if name not in config:
         raise ValueError(f"Module is not configured. Choose from {list(config)}")
     cfg = config[name]
@@ -150,12 +152,27 @@ def prepare(name, calls=None, describe=None, chars=2400):
         raise ValueError("Use 1..128 operations and 200..120000 output characters")
     if describe:
         tool, _, pointer = describe.partition("#")
-        describe = (resolve(name, tool), pointer)
+        describe = (resolve(profile, tool, conf), pointer)
     if calls:
-        calls = [dict(c, tool=resolve(name, c.get("tool"))) for c in calls]
+        calls = [dict(c, tool=resolve(profile, c.get("tool"), conf)) for c in calls]
     for c in calls or []:
         if c.get("tool") not in allowed or not isinstance(c.get("args", {}), dict):
             raise ValueError(f"Expected an allowed tool and argument object. Allowed: {allowed}")
+        if (
+            name == "ableton-plus"
+            and c["tool"]
+            not in {
+                "get_session_info",
+                "get_remote_script_info",
+                "get_device_parameters",
+                "get_clip_notes",
+                "get_track_info",
+                "get_arrangement_clips",
+                "get_target_identity",
+            }
+            and "params" not in c.get("args", {})
+        ):
+            c["args"] = {"params": c.get("args", {})}
     return name, cfg, calls, describe
 
 
@@ -198,7 +215,11 @@ async def list_upstream(client):
 
 
 async def batch(name, calls=None, describe=None, chars=2400, *, raw_notes=False):
-    if not calls and name not in settings().get("modules", {}) and name in registry():
+    if (
+        not calls
+        and name in registry()
+        and registry()[name]["provider"] not in settings().get("modules", {})
+    ):
         return dict(configured=False, **registry()[name])
     resolved = prepare(name, calls, describe, chars)
     return await execute(*resolved, chars=chars, raw_notes=raw_notes)
@@ -262,6 +283,10 @@ async def perform(client, cfg, calls, chars, raw_notes=False):
                 if set(value) == {"result"}:
                     value = value["result"]
                 text = value if isinstance(value, str) else json.dumps(value)
+            if not error and "grid" in c:
+                from .ableton import context
+
+                text = json.dumps(context(json.loads(text), c["grid"]))
             if not error and c.get("filter"):
                 payload = json.loads(text)
                 fields = payload.get("device", payload)["parameters"]

@@ -1,6 +1,6 @@
 [project]
 name = "vstudio-mcps"
-version = "0.2.0"
+version = "0.3.0"
 license = "GPL-3.0-only"
 description = "Multimodal AI music arrangement, DAW bridges and VST3 listening over MCP"
 requires-python = ">=3.11"

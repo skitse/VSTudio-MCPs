@@ -1,0 +1,35 @@
+name: Connect a DAW or plugin MCP
+description: Suggest a provider, share an integration result or correct the support matrix.
+title: "[Module] "
+body:
+  - type: input
+    id: target
+    attributes:
+      label: DAW, plugin or existing profile ID
+      placeholder: "Example: Serum 2 in FL Studio, fl-serum"
+    validations:
+      required: true
+  - type: input
+    id: upstream
+    attributes:
+      label: Upstream tool reference or documentation URL
+  - type: dropdown
+    id: observation
+    attributes:
+      label: What did you see?
+      options:
+        - Idea or documentation only
+        - Server listed the tool
+        - Read back data from a fixture
+        - Read back data from the real DAW
+        - Rendered audio
+        - Could not connect or tool failed
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Versions, permissions and minimal steps
+      description: Include OS and plugin format. Remove keys and private project information.
+    validations:
+      required: true

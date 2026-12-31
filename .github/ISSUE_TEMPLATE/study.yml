@@ -1,0 +1,23 @@
+name: Share a genre or production idea
+description: Suggest a new skill or a musical role for an existing study. 中文也可以。
+title: "[Study] "
+body:
+  - type: input
+    id: style
+    attributes:
+      label: Genre and musical role
+      placeholder: "Example: UK garage percussion for an existing break"
+    validations:
+      required: true
+  - type: textarea
+    id: listen
+    attributes:
+      label: What should we hear?
+      description: Tell us which beat or musical interaction to focus on. Original note ideas are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Optional tutorial URL, timestamps and your own observations
+      description: No third-party audio, video, preset files or personal information.

@@ -24,7 +24,15 @@ prefer to leave the DAW disconnected.
 | REAPER, Bitwig, Pro Tools, Studio One, Fender Studio Pro | [Separate provider profiles](catalog.md) for transport, tracks or plugins | MIDI and stems, DAWproject where supported |
 | Other workstations and trackers | Search `catalog`, or configure your own MCP | Use an interchange format supported by the destination |
 
-## Read three sources into a single song
+## Stay in one DAW
+
+Set `active_daw` above the TOML tables when more than one DAW bridge is configured.
+Ask VSTudio for `module(name="daw", describe="@song")` if the chosen entry has a song alias.
+Independent plugin MCPs stay available through their own IDs. To import a single selection,
+use the matching typed reader ID below. The [support matrix](support.md) records the
+difference between command templates and local tests.
+
+## Optional import from several sources
 
 Pass this to `arrange` after configuring the individual readers. You can also request
 just one entry. Give the common BPM explicitly. Each clip's time origin must match the

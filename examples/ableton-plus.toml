@@ -1,0 +1,16 @@
+# Use with the optional, separately staged upstream bridge described in docs/ableton.md.
+# This is an example, not an installer. Point both paths to the checked out PR.
+active_daw = "ableton-plus"
+
+[modules.ableton-plus]
+command = "/absolute/path/to/ableton-mcp/.venv/bin/python"
+args = ["-m","MCP_Server.server"]
+cwd = "/absolute/path/to/ableton-mcp"
+env = {DISABLE_TELEMETRY = "1", ABLETON_MCP_HOST = "127.0.0.1"}
+allow = [
+  "get_remote_script_info", "get_session_info", "get_view", "get_tracks_overview",
+  "get_transport", "get_notes", "get_clip_info", "get_signal_path", "get_device_chain",
+  "get_device_routing", "get_device_parameters", "get_automation_overrides", "get_mixer_state",
+  "get_track_meters", "get_clip_envelope", "get_rack", "get_grooves", "get_warp_markers",
+  "get_take_lanes", "get_undo_state", "get_scenes",
+]

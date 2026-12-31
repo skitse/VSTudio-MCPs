@@ -40,6 +40,14 @@ Use a real `arrange` revision or use `tracks` with named inputs. Revision stems 
 contain the earlier effects and gains. New stages process these printed stems. Nothing is
 written into your open DAW. Omit the OTT example if it is not installed.
 
+For musically aligned comparisons, use `first` and `bars` instead of `seconds` and `offset`.
+Bar positions are absolute within the song, even when the printed WAV starts midway through
+the arrangement. Seconds are relative to the printed WAV. For a revision, the project BPM
+applies unless you specify a BPM for additional MIDI. An out-of-range request is rejected
+before any external job starts. See [Relay Bloom](layers.md) for a working example.
+A printed return stays as it was when the arrangement was rendered. Recalculate its sends
+by branching the arrangement.
+
 A track accepts `source`, `chain`, `db`, `pan`, `mute`, optional `offset` and MIDI `notes`.
 Source choices are the [play sources](listening.md) plus provider WAVs. Use an existing
 song, your own allowed file paths or e.g. `{"rhythm":{"source":"drums"},"lead":{"source":"lead"}}`.
@@ -100,7 +108,8 @@ the mix. Completed jobs are not rolled back. Never retry a DAW edit without chec
 
 Configure top-level settings in `~/.config/vstudio-mcps/config.toml` before any TOML tables.
 Defaults are `provider_slots = 3`, `workers = 2`, `inline_seconds = 36`,
-`batch_track_seconds = 1200`. The last is a conservative estimate of
-tracks × proposed mixes × seconds. Exceeding the inline limit keeps full mix files on disk
+`batch_track_seconds = 1200`. The last estimates the cost of
+(unique unmuted audio prints + mix files) × seconds. Identical paths with different volume
+or pan reuse audio. CPU work for summing each mix still scales with track count. Exceeding the inline limit keeps full mix files on disk
 and returns a hint to recall a subset, avoiding an oversized response. The server does
 not decide which mix is best. Check [provider policy](modules.md) before granting access.

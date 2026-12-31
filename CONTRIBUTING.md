@@ -75,3 +75,58 @@ rerun the check or remove its previous report. Copy the output of
 `uv run vstudio plugins --table en` and `uv run vstudio plugins --table zh` between the checks
 markers in the two compatibility guides. CI detects drift. No plugin binary or personal audio
 belongs in the index.
+
+## Add a genre study
+
+Start with [UK garage](src/vstudio/skills/vstudio-uk-garage) or
+[drum and bass](src/vstudio/skills/vstudio-drum-and-bass). Use a new
+`vstudio-<id>` directory. Make the ID in the folder, skill name and JSON agree.
+A useful small contribution contains the following.
+
+- A `SKILL.md` with one musical idea, a question you can answer by listening, a short
+  `arrange` example and a second example for borrowing a role on an existing section.
+- An original `assets/pattern.json` with separable roles, a key, an example tempo and notes.
+  Each event is [MIDI pitch, start in quarter notes, duration in quarter notes, velocity].
+  Leave room for different instrumentation and tempi. The agent can use the guide by itself.
+- An `agents/openai.yaml` descriptor following the other studies. The server uses the
+  JSON asset and reads only the requested guide. It never runs a skill's scripts.
+- A four-bar preview in `docs/audio/<id>.mp3`. Bundle only patterns you can share.
+  Run `uv run python scripts/styles.py --audio` with FFmpeg to regenerate previews.
+  Only include changes to the studies you worked on in your PR.
+
+If you learned the idea from a tutorial, include a URL, the actual time range and
+the observation in `sources`. Use `kind` values `observed`, `interpretation` or
+`reproduced`. The other fields are `url`, `start` and `end` in seconds and a brief
+`claim` in your own words. Do not submit the video, its transcript, the producer's
+MIDI, ripped audio or a commercial patch. Avoid attributing your own choices to the
+teacher. We welcome contributions in English or Chinese.
+
+## Keep the directory in sync
+
+For each new profile also add one row per alias to
+[tool-sources.tsv](docs/research/tool-sources.tsv). Link directly to a source file or
+manual that actually names the operation. An optional GitHub file blob SHA identifies the
+version you inspected. A discovery-only row leaves capability and tool blank.
+Use `via:provider-id` as the launcher for a plugin extension that shares an existing backend.
+[The BetterFL example](docs/modules.md#a-single-connection-can-serve-multiple-vst-modules)
+shows why the allowlist belongs to the backend. Please include the host, OS, edition and
+any separate subscription or companion requirement.
+
+If you ran a real check, submit the minimal input, an anonymized result and a suggested
+entry in [provider_checks.json](src/vstudio/provider_checks.json). Distinguish tool listing,
+a data read, audio received and fixture-only adapter tests. The [search snapshot](docs/research/README.md)
+is historical. New contributions do not need to appear in that snapshot.
+
+Regenerate the affected indexes and test them from a checkout with `uv sync --locked`.
+
+```sh
+uv run vstudio directory > docs/catalog.md
+uv run python scripts/styles.py
+uv run python scripts/support.py
+uv run python scripts/explorer.py
+uv run pytest -q
+```
+
+Open `docs/index.html` locally to check tab counts, filters and playback. To share one
+standalone offline file with all original audio embedded, use
+`uv run python scripts/explorer.py --portable /your/output/Studio.html`.
