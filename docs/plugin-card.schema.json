@@ -1,0 +1,118 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "id": {
+      "maxLength": 2048,
+      "pattern": "^[a-z0-9][a-z0-9-]{0,59}$",
+      "title": "Id",
+      "type": "string"
+    },
+    "plugin": {
+      "maxLength": 2048,
+      "pattern": "^([^/\\\\]+\\.(vst3|component)|@(delay|room|drive|filter))$",
+      "title": "Plugin",
+      "type": "string"
+    },
+    "member": {
+      "anyOf": [
+        {
+          "maxLength": 2048,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Member"
+    },
+    "source": {
+      "enum": [
+        "demo",
+        "drums",
+        "lead",
+        "bed",
+        "midi"
+      ],
+      "title": "Source",
+      "type": "string"
+    },
+    "listen_for": {
+      "maxLength": 280,
+      "minLength": 10,
+      "title": "Listen For",
+      "type": "string"
+    },
+    "controls": {
+      "additionalProperties": {
+        "maxLength": 2048,
+        "type": "string"
+      },
+      "maxProperties": 24,
+      "minProperties": 1,
+      "propertyNames": {
+        "maxLength": 2048
+      },
+      "title": "Controls",
+      "type": "object"
+    },
+    "recipe": {
+      "additionalProperties": {
+        "items": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "maxLength": 2048,
+              "type": "string"
+            }
+          ]
+        },
+        "type": "array"
+      },
+      "maxProperties": 6,
+      "minProperties": 1,
+      "propertyNames": {
+        "maxLength": 2048
+      },
+      "title": "Recipe",
+      "type": "object"
+    },
+    "helpers": {
+      "items": {
+        "maxLength": 2048,
+        "type": "string"
+      },
+      "maxItems": 6,
+      "title": "Helpers",
+      "type": "array"
+    },
+    "tested": {
+      "maxLength": 150,
+      "minLength": 3,
+      "title": "Tested",
+      "type": "string"
+    }
+  },
+  "required": [
+    "version",
+    "id",
+    "plugin",
+    "source",
+    "listen_for",
+    "controls",
+    "recipe",
+    "tested"
+  ],
+  "title": "Card",
+  "type": "object"
+}

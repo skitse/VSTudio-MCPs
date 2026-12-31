@@ -1,0 +1,11 @@
+{
+  "source": "lead", "seconds": 2.4, "bed": "bed", "bed_db": -9,
+  "takes": [
+    {},
+    {"chain": [
+      {"plugin":"@filter","sweep":{"cutoff_frequency_hz":[900,3200]}},
+      {"plugin":"@delay","params":{"feedback":0.25,"delay_seconds":0.321},"sweep":{"mix":[0.15,0.5]}}
+    ]}
+  ],
+  "repeat":true
+}

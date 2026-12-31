@@ -1,0 +1,7 @@
+{
+  "version":1,"id":"serum-2","plugin":"Serum2.vst3","member":"Serum 2","helpers":["serum"],"source":"midi",
+  "listen_for":"How wide can the lead get before the center loses focus? Compare with headphones.",
+  "controls":{"a_unison":"Oscillator A unison voices, 1–16"},
+  "recipe":{"a_unison":[1,4,7]},
+  "tested":"macOS arm64, Serum 2 VST3 instrument"
+}

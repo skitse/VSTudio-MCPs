@@ -1,0 +1,7 @@
+{
+  "version":1, "id":"ott", "plugin":"OTT.vst3", "helpers":["hph"], "source":"drums",
+  "listen_for":"At matched loudness, follow the hat tails between kicks. Do they add detail or smear the groove?",
+  "controls":{"depth":"Compression depth, percent 0–100","time":"Timing scale, percent 0–1000"},
+  "recipe":{"depth":[12,40,85]},
+  "tested":"macOS arm64, VST3. Same settings may produce different samples."
+}

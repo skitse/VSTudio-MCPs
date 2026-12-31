@@ -1,0 +1,7 @@
+{
+  "version":1,"id":"ott-au","plugin":"OTT.component","source":"drums",
+  "listen_for":"Compare kick attack and the density of the gaps between hats.",
+  "controls":{"depth":"Depth 0–100 in Audio Units"},
+  "recipe":{"depth":[15,60]},
+  "tested":"macOS arm64, OTT Audio Unit"
+}

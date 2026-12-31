@@ -1,0 +1,64 @@
+# Copy only the providers you want to ~/.config/vstudio-mcps/config.toml.
+# Replace absolute paths. A declaration trusts that program with your user permissions.
+workers = 2
+timeout = 45
+audio_roots = ["~/Music/My Excerpts"]
+card_dirs = ["~/Music/My Plugin Cards"]
+
+[modules.muser]
+command = "/path/to/muser-mcp"
+allow = ["list_instruments", "audition", "plugin_info", "list_plugin_params"]
+
+[modules.hph]
+command = "/path/to/hph"
+args = ["mcp"]
+allow = ["hph_inspect", "hph_render", "hph_list"]
+
+[modules.serum]
+command = "/path/to/serum-mcp"
+env = {SERUM_PRESETS_PATH = "/path/to/Presets/User"}
+allow = ["find_reference_presets", "describe_preset", "audition"]
+
+[modules.samples]
+command = "/path/to/daw-tools-mcp"
+allow = ["listen", "scan_samples", "make_audition_reel"]
+
+[modules.ableton]
+command = "/path/to/ableton-mcp"
+env = {DISABLE_TELEMETRY = "1"}
+allow = ["get_session_info", "get_device_parameters", "get_clip_notes"]
+
+# Optional starting points below. Check the provider version and operation names locally.
+[modules.sidechain]
+command = "/path/to/sidechain"
+args = ["--plugin","/path/to/YourSynth.vst3","--host-bin","/path/to/sidechain-host"]
+allow = ["render_and_measure"]
+
+[modules.nexus]
+command = "/path/to/nexus-mcp"
+args = ["--stdio"]
+allow = ["list_plugins", "load_plugin", "list_params", "render_audio"]
+
+[modules.carla]
+command = "/path/to/carla-mcp/.venv/bin/python"
+args = ["/path/to/carla-mcp/server.py"]
+allow = ["list_plugins", "get_plugin_info"]
+
+[modules.vst3]
+command = "/path/to/vst3-mcp-host"
+allow = []
+
+[modules.audioplugin]
+command = "/path/to/venv/bin/python"
+args = ["/path/to/audio-plugin-mcp/server.py"]
+allow = ["scan_plugins", "load_plugin", "batch_render"]
+
+[modules.plugshell]
+type = "plugshell"
+port = 8767
+allow = ["state", "params", "render"]
+
+[modules.plugprobe]
+type = "plugprobe"
+command = "/path/to/plugprobe"
+allow = ["inspect", "render"]

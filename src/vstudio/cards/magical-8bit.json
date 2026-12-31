@@ -1,0 +1,7 @@
+{
+  "version":1,"id":"magical-8bit","plugin":"Magical8bitPlug2.vst3","source":"midi",
+  "listen_for":"Which attack keeps the arcade edge without making short notes click?",
+  "controls":{"attack":"Attack seconds, 0–5","release":"Release seconds, 0–5"},
+  "recipe":{"attack":[0,0.018,0.065]},
+  "tested":"macOS arm64, Magical 8bit Plug 2 VST3"
+}

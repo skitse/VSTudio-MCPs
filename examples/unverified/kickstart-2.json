@@ -1,0 +1,7 @@
+{
+  "version":1,"id":"kickstart-2","plugin":"Kickstart 2.vst3","source":"bed",
+  "listen_for":"Does the ducking leave space for the attack? Check the pulse against your DAW before committing.",
+  "controls":{"mix":"Wet amount, 0–1. The plugin's internal tempo may differ from the MIDI clock."},
+  "recipe":{"mix":[0.2,0.55,0.9]},
+  "tested":"Unverified. Latest VST3 offline run silent on macOS arm64."
+}

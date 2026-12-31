@@ -1,0 +1,37 @@
+import argparse
+import asyncio
+import json
+from pathlib import Path
+
+from . import modules, profiles
+from .session import decide, render
+
+
+def main():
+    parser = argparse.ArgumentParser(prog="vstudio")
+    cmd = parser.add_subparsers(dest="op", required=True)
+    play = cmd.add_parser("play")
+    play.add_argument("profile", nargs="?", default="echo")
+    play.add_argument("--plan", type=Path)
+    pick = cmd.add_parser("choose")
+    pick.add_argument("run")
+    pick.add_argument("letter", nargs="?")
+    cmd.add_parser("check").add_argument("file", type=Path, nargs="?")
+    cmd.add_parser("draft").add_argument("plugin")
+    cmd.add_parser("probe").add_argument("module")
+    cmd.add_parser("schema")
+    a = parser.parse_args()
+    if a.op == "play":
+        args = json.loads(a.plan.read_text()) if a.plan else {"profile": a.profile}
+        item = render(profiles.session(**(args | {"inline": False})))[0]
+    elif a.op == "choose":
+        item = decide(a.run, a.letter)
+    elif a.op == "draft":
+        return print(profiles.scaffold(a.plugin))
+    elif a.op == "probe":
+        item = asyncio.run(modules.batch(a.module))
+    elif a.op == "schema":
+        item = profiles.Card.model_json_schema()
+    else:
+        item = profiles.read_card(a.file).model_dump() if a.file else list(profiles.cards())
+    print(json.dumps(item, indent=2, ensure_ascii=False))

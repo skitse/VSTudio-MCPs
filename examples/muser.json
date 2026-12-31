@@ -1,0 +1,8 @@
+{
+  "name": "muser",
+  "calls": [
+    {"tool":"audition","args":{"instrument":"synth.poly","hold_seconds":1.4,"tail_seconds":0.7,"out_dir":"$out"}},
+    {"tool":"audition","args":{"instrument":"synth.fm","hold_seconds":1.4,"tail_seconds":0.7,"out_dir":"$out"}}
+  ],
+  "compare":{"seconds":1.8,"repeat":true}
+}

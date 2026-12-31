@@ -1,0 +1,7 @@
+{
+  "version":1,"id":"echo","plugin":"@delay","source":"lead",
+  "listen_for":"Which echo answers the lead without covering its next note?",
+  "controls":{"delay_seconds":"Delay length in seconds","feedback":"Feedback 0–0.9","mix":"Wet contribution 0–1"},
+  "recipe":{"delay_seconds":[0.107,0.321],"feedback":[0.22],"mix":[0.32,0.52]},
+  "tested":"Built-in Pedalboard delay. No third-party plugin needed."
+}

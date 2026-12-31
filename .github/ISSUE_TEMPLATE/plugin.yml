@@ -1,0 +1,34 @@
+name: Share a plugin trick or request a helper
+description: Tell us what you want to hear. No coding required.
+title: "[Plugin] "
+body:
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin, version, format and operating system
+      placeholder: "Example: OTT, VST3, macOS arm64"
+    validations:
+      required: true
+  - type: textarea
+    id: sound
+    attributes:
+      label: What should we play or listen for?
+      description: Give a source, knobs and useful values, or describe the sound you want.
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: What have you tried?
+      options:
+        - Idea only
+        - Parameters discovered
+        - Heard distinct versions
+        - Tested but silent, unstable or wrong
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Optional observations
+      description: Strip personal paths. Do not upload plugin binaries, license files, paid samples or presets.
