@@ -1,6 +1,6 @@
 # VST3 and Audio Unit plugins tested with VSTudio MCPs
 
-[中文](compatibility.zh-CN.md) · [How to connect](../README.md#connect-an-ai-music-assistant) · [Machine-readable test records](../src/vstudio/plugin_reports.json) · [Report a plugin](https://github.com/skitse/vstudio-mcps/issues/new?template=plugin.yml)
+[中文](compatibility.zh-CN.md) · [How to connect](../README.md#connect-an-ai-music-assistant) · [Machine-readable test records](../src/vstudio/plugin_reports.json) · [Report a plugin](https://github.com/skitse/VSTudio-MCPs/issues/new?template=plugin.yml)
 
 **Which VSTs can I play through MCP?** The table lists exact builds and individual plugins.
 A suite name never implies coverage of every module in the suite. Run the commands with

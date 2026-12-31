@@ -5,15 +5,15 @@ instruments, Audio Units and independent music MCP servers. Write an arrangement
 beats, hear a passage while looking at the matching timeline, revise one bar and
 take the score and stems to another workstation. Local, GPL-3.0, built for making music together.
 
-[中文](README.zh-CN.md) · [Hear this sketch](https://raw.githubusercontent.com/skitse/vstudio-mcps/main/docs/sketch.mp3) · [Arrange a song](docs/arrange.md) · [VST compatibility](docs/compatibility.md) · [Module directory](docs/catalog.md) · [Contribute a plugin](CONTRIBUTING.md)
+[中文](README.zh-CN.md) · [Hear this sketch](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/sketch.mp3) · [Arrange a song](docs/arrange.md) · [VST compatibility](docs/compatibility.md) · [Module directory](docs/catalog.md) · [Contribute a plugin](CONTRIBUTING.md)
 
 ![Three-track arrangement with the audible first four bars highlighted](docs/timeline.png)
 
 **Try it** with [uv](https://docs.astral.sh/uv/), no plugin or DAW required.
 
 ```sh
-git clone https://github.com/skitse/vstudio-mcps.git
-cd vstudio-mcps
+git clone https://github.com/skitse/VSTudio-MCPs.git
+cd VSTudio-MCPs
 uv sync --locked
 uv run vstudio arrange
 ```
@@ -42,7 +42,7 @@ Neutron 4 Compressor, Ozone 11 and Nectar 4. Search with `uv run vstudio plugins
 
 ## Which echo belongs on this melody?
 
-[Listen to the blind demo](https://raw.githubusercontent.com/skitse/vstudio-mcps/main/docs/echo.mp3) · One original lead, two delay times, two wet levels and the original sound.
+[Listen to the blind demo](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/echo.mp3) · One original lead, two delay times, two wet levels and the original sound.
 There is also one hidden repeat. Can you hear it? Pick a favorite before opening the answer.
 
 | A | B | C | D | E | F |
@@ -77,7 +77,7 @@ path from the checkout. Keep the server running to reuse plugin instances.
 {
   "mcpServers": {
     "vstudio-mcps": {
-      "command": "/absolute/path/to/vstudio-mcps/.venv/bin/vstudio-mcps"
+      "command": "/absolute/path/to/VSTudio-MCPs/.venv/bin/vstudio-mcps"
     }
   }
 }
@@ -106,7 +106,7 @@ No model API key goes into this server.
 VSTudio is a place to play music together. If you know one trick on a synth,
 compressor, distortion or effect that deserves to be heard, **teach us to hear it**.
 
-- [Suggest a plugin or report a silent render](https://github.com/skitse/vstudio-mcps/issues/new?template=plugin.yml). No code required.
+- [Suggest a plugin or report a silent render](https://github.com/skitse/VSTudio-MCPs/issues/new?template=plugin.yml). No code required.
 - [Send one plugin card](CONTRIBUTING.md). A recipe describes knobs, values and a listening question.
 - [Connect your own helper](docs/modules.md). Keep your preset editor, sequencer or patch browser independent.
 

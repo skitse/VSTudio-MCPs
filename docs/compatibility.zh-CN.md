@@ -1,6 +1,6 @@
 # VSTudio MCPs 实测插件清单：哪些 VST3 和 AU 能用 AI 调音？
 
-[English](compatibility.md) · [中文使用说明](../README.zh-CN.md) · [机器可读记录](../src/vstudio/plugin_reports.json) · [提交插件测试](https://github.com/skitse/vstudio-mcps/issues/new?template=plugin.yml)
+[English](compatibility.md) · [中文使用说明](../README.zh-CN.md) · [机器可读记录](../src/vstudio/plugin_reports.json) · [提交插件测试](https://github.com/skitse/VSTudio-MCPs/issues/new?template=plugin.yml)
 
 每行对应一个插件和格式。套装中的单个模块通过测试，不能据此判断整套插件。
 先安装对应插件，再在项目目录下给表里的命令加上 `uv run` 运行。

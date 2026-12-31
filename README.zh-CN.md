@@ -1,10 +1,10 @@
 # **VSTudio MCP**s · 和 AI 一起玩插件
 
-[English](README.md) · [试听 13 秒的原创示例](https://raw.githubusercontent.com/skitse/vstudio-mcps/main/docs/echo.mp3) · [分享你的插件玩法](https://github.com/skitse/vstudio-mcps/issues/new?template=plugin.yml)
+[English](README.md) · [试听 13 秒的原创示例](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/echo.mp3) · [分享你的插件玩法](https://github.com/skitse/VSTudio-MCPs/issues/new?template=plugin.yml)
 
 我们想做一个让人和 AI 自由编曲的工作室。写歌时可以换 DAW、换音源、换助手，已经写好的音乐和听过的版本还能继续用。
 
-[听 8 小节原创草稿](https://raw.githubusercontent.com/skitse/vstudio-mcps/main/docs/sketch.mp3) · [完整计划](docs/ROADMAP.zh-CN.md) · [VST 插件清单](docs/compatibility.zh-CN.md) · [61 个集成配置](docs/catalog.md) · [跨 DAW 工作流](docs/daws.md)
+[听 8 小节原创草稿](https://raw.githubusercontent.com/skitse/VSTudio-MCPs/main/docs/sketch.mp3) · [完整计划](docs/ROADMAP.zh-CN.md) · [VST 插件清单](docs/compatibility.zh-CN.md) · [61 个集成配置](docs/catalog.md) · [跨 DAW 工作流](docs/daws.md)
 
 ![黄色方框标出本次试听的前四小节](docs/timeline.png)
 
@@ -36,8 +36,8 @@ Ozone 11 和 Nectar 4 测试时遇到的问题。
 安装 [uv](https://docs.astral.sh/uv/) 和 Git，然后运行下面几行。第一段旋律和延迟效果都自带。
 
 ```sh
-git clone https://github.com/skitse/vstudio-mcps.git
-cd vstudio-mcps
+git clone https://github.com/skitse/VSTudio-MCPs.git
+cd VSTudio-MCPs
 uv sync --locked
 uv run vstudio arrange
 uv run vstudio play echo

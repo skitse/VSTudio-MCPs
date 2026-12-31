@@ -6,7 +6,7 @@ useful than “works on Mac”. English and Chinese are welcome.
 
 ## Musicians
 
-[Open a plugin issue](https://github.com/skitse/vstudio-mcps/issues/new?template=plugin.yml).
+[Open a plugin issue](https://github.com/skitse/VSTudio-MCPs/issues/new?template=plugin.yml).
 Include OS, architecture, plugin name, version and format, one musical question and
 the controls you tried. Reports of silent, intermittent or unstable renders help too.
 
