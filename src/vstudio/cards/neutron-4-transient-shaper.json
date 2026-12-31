@@ -1,0 +1,22 @@
+{
+  "id": "neutron-4-transient-shaper",
+  "plugin": "Neutron 4 Transient Shaper.vst3",
+  "version": 1,
+  "source": "drums",
+  "listen_for": "How much attack helps the clap cut through without overpowering the kick?",
+  "recipe": {
+    "ts_b1_attack": [
+      -9,
+      -4,
+      4
+    ],
+    "global_output_gain": [
+      -6
+    ]
+  },
+  "controls": {
+    "ts_b1_attack": "Band 1 attack (-15 to +15)",
+    "global_output_gain": "Fixed output trim to leave peak headroom (dB)"
+  },
+  "tested": "macOS arm64, Neutron 4.5.0 individual VST3 module"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "neutron-4-gate",
+  "plugin": "Neutron 4 Gate.vst3",
+  "version": 1,
+  "source": "drums",
+  "listen_for": "Which threshold leaves ghost hits intact while tightening the tails?",
+  "recipe": {
+    "g1_b1_open_db": [
+      -38,
+      -24,
+      -16
+    ],
+    "g1_b1_release_ms": [
+      25
+    ]
+  },
+  "controls": {
+    "g1_b1_open_db": "Band 1 open threshold in dB (-130 to 0)",
+    "g1_b1_release_ms": "Release in ms (0–5000)"
+  },
+  "tested": "macOS arm64, Neutron 4.5.0 individual VST3 module"
+}

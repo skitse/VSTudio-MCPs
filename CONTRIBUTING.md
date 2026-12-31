@@ -64,3 +64,14 @@ For typed note import, add a reader with an anonymized fixture in
 [bridges.py](src/vstudio/bridges.py). Check timing, pitch convention, velocity, channel,
 muted events and the absence of stale selections. Include an example of a rejected
 response. Please distinguish an MCP handshake from an actual successful DAW operation.
+
+## Publish a reproducible plugin check
+
+Run `uv run vstudio verify CARD_ID` on your own installed plugin. Inspect the output and
+share it with the PR. Include the bundle version manually if it is unknown. Reviewers can
+add it to [plugin_reports.json](src/vstudio/plugin_reports.json) with a product name and
+short `en` and `zh` notes. New recipes default to unverified. When the tested recipe changes,
+rerun the check or remove its previous report. Copy the output of
+`uv run vstudio plugins --table en` and `uv run vstudio plugins --table zh` between the checks
+markers in the two compatibility guides. CI detects drift. No plugin binary or personal audio
+belongs in the index.

@@ -3,7 +3,7 @@ import asyncio
 import json
 from pathlib import Path
 
-from . import modules, profiles, registry
+from . import compatibility, modules, profiles, registry
 from .session import decide, render
 
 
@@ -22,10 +22,22 @@ def main():
     cmd.add_parser("schema")
     cmd.add_parser("catalog").add_argument("query", nargs="?", default="")
     cmd.add_parser("config").add_argument("module")
+    listing = cmd.add_parser(
+        "plugins", help="Search published plugin checks without loading any plugin"
+    )
+    listing.add_argument("query", nargs="?", default="")
+    listing.add_argument("--table", choices=("en", "zh"))
+    cmd.add_parser("verify", help="Locally render a trusted card twice").add_argument("profile")
     cmd.add_parser("directory")
     cmd.add_parser("arrange").add_argument("--plan", type=Path)
     a = parser.parse_args()
-    if a.op == "arrange":
+    if a.op == "verify":
+        item = compatibility.verify(profiles.cards()[a.profile])
+    elif a.op == "plugins":
+        if a.table:
+            return print(compatibility.table(a.table == "zh"))
+        item = compatibility.index(a.query)
+    elif a.op == "arrange":
         from .song import arrange
 
         args = json.loads(a.plan.read_text()) if a.plan else {}

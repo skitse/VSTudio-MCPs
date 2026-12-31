@@ -8,7 +8,7 @@ import anyio
 from mcp.server.fastmcp import FastMCP
 from mcp.types import AudioContent, ImageContent, TextContent, ToolAnnotations
 
-from . import bridges, host, modules, registry, song
+from . import bridges, compatibility, host, modules, registry, song
 from .config import settings
 from .profiles import cards, session
 from .session import decide, render
@@ -32,11 +32,17 @@ async def discover(
     start: int = 0,
     profile: str | None = None,
     catalog: bool = False,
+    tested: bool = False,
 ) -> str:
-    """Set catalog=true to search DAW and plugin modules. Otherwise browse installed VST3/AU names, ready recipes and modules. Set plugin to inspect 16
+    """Set tested=true for published plugin compatibility. Set catalog=true to search DAW and plugin modules. Otherwise browse installed VST3/AU names, ready recipes and modules. Set plugin to inspect 16
     parameters filtered by query, in native units. Use member for bundles or profile for a recipe and its helpers."""
     if start < 0:
         raise ValueError("Start at zero or later")
+    if tested:
+        checks = compatibility.index(query)
+        return json.dumps(
+            dict(total=len(checks), checks=checks[start : start + 8]), ensure_ascii=False
+        )
     if catalog:
         rows = registry.routes(query)
         return json.dumps(

@@ -5,7 +5,7 @@ instruments, Audio Units and independent music MCP servers. Write an arrangement
 beats, hear a passage while looking at the matching timeline, revise one bar and
 take the score and stems to another workstation. Local, GPL-3.0, built for making music together.
 
-[中文](README.zh-CN.md) · [Hear this sketch](https://raw.githubusercontent.com/skitse/vstudio-mcps/main/docs/sketch.mp3) · [Arrange a song](docs/arrange.md) · [Module directory](docs/catalog.md) · [Contribute a plugin](CONTRIBUTING.md)
+[中文](README.zh-CN.md) · [Hear this sketch](https://raw.githubusercontent.com/skitse/vstudio-mcps/main/docs/sketch.mp3) · [Arrange a song](docs/arrange.md) · [VST compatibility](docs/compatibility.md) · [Module directory](docs/catalog.md) · [Contribute a plugin](CONTRIBUTING.md)
 
 ![Three-track arrangement with the audible first four bars highlighted](docs/timeline.png)
 
@@ -28,6 +28,17 @@ The catalog has 61 integration profiles. Each gives upstream instructions, a loc
 connection template and, where documented, capability aliases. Five external MCP
 servers were probed locally. The others are starting points for community testing.
 A profile is not an installation or a live compatibility guarantee.
+
+## Which VST plugins can I use with MCP?
+
+| Tested on Apple Silicon | What to try |
+|---|---|
+| Xfer Serum 2, YMCK Magical 8bit Plug 2 | Play one MIDI phrase with different unison or attack settings |
+| Xfer OTT (VST3 and AU) | Compare compression depths on drums |
+| iZotope Neutron 4 Equalizer, Exciter, Gate and Transient Shaper | Try individual EQ, drive, gate and transient settings |
+
+[See exact versions, commands and limitations](docs/compatibility.md), including Kickstart 2,
+Neutron 4 Compressor, Ozone 11 and Nectar 4. Search with `uv run vstudio plugins "serum"`.
 
 ## Which echo belongs on this melody?
 

@@ -1,0 +1,22 @@
+{
+  "id": "neutron-4-equalizer",
+  "plugin": "Neutron 4 Equalizer.vst3",
+  "version": 1,
+  "source": "lead",
+  "listen_for": "Does the lead sit further back with less 500 Hz, or just lose its body?",
+  "recipe": {
+    "eq_b2_frequency_hz": [
+      500
+    ],
+    "eq_b2_gain_db": [
+      -8,
+      -3,
+      4
+    ]
+  },
+  "controls": {
+    "eq_b2_frequency_hz": "Band 2 center, Hz (20–20000). Readback can snap to a neighboring value.",
+    "eq_b2_gain_db": "Band 2 gain, dB (-30 to +15)"
+  },
+  "tested": "macOS arm64, Neutron 4.5.0 individual VST3 module"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "neutron-4-exciter",
+  "plugin": "Neutron 4 Exciter.vst3",
+  "version": 1,
+  "source": "bed",
+  "listen_for": "How much drive brings the bass forward before masking the kick?",
+  "recipe": {
+    "exc_b1_drive": [
+      2,
+      6,
+      11
+    ]
+  },
+  "controls": {
+    "exc_b1_drive": "Exciter band 1 drive (0–15)"
+  },
+  "tested": "macOS arm64, Neutron 4.5.0 individual VST3 module"
+}
