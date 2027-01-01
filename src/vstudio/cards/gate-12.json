@@ -1,0 +1,18 @@
+{
+  "plugin": "GATE-12.vst3",
+  "id": "gate-12",
+  "version": 1,
+  "source": "bed",
+  "listen_for": "Compare the depth of rhythmic gaps as the wet signal increases.",
+  "recipe": {
+    "mix": [
+      0.18,
+      0.5,
+      0.94
+    ]
+  },
+  "controls": {
+    "mix": "Wet mix (0–1)"
+  },
+  "tested": "macOS arm64, GATE-12 1.3.3 VST3"
+}

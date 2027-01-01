@@ -3,7 +3,7 @@
 [English](compatibility.md) · [中文使用说明](../README.zh-CN.md) · [机器可读记录](../src/vstudio/plugin_reports.json) · [提交插件测试](https://github.com/skitse/VSTudio-MCPs/issues/new?template=plugin.yml)
 
 每行对应一个插件和格式。套装中的单个模块通过测试，不能据此判断整套插件。
-先安装对应插件，再在项目目录下给表里的命令加上 `uv run` 运行。
+先安装对应插件或[配置独立路径](open-plugins.md)，再在项目目录下给表里的命令加上 `uv run` 运行。
 
 测试环境为 Apple Silicon Mac、Python 3.12、Pedalboard 0.9.26，44.1 kHz 立体声。
 测试日期为 2026-12-31 和 2027-01-01 UTC。插件版本、授权状态、沙盒环境和格式都会影响结果。
@@ -11,12 +11,22 @@
 <!-- checks:start -->
 | 插件及版本 | 格式 | 测试结果 | 实测内容 | 复现 |
 |---|---|---|---|---|
+| [Bombo](../src/vstudio/cards/bombo.json) 1.0.1 | VST3 | 实测出声 | 关闭噪声，比较底鼓尾音音高 | `vstudio play bombo` |
+| [Dexed](../src/vstudio/cards/dexed.json) 1.1.1 | VST3 | 实测出声 | FM 合成，滤波截止值 | `vstudio play dexed` |
+| [GATE-12](../src/vstudio/cards/gate-12.json) 1.3.3 | VST3 | 实测出声 | 节奏门混合量 | `vstudio play gate-12` |
+| [Gen VST](../src/vstudio/cards/gen-vst.json) 0.3.4 | VST3 | 实测出声 | 相同 MIDI 对比 FM 和 SQ | `vstudio play gen-vst` |
 | [Native Instruments Guitar Rig 6](../src/vstudio/cards/guitar-rig-6.json) 6.2.4+3 | VST3 | 实测出声 | 机架输入门限 −52 / −34 / −21 dB，未加载音箱预设。 | `vstudio play guitar-rig-6` |
+| [REEV-R](../src/vstudio/cards/reev-r.json) 1.4.0 | VST3 | 实测出声 | 鼓组混响 44% 和 100%，重复渲染有差异 | `vstudio play reev-r` |
+| [Surge XT Effects](../src/vstudio/cards/surge-xt-effects.json) 1.4.2 | VST3 | 实测出声 | 延迟反馈归零，混合量 47% 和 100% | `vstudio play surge-xt-effects` |
+| [TIME-12](../src/vstudio/cards/time-12.json) 1.2.3 | VST3 | 实测出声 | 音频触发、自由速率，比较鼓组时间效果混合量 | `vstudio play time-12` |
 | [Xfer Records OTT](../src/vstudio/cards/ott-au.json) 1.3.7 | AU | 实测出声 | Depth 15 / 60%。受限环境扫描失败，常规宿主重测通过。 | `vstudio play ott-au` |
 | [Xfer Records OTT](../src/vstudio/cards/ott.json) 1.3.1 | VST3 | 实测出声 | Depth 12 / 40 / 85%。同参数重复渲染有小幅波形差异。 | `vstudio play ott` |
 | [Xfer Records Serum 2](../src/vstudio/cards/serum-2.json) 2.0.16 | VST3 | 实测出声 | 振荡器 A 的 Unison 1 / 4 / 7。选 Serum 2 乐器成员，首次加载可能较慢。 | `vstudio play serum-2` |
 | [YMCK Magical 8bit Plug 2](../src/vstudio/cards/magical-8bit-au.json) 1.1.0 | AU | 实测出声 | MIDI 触发，脉冲占空比 12.5 / 25 / 50%。 | `vstudio play magical-8bit-au` |
 | [YMCK Magical 8bit Plug 2](../src/vstudio/cards/magical-8bit.json) 1.1.0 | VST3 | 实测出声 | MIDI 起音 0 / 18 / 65 毫秒。 | `vstudio play magical-8bit` |
+| [ZL Compressor](../src/vstudio/cards/zl-compressor.json) 0.6.1 | VST3 | 实测出声 | 固定 6 比 1，比较鼓组压缩门限 | `vstudio play zl-compressor` |
+| [ZL Equalizer 2](../src/vstudio/cards/zl-equalizer-2.json) 1.4.2 | VST3 | 实测出声 | 第一段打开，比较 600 Hz 增益 | `vstudio play zl-equalizer-2` |
+| [ZL Splitter](../src/vstudio/cards/zl-splitter.json) 0.4.0 | VST3 | 实测出声 | 高低频拆分，比较三个分频点的立体声返回 | `vstudio play zl-splitter` |
 | [iZotope Neutron 4](../src/vstudio/cards/neutron-4-strip.json) 4.5.0 | VST3 | 实测出声 | 通道条整套插件，EQ 第 2 段增益 −7 / +1.5 / +6 dB。 | `vstudio play neutron-4-strip` |
 | [iZotope Neutron 4 Compressor](../src/vstudio/cards/neutron-4-compressor-modern.json) 4.5.0 | VST3 | 实测出声 | Modern 模式，Attack 1 / 15 / 55 ms，阈值 −24 dB，关闭自动补偿。 | `vstudio play neutron-4-compressor-modern` |
 | [iZotope Neutron 4 Equalizer](../src/vstudio/cards/neutron-4-equalizer.json) 4.5.0 | VST3 | 实测出声 | 第 2 频段约 500 Hz，增益 −8 / −3 / +4 dB。 | `vstudio play neutron-4-equalizer` |
@@ -32,10 +42,15 @@
 | [iZotope RX 10 Spectral De-noise](../src/vstudio/cards/rx-10-spectral-de-noise.json) 10.3.0 | VST3 | 实测出声 | 自适应学习，联动降噪量 3 / 11 / 19 dB。 | `vstudio play rx-10-spectral-de-noise` |
 | [iZotope RX 10 Voice De-noise](../src/vstudio/cards/rx-10-voice-de-noise.json) 10.3.0 | VST3 | 实测出声 | 自适应模式，带噪音调，降噪量 3 / 10 / 18 dB。 | `vstudio play rx-10-voice-de-noise` |
 | [iZotope VocalSynth 2](../src/vstudio/cards/vocalsynth-2.json) 2.6.1 | VST3 | 实测出声 | 开启声码器，合成器输入，干湿比 12 / 45 / 85%。 | `vstudio play vocalsynth-2` |
+| [js80p](../src/vstudio/cards/js80p.json) 4.1.1 | VST3 | 实测出声 | 三个内置音色的起音与延音 | `vstudio play js80p` |
+| Fire 2.1.1 | VST3 | 超时 | 参数探测 40 秒超时，渲染进程 25 秒超时 | — |
 | Native Instruments Guitar Rig 6 6.2.4+3 | AU | 进程退出 | FX 成员在机架门限测试时导致工作进程退出。 | — |
 | Nicky Romero Kickstart 1.0.9 | AU | 加载失败 | 本机未能加载该 AU。 | — |
 | Nicky Romero Kickstart 2 2.0 | AU | 进程退出 | 读取参数时工作进程退出。 | — |
 | Nicky Romero Kickstart 2 2.0 | VST3 | 静音 | 可读取 Mix 参数，最近三组处理结果均为静音。 | — |
+| RipplerX 1.5.20 | VST3 | 差异未确认 | 弦与马林巴模型差异未超过重复渲染差异 | — |
+| SpectrumWorx 3.0.0 | VST3 | 差异未确认 | 默认机架改变 FFT 大小未测出差异 | — |
+| Surge XT 1.4.2 | VST3 | 差异未确认 | 仅插件包，声像与八度变化未稳定超过重复渲染差异 | — |
 | Xfer Records Serum 1 1.334 | AU | 差异未确认 | 振荡器 A 随机相位置零，八度 −1 / 0 / +1。重复波动大于设置间差异。 | — |
 | Xfer Records Serum 2 2.0.16 | AU | 差异未确认 | 乐器成员，齐奏和八度两轮扫参都有较大重复波动。 | — |
 | Xfer Records Serum 2 FX 2.0.16 | AU | 差异未确认 | 默认机架，首个效果参数槽未确认有效。未加载自定义预设。 | — |

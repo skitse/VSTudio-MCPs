@@ -18,6 +18,8 @@ VSTudio MCPs 把不同作者的 VST 助手和 DAW MCP 统一到六个工具里�
 
 | 想用的插件或软件 | 配方或模块 ID | 实际验证到哪一步 |
 |---|---|---|
+| **Dexed、JS80P、Gen VST、Bombo** | `dexed`、`js80p`、`gen-vst`、`bombo` | [三款合成器一次试六版](examples/open-synths.json)，另测了底鼓音高 |
+| **ZL Equalizer 2、Compressor、Splitter、Surge XT Effects、GATE-12、TIME-12、REEV-R** | [免费开源插件和版本](docs/open-plugins.md) | 7 个效果器配方通过双轮渲染 |
 | **Serum 2、OTT、Magical 8bit Plug 2** | `serum-2`、`ott`、`ott-au`、`magical-8bit`、`magical-8bit-au` | [本机发声实测](docs/compatibility.zh-CN.md)，Serum 助手另测了原厂预设搜索 |
 | **Guitar Rig 6、VocalSynth 2、Neutron 4** | `guitar-rig-6`、`vocalsynth-2`、`neutron-4-strip`、`neutron-4-compressor-modern`、`neutron-4-sculptor` | 通过 VST3 双轮渲染，覆盖机架门限、声码器、均衡、压缩和音色塑形 |
 | **RX 10** | De-click、De-clip、De-crackle、De-ess、De-plosive、Voice De-noise、Spectral De-noise | 7 个[音频修复配方](docs/compatibility.zh-CN.md)通过合成信号测试 |
@@ -28,7 +30,7 @@ VSTudio MCPs 把不同作者的 VST 助手和 DAW MCP 统一到六个工具里�
 | **FL Studio 里的 FabFilter、Omnisphere 2、Playbox、Newtone、Toxic Biohazard** | `fl-fabfilter`、`fl-omnisphere`、`fl-playbox`、`fl-newtone`、`fl-toxic` | 已核对 [BetterFL 扩展映射](docs/modules.md)，未实测宿主 |
 | **Kontakt、Maschine+、Yamaha SEQTRAK、Roland SE-02、BOSS SY-300** | `kontakt-dev`、`maschine-plus`、`seqtrak`、`se02`、`sy300` | 已核对上游接口，Kontakt 目前只接脚本诊断。硬件待实测 |
 
-[全部 267 个配置](docs/support.zh-CN.md) · [跨模块调用实例](docs/connections.md) · [877 条工具映射](docs/catalog.md) · [上游出处](docs/research/tool-sources.tsv)
+[全部 268 个配置](docs/support.zh-CN.md) · [跨模块调用实例](docs/connections.md) · [881 条工具映射](docs/catalog.md) · [上游出处](docs/research/tool-sources.tsv)
 
 [批处理设计](docs/batch.md) · [模型上下文与耗时实测](docs/harness.md) · [同类项目调研](docs/research/zh-CN.md)
 
@@ -53,9 +55,9 @@ uv run vstudio config arturia-dx7-v pazo-vital surge
 
 ## 目录里哪些已经测过？
 
-- **21 份原生插件配方**在一台 Apple Silicon Mac 上通过双轮渲染，覆盖 [19 个 VST3 和 2 个 AU](docs/compatibility.zh-CN.md)。另有 21 条检查记录了差异不足、静音、超时或加载失败等情况。
-- **27 个外部服务配置**完成过本机工具发现，包含两个 Ableton 版本和一个私有助手。[本轮 20 个服务的核对记录](docs/research/provider-probes.json)分别记录了工具发现、实际调用和 WAV 输出。
-- **267 个配置**对应 239 个后端标识，246 个配置有工具映射，21 个只提供发现模板。按需启用，也可以在通用宿主里直接加载兼容插件。
+- **32 份原生插件配方**在一台 Apple Silicon Mac 上通过双轮渲染，覆盖 [30 个 VST3 和 2 个 AU](docs/compatibility.zh-CN.md)。另有 25 条检查记录了差异不足、静音、超时或加载失败等情况。
+- **28 个外部服务配置**完成过本机工具发现，包含 [Surge XT 手册查询](docs/open-plugins.md)、两个 Ableton 版本和一个私有助手。[此前 20 个服务的核对记录](docs/research/provider-probes.json)分别记录了工具发现、实际调用和 WAV 输出。
+- **268 个配置**对应 240 个后端标识，247 个配置有工具映射，21 个只提供发现模板。按需启用，也可以在通用宿主里直接加载兼容插件。
 
 下载仓库后打开 [docs/index.html](docs/index.html) 可离线搜索。还可以查看 [36 个曲风 Skill](docs/styles.md)、[614 个候选标识](docs/research/leads.tsv)和 [83 个 Ableton 提案](docs/ableton-prs.md)。
 

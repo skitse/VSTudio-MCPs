@@ -1,0 +1,11 @@
+{
+  "source": "midi",
+  "bed": "bed",
+  "limit": 6,
+  "inline": false,
+  "takes": [
+    {"chain": [{"plugin": "Dexed.vst3", "sweep": {"cutoff": [0.16, 0.94]}}]},
+    {"chain": [{"plugin": "js80p.vst3", "sweep": {"program": ["Bright Organ", "Chariots"]}}]},
+    {"chain": [{"plugin": "Gen VST.vst3", "sweep": {"mode": ["FM", "SQ"]}}]}
+  ]
+}

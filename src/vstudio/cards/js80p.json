@@ -1,0 +1,18 @@
+{
+  "plugin": "js80p.vst3",
+  "id": "js80p",
+  "version": 1,
+  "source": "midi",
+  "listen_for": "Compare the onset and sustain of Blank, Bright Organ and Chariots.",
+  "recipe": {
+    "program": [
+      "Blank",
+      "Bright Organ",
+      "Chariots"
+    ]
+  },
+  "controls": {
+    "program": "Factory program name"
+  },
+  "tested": "macOS arm64, js80p 4.1.1 VST3"
+}

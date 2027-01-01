@@ -1,0 +1,18 @@
+{
+  "plugin": "Dexed.vst3",
+  "id": "dexed",
+  "version": 1,
+  "source": "midi",
+  "listen_for": "Compare high harmonics across the same FM phrase.",
+  "recipe": {
+    "cutoff": [
+      0.16,
+      0.47,
+      0.94
+    ]
+  },
+  "controls": {
+    "cutoff": "Filter cutoff (0–1)"
+  },
+  "tested": "macOS arm64, Dexed 1.1.1 VST3"
+}

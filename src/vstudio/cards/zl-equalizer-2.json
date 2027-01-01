@@ -1,0 +1,26 @@
+{
+  "plugin": "ZL Equalizer 2.vst3",
+  "id": "zl-equalizer-2",
+  "version": 1,
+  "source": "lead",
+  "listen_for": "Listen for changes in the body of the lead near 600 Hz.",
+  "recipe": {
+    "filter_status0_filter_status": [
+      "On"
+    ],
+    "freq0_freq": [
+      600
+    ],
+    "gain0_gain": [
+      -16,
+      -4,
+      12
+    ]
+  },
+  "controls": {
+    "gain0_gain": "Band 1 gain (dB)",
+    "filter_status0_filter_status": "Band 1 enable state",
+    "freq0_freq": "Band 1 frequency (Hz)"
+  },
+  "tested": "macOS arm64, ZL Equalizer 2 1.4.2 VST3"
+}

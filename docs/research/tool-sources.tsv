@@ -897,3 +897,7 @@ arturia-matrix-12-v2	params	list_arturia_parameters	14464c644260eca1f2cef3a4c22a
 arturia-matrix-12-v2	inspect	describe_arturia_preset	14464c644260eca1f2cef3a4c22afbe8e555b68f	https://github.com/valongo-audio/pazo/blob/968efc1f5623dff66f96df3029ec13934c45da35/src/pazo/mcp_server.py#L1602
 arturia-matrix-12-v2	create	create_arturia_preset	14464c644260eca1f2cef3a4c22afbe8e555b68f	https://github.com/valongo-audio/pazo/blob/968efc1f5623dff66f96df3029ec13934c45da35/src/pazo/mcp_server.py#L1594
 arturia-matrix-12-v2	export	export_arturia_preset	14464c644260eca1f2cef3a4c22afbe8e555b68f	https://github.com/valongo-audio/pazo/blob/968efc1f5623dff66f96df3029ec13934c45da35/src/pazo/mcp_server.py#L1607
+surge-docs	search	search_docs	f6f147d64274d0e11476338fc9edeab74d253220	https://github.com/rithulkamesh/surgext-mcp/blob/master/src/server.ts#L25
+surge-docs	section	get_section	f6f147d64274d0e11476338fc9edeab74d253220	https://github.com/rithulkamesh/surgext-mcp/blob/master/src/server.ts#L37
+surge-docs	sections	list_sections	f6f147d64274d0e11476338fc9edeab74d253220	https://github.com/rithulkamesh/surgext-mcp/blob/master/src/server.ts#L48
+surge-docs	params	get_parameter_info	f6f147d64274d0e11476338fc9edeab74d253220	https://github.com/rithulkamesh/surgext-mcp/blob/master/src/server.ts#L56

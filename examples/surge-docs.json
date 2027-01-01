@@ -1,0 +1,1 @@
+{"jobs":{"manual":{"module":"surge-docs","calls":[{"tool":"@search","args":{"query":"oscillator","top_k":1}},{"tool":"@params","args":{"parameter_name":"Cutoff"}}]}}}

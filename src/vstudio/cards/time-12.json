@@ -1,0 +1,29 @@
+{
+  "plugin": "TIME-12.vst3",
+  "id": "time-12",
+  "version": 1,
+  "source": "drums",
+  "listen_for": "Compare timing changes on drums with audio triggering and free rate.",
+  "recipe": {
+    "trigger": [
+      "Audio"
+    ],
+    "sync": [
+      "Rate Hz"
+    ],
+    "min": [
+      0.45
+    ],
+    "mix": [
+      0.25,
+      0.8
+    ]
+  },
+  "controls": {
+    "mix": "Wet mix (0–1)",
+    "trigger": "Trigger source",
+    "sync": "Clock mode",
+    "min": "Minimum envelope value"
+  },
+  "tested": "macOS arm64, TIME-12 1.2.3 VST3"
+}

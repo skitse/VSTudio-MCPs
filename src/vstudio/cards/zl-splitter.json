@@ -1,0 +1,22 @@
+{
+  "plugin": "ZL Splitter.vst3",
+  "id": "zl-splitter",
+  "version": 1,
+  "source": "bed",
+  "listen_for": "Listen for low end separation at three crossover frequencies on the stereo return.",
+  "recipe": {
+    "split_type_split_type": [
+      "Low High"
+    ],
+    "lh_freq_lh_freq": [
+      140,
+      720,
+      2500
+    ]
+  },
+  "controls": {
+    "lh_freq_lh_freq": "Crossover frequency (Hz)",
+    "split_type_split_type": "Split routing mode"
+  },
+  "tested": "macOS arm64, ZL Splitter 0.4.0 VST3"
+}

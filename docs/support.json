@@ -1,6 +1,124 @@
 {
   "plugins": [
     {
+      "id": "bombo",
+      "recipe": "60f3de47f8211944",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.0.1",
+      "takes": 3,
+      "min_difference_db": 2.02,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "product": "Bombo",
+      "en": "Listen for the kick tail settling at a different pitch.",
+      "zh": "关闭噪声，比较底鼓尾音音高",
+      "release_url": "https://github.com/hyperfocusdsp/bombo/releases/tag/v1.0.1",
+      "license": "GPL-3.0",
+      "collection": "open-source",
+      "plugin": "Bombo.vst3",
+      "profile": "bombo",
+      "source": "midi",
+      "recipe_values": {
+        "noise": [
+          0.0
+        ],
+        "pitch_end": [
+          35.0,
+          61.0,
+          105.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "id": "dexed",
+      "recipe": "7eb27204aa561111",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.1.1",
+      "takes": 3,
+      "min_difference_db": -4.96,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "product": "Dexed",
+      "en": "Compare high harmonics across the same FM phrase.",
+      "zh": "FM 合成，滤波截止值",
+      "release_url": "https://github.com/asb2m10/dexed/releases/tag/v1.1.1",
+      "license": "GPL-3.0",
+      "collection": "open-source",
+      "plugin": "Dexed.vst3",
+      "profile": "dexed",
+      "source": "midi",
+      "recipe_values": {
+        "cutoff": [
+          0.16,
+          0.47,
+          0.94
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "id": "gate-12",
+      "recipe": "f2e5d6924b7af95b",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.3.3",
+      "takes": 4,
+      "min_difference_db": -24.1,
+      "max_repeat_db": -167.98,
+      "result": "distinct",
+      "product": "GATE-12",
+      "en": "Compare the depth of rhythmic gaps as the wet signal increases.",
+      "zh": "节奏门混合量",
+      "release_url": "https://github.com/tiagolr/gate12/releases/tag/v1.3.3",
+      "license": "GPL-3.0",
+      "collection": "open-source",
+      "plugin": "GATE-12.vst3",
+      "profile": "gate-12",
+      "source": "bed",
+      "recipe_values": {
+        "mix": [
+          0.18,
+          0.5,
+          0.94
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "id": "gen-vst",
+      "recipe": "480c49c627befa83",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "0.3.4",
+      "takes": 2,
+      "min_difference_db": 0.05,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "product": "Gen VST",
+      "en": "Compare the harmonic texture of FM and SQ on identical notes.",
+      "zh": "相同 MIDI 对比 FM 和 SQ",
+      "release_url": "https://github.com/binbuf/gen-vst/releases/tag/v0.3.4",
+      "license": "GPL-3.0",
+      "collection": "open-source",
+      "plugin": "Gen VST.vst3",
+      "profile": "gen-vst",
+      "source": "midi",
+      "recipe_values": {
+        "mode": [
+          "FM",
+          "SQ"
+        ]
+      },
+      "format": "VST3"
+    },
+    {
       "id": "guitar-rig-6",
       "recipe": "7a4bee2756e56327",
       "date": "2027-01-01",
@@ -25,6 +143,35 @@
           -52.0,
           -34.0,
           -21.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "id": "js80p",
+      "recipe": "a9adf7b032647fe9",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "4.1.1",
+      "takes": 3,
+      "min_difference_db": 2.85,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "product": "js80p",
+      "en": "Compare the onset and sustain of Blank, Bright Organ and Chariots.",
+      "zh": "三个内置音色的起音与延音",
+      "release_url": "https://github.com/attilammagyar/js80p/releases/tag/v4.1.1",
+      "license": "GPL-3.0",
+      "collection": "open-source",
+      "plugin": "js80p.vst3",
+      "profile": "js80p",
+      "source": "midi",
+      "recipe_values": {
+        "program": [
+          "Blank",
+          "Bright Organ",
+          "Chariots"
         ]
       },
       "format": "VST3"
@@ -345,6 +492,34 @@
       "format": "VST3"
     },
     {
+      "id": "reev-r",
+      "recipe": "48e5f4fa1825334f",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.4.0",
+      "takes": 3,
+      "min_difference_db": -7.0,
+      "max_repeat_db": -35.14,
+      "result": "distinct",
+      "product": "REEV-R",
+      "en": "Compare drum reverb tails at 44% and 100% wet. Repeats vary.",
+      "zh": "鼓组混响 44% 和 100%，重复渲染有差异",
+      "release_url": "https://github.com/tiagolr/reevr/releases/tag/v1.4.0",
+      "license": "GPL-3.0",
+      "collection": "open-source",
+      "plugin": "REEV-R.vst3",
+      "profile": "reev-r",
+      "source": "drums",
+      "recipe_values": {
+        "drywet_mix": [
+          0.44,
+          1.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
       "id": "rx-10-de-click",
       "recipe": "2b58ceec848dd29c",
       "date": "2027-01-01",
@@ -568,6 +743,74 @@
       "format": "VST3"
     },
     {
+      "id": "surge-xt-effects",
+      "recipe": "4d75dd1768b80bc5",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.4.2",
+      "takes": 3,
+      "min_difference_db": -6.5,
+      "max_repeat_db": -11.24,
+      "result": "distinct",
+      "product": "Surge XT Effects",
+      "en": "Listen for delayed drum hits at 47% and 100% wet with feedback disabled.",
+      "zh": "延迟反馈归零，混合量 47% 和 100%",
+      "release_url": "https://github.com/surge-synthesizer/surge/releases/tag/v1.4.2",
+      "license": "GPL-3.0",
+      "collection": "open-source",
+      "plugin": "Surge XT Effects.vst3",
+      "profile": "surge-xt-effects",
+      "source": "drums",
+      "recipe_values": {
+        "feedback_eq_feedback": [
+          0.0
+        ],
+        "output_mix": [
+          47.0,
+          100.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "id": "time-12",
+      "recipe": "a2096fff89b912bc",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.2.3",
+      "takes": 3,
+      "min_difference_db": 0.32,
+      "max_repeat_db": -16.63,
+      "result": "distinct",
+      "product": "TIME-12",
+      "en": "Compare timing changes on drums with audio triggering and free rate.",
+      "zh": "音频触发、自由速率，比较鼓组时间效果混合量",
+      "release_url": "https://github.com/tiagolr/time12/releases/tag/v1.2.3",
+      "license": "GPL-3.0",
+      "collection": "open-source",
+      "plugin": "TIME-12.vst3",
+      "profile": "time-12",
+      "source": "drums",
+      "recipe_values": {
+        "trigger": [
+          "Audio"
+        ],
+        "sync": [
+          "Rate Hz"
+        ],
+        "min": [
+          0.45
+        ],
+        "mix": [
+          0.25,
+          0.8
+        ]
+      },
+      "format": "VST3"
+    },
+    {
       "id": "vocalsynth-2",
       "recipe": "5c6ab125ee526ae4",
       "date": "2027-01-01",
@@ -592,6 +835,105 @@
           12.0,
           45.0,
           85.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "id": "zl-compressor",
+      "recipe": "639425db508caeb7",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "0.6.1",
+      "takes": 4,
+      "min_difference_db": -18.78,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "product": "ZL Compressor",
+      "en": "Compare drum transients at a fixed 6 to 1 ratio.",
+      "zh": "固定 6 比 1，比较鼓组压缩门限",
+      "release_url": "https://github.com/ZL-Audio/ZLCompressor/releases/tag/0.6.1",
+      "license": "AGPL-3.0",
+      "collection": "open-source",
+      "plugin": "ZL Compressor.vst3",
+      "profile": "zl-compressor",
+      "source": "drums",
+      "recipe_values": {
+        "ratio_ratio": [
+          6.0
+        ],
+        "threshold_db_threshold_db": [
+          -55.0,
+          -30.0,
+          -15.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "id": "zl-equalizer-2",
+      "recipe": "3122d09d6f04c610",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.4.2",
+      "takes": 4,
+      "min_difference_db": -13.43,
+      "max_repeat_db": -42.62,
+      "result": "distinct",
+      "product": "ZL Equalizer 2",
+      "en": "Listen for changes in the body of the lead near 600 Hz.",
+      "zh": "第一段打开，比较 600 Hz 增益",
+      "release_url": "https://github.com/ZL-Audio/ZLEqualizer/releases/tag/1.4.2",
+      "license": "AGPL-3.0",
+      "collection": "open-source",
+      "plugin": "ZL Equalizer 2.vst3",
+      "profile": "zl-equalizer-2",
+      "source": "lead",
+      "recipe_values": {
+        "filter_status0_filter_status": [
+          "On"
+        ],
+        "freq0_freq": [
+          600.0
+        ],
+        "gain0_gain": [
+          -16.0,
+          -4.0,
+          12.0
+        ]
+      },
+      "format": "VST3"
+    },
+    {
+      "id": "zl-splitter",
+      "recipe": "65affca55f545cdf",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "0.4.0",
+      "takes": 4,
+      "min_difference_db": -16.31,
+      "max_repeat_db": -180.0,
+      "result": "distinct",
+      "product": "ZL Splitter",
+      "en": "Listen for low end separation at three crossover frequencies on the stereo return.",
+      "zh": "高低频拆分，比较三个分频点的立体声返回",
+      "release_url": "https://github.com/ZL-Audio/ZLSplitter/releases/tag/0.4.0",
+      "license": "AGPL-3.0",
+      "collection": "open-source",
+      "plugin": "ZL Splitter.vst3",
+      "profile": "zl-splitter",
+      "source": "bed",
+      "recipe_values": {
+        "split_type_split_type": [
+          "Low High"
+        ],
+        "lh_freq_lh_freq": [
+          140.0,
+          720.0,
+          2500.0
         ]
       },
       "format": "VST3"
@@ -914,6 +1256,82 @@
       "host": "0.9.26",
       "en": "18 s parameter probe timed out.",
       "zh": "参数检查等待 18 秒后超时。",
+      "format": "VST3"
+    },
+    {
+      "id": "surge-xt",
+      "recipe": "f4394af3c936c5e1",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.4.2",
+      "takes": 2,
+      "min_difference_db": 1.47,
+      "max_repeat_db": 1.58,
+      "result": "inconclusive",
+      "product": "Surge XT",
+      "en": "Pan and octave sweeps did not reliably exceed repeat variation. Plugins-only build.",
+      "zh": "仅插件包，声像与八度变化未稳定超过重复渲染差异",
+      "release_url": "https://github.com/surge-synthesizer/surge/releases/tag/v1.4.2",
+      "license": "GPL-3.0",
+      "collection": "open-source",
+      "plugin": "Surge XT.vst3",
+      "format": "VST3"
+    },
+    {
+      "id": "ripplerx",
+      "recipe": "d3130abb4f9936b8",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "1.5.20",
+      "takes": 2,
+      "min_difference_db": -3.51,
+      "max_repeat_db": 2.85,
+      "result": "inconclusive",
+      "product": "RipplerX",
+      "en": "String vs Marimba did not exceed repeat variation.",
+      "zh": "弦与马林巴模型差异未超过重复渲染差异",
+      "release_url": "https://github.com/tiagolr/ripplerx/releases/tag/v1.5.20",
+      "license": "GPL-3.0",
+      "collection": "open-source",
+      "plugin": "RipplerX.vst3",
+      "format": "VST3"
+    },
+    {
+      "id": "spectrumworx",
+      "recipe": "d82e0717acb80e0b",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "3.0.0",
+      "takes": 3,
+      "min_difference_db": -180.0,
+      "max_repeat_db": -180.0,
+      "result": "inconclusive",
+      "product": "SpectrumWorx",
+      "en": "No distinct output from FFT sizes 512 and 4096 in the default rack.",
+      "zh": "默认机架改变 FFT 大小未测出差异",
+      "release_url": "https://github.com/surge-synthesizer/SpectrumWorx/releases/tag/v3.0.0",
+      "license": "GPL-3.0",
+      "collection": "open-source",
+      "plugin": "SpectrumWorx.vst3",
+      "format": "VST3"
+    },
+    {
+      "result": "timeout",
+      "date": "2027-01-01",
+      "platform": "Darwin arm64",
+      "host": "0.9.26",
+      "version": "2.1.1",
+      "id": "fire",
+      "product": "Fire",
+      "en": "Parameter probe timed out after 40 s. Render worker timed out at 25 s.",
+      "zh": "参数探测 40 秒超时，渲染进程 25 秒超时",
+      "release_url": "https://github.com/jerryuhoo/Fire/releases/tag/v2.1.1",
+      "license": "AGPL-3.0",
+      "collection": "open-source",
+      "plugin": "Fire.vst3",
       "format": "VST3"
     }
   ],
@@ -4844,6 +5262,22 @@
       "level": "read",
       "en": "Pazo returned 39 control definitions for Matrix-12 V2. No plugin loaded.",
       "zh": "Pazo 返回 Matrix-12 V2 的 39 个参数定义。未加载该乐器。"
+    },
+    {
+      "id": "surge-docs",
+      "product": "Surge XT • manual search and parameter documentation",
+      "family": "synth",
+      "provider": "surge-docs",
+      "url": "https://github.com/rithulkamesh/surgext-mcp",
+      "aliases": {
+        "search": "search_docs",
+        "section": "get_section",
+        "sections": "list_sections",
+        "params": "get_parameter_info"
+      },
+      "level": "read",
+      "en": "Four tools listed. Read Classic oscillator and Filter Cutoff sections from the bundled manual index.",
+      "zh": "列出 4 个工具，查到 Classic 振荡器和滤波截止频率的手册段落。"
     }
   ]
 }

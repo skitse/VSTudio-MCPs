@@ -1,0 +1,17 @@
+{
+  "plugin": "REEV-R.vst3",
+  "id": "reev-r",
+  "version": 1,
+  "source": "drums",
+  "listen_for": "Compare drum reverb tails at 44% and 100% wet. Repeats vary.",
+  "recipe": {
+    "drywet_mix": [
+      0.44,
+      1
+    ]
+  },
+  "controls": {
+    "drywet_mix": "Wet mix (0–1)"
+  },
+  "tested": "macOS arm64, REEV-R 1.4.0 VST3"
+}

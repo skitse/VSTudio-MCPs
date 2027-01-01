@@ -33,6 +33,8 @@ modules to find presets, adjust controls and prepare batches for you to audition
 
 | I want to work with… | Module IDs or recipes | Evidence |
 |---|---|---|
+| **Dexed, JS80P, Gen VST, Bombo** | `dexed`, `js80p`, `gen-vst`, `bombo` | [Six takes across three synths](examples/open-synths.json), plus a kick pitch test |
+| **ZL Equalizer 2, Compressor, Splitter, Surge XT Effects, GATE-12, TIME-12, REEV-R** | [Free and open-source VST3 releases](docs/open-plugins.md) | Seven effects passed repeated renders |
 | **Serum 2**, **OTT**, **Magical 8bit Plug 2** | `serum-2`, `ott`, `ott-au`, `magical-8bit`, `magical-8bit-au` | [Native audio checks](docs/compatibility.md). The Serum helper also searched factory presets |
 | **Guitar Rig 6**, **VocalSynth 2**, **Neutron 4** | `guitar-rig-6`, `vocalsynth-2`, `neutron-4-strip`, `neutron-4-compressor-modern`, `neutron-4-sculptor` | Distinct VST3 renders from installed builds |
 | **RX 10** | De-click, De-clip, De-crackle, De-ess, De-plosive, Voice De-noise, Spectral De-noise | Seven [processing recipes](docs/compatibility.md) on a synthetic signal |
@@ -43,7 +45,7 @@ modules to find presets, adjust controls and prepare batches for you to audition
 | **FabFilter**, **Omnisphere 2**, **Playbox**, **Newtone**, **Toxic Biohazard** in FL Studio | `fl-fabfilter`, `fl-omnisphere`, `fl-playbox`, `fl-newtone`, `fl-toxic` | [BetterFL extension mappings](docs/modules.md). No FL Studio instance tested |
 | **Kontakt**, **Maschine+**, **SEQTRAK**, **Roland SE-02**, **BOSS SY-300** | `kontakt-dev`, `maschine-plus`, `seqtrak`, `se02`, `sy300` | Upstream mappings. Kontakt covers script diagnostics. Hardware access untested |
 
-[All 267 profiles](docs/support.md) · [One-call workflows](docs/connections.md) · [877 tool mappings](docs/catalog.md) · [Upstream references](docs/research/tool-sources.tsv)
+[All 268 profiles](docs/support.md) · [One-call workflows](docs/connections.md) · [881 tool mappings](docs/catalog.md) · [Upstream references](docs/research/tool-sources.tsv)
 
 [How batch works](docs/batch.md) · [DAW connections](docs/daws.md) · [Provider setup](docs/modules.md) · [Roadmap in Chinese](docs/ROADMAP.zh-CN.md)
 
@@ -73,13 +75,13 @@ with built-in effects. To work on your music, [import a project or MIDI](docs/ar
 
 ## How much of the catalog has been tested?
 
-- **21 native recipes** passed two uncached renders per setting on one Apple Silicon Mac.
-  [19 VST3 and two AU results](docs/compatibility.md) sit alongside 21 checks that need more
+- **32 native recipes** passed two uncached renders per setting on one Apple Silicon Mac.
+  [30 VST3 and two AU results](docs/compatibility.md) sit alongside 25 checks that need more
   work. For example, the Neutron 4 Compressor attack sweep worked in Modern mode only.
-- **27 external server configurations** were probed across two rounds, including two
-  Ableton versions and a private helper. [This round’s 20-provider record](docs/research/provider-probes.json)
+- **28 external server configurations** were probed including [Surge XT manual search](docs/open-plugins.md), two
+  Ableton versions and a private helper. [A separate 20-provider record](docs/research/provider-probes.json)
   distinguishes listing tools, reading data and delivering audio.
-- **267 profiles** use 239 backend IDs. 246 profiles map named operations and 21 only
+- **268 profiles** use 240 backend IDs. 247 profiles map named operations and 21 only
   describe how to start or discover a provider. You choose what to install and allow.
 
 Open [docs/index.html](docs/index.html) from a local checkout to search offline. Explore

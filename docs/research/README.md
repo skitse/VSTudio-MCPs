@@ -13,9 +13,9 @@ experimental, commercial and archived projects. Presence is not an endorsement.
 
 | What you need | What we checked | Evidence |
 |---|---|---|
-| A sound you can try now | 19 VST3 recipes and two AU recipes passed two offline renders per setting on one Mac. 21 other checks recorded limits or failures | [Plugin versions and controls](../compatibility.md) |
-| A particular backend | 27 external server configurations probed over two rounds. See [20 pinned providers](provider-probes.json) from the most recent pass | [Per-provider results](../modules.md) |
-| An integration profile | 267 profile IDs, 239 distinct provider keys. 246 profiles include named mappings. 21 provide discovery or launch hints only | [Templates and aliases](../catalog.md) |
+| A sound you can try now | 30 VST3 recipes and two AU recipes passed two offline renders per setting on one Mac. 25 other checks recorded limits or failures | [Plugin versions and controls](../compatibility.md) |
+| A particular backend | 28 external server configurations probed including [Surge XT manual search](../open-plugins.md). See [20 pinned providers](provider-probes.json) from an earlier pass | [Per-provider results](../modules.md) |
+| An integration profile | 268 profile IDs, 240 distinct provider keys. 247 profiles include named mappings. 21 provide discovery or launch hints only | [Templates and aliases](../catalog.md) |
 | A DAW connection | Live, FL and Cubase note conversions tested with representative fixtures. We read real ALS and FLP files locally. No claim of a simultaneous live host test | [DAW setup](../daws.md) |
 | An approach to build on | 614 external candidate identifiers after grouping obvious duplicates and aliases. 159 match at least one profile by source identifier or documented alias | [Research leads](leads.tsv) |
 | Unmerged work | 83 Ableton proposals inventoried. The pinned PR stack and selected adjacent tests were examined separately | [Upstream work](../upstream.md) |
@@ -79,8 +79,8 @@ were executed. Separate file-level and real-time capabilities matter.
 
 ## How to check a mapping
 
-The [source ledger](tool-sources.tsv) has a reference for all 877 profile-to-tool mappings,
-plus one entry per discovery-only profile. We located 841 names in public repository files
+The [source ledger](tool-sources.tsv) has a reference for all 881 profile-to-tool mappings,
+plus one entry per discovery-only profile. We located 845 names in public repository files
 and 36 in vendor manuals. Each GitHub row includes a link and the observed file blob SHA.
 Links following a branch can move as a repository changes. The ledger is evidence for names
 in public materials. It does not establish that your edition exposes the tool, that a protocol

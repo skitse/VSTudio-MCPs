@@ -1,0 +1,17 @@
+{
+  "plugin": "Gen VST.vst3",
+  "id": "gen-vst",
+  "version": 1,
+  "source": "midi",
+  "listen_for": "Compare the harmonic texture of FM and SQ on identical notes.",
+  "recipe": {
+    "mode": [
+      "FM",
+      "SQ"
+    ]
+  },
+  "controls": {
+    "mode": "Sound engine mode"
+  },
+  "tested": "macOS arm64, Gen VST 0.3.4 VST3"
+}

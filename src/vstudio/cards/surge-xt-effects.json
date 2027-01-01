@@ -1,0 +1,21 @@
+{
+  "plugin": "Surge XT Effects.vst3",
+  "id": "surge-xt-effects",
+  "version": 1,
+  "source": "drums",
+  "listen_for": "Listen for delayed drum hits at 47% and 100% wet with feedback disabled.",
+  "recipe": {
+    "feedback_eq_feedback": [
+      0
+    ],
+    "output_mix": [
+      47,
+      100
+    ]
+  },
+  "controls": {
+    "output_mix": "Delay mix (%)",
+    "feedback_eq_feedback": "Feedback (%)"
+  },
+  "tested": "macOS arm64, Surge XT Effects 1.4.2 VST3"
+}

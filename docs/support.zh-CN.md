@@ -10,12 +10,22 @@
 
 | 插件及版本 | 格式 | 测试结果 | 实测内容 | 复现 |
 |---|---|---|---|---|
+| [Bombo](../src/vstudio/cards/bombo.json) 1.0.1 | VST3 | 实测出声 | 关闭噪声，比较底鼓尾音音高 | `vstudio play bombo` |
+| [Dexed](../src/vstudio/cards/dexed.json) 1.1.1 | VST3 | 实测出声 | FM 合成，滤波截止值 | `vstudio play dexed` |
+| [GATE-12](../src/vstudio/cards/gate-12.json) 1.3.3 | VST3 | 实测出声 | 节奏门混合量 | `vstudio play gate-12` |
+| [Gen VST](../src/vstudio/cards/gen-vst.json) 0.3.4 | VST3 | 实测出声 | 相同 MIDI 对比 FM 和 SQ | `vstudio play gen-vst` |
 | [Native Instruments Guitar Rig 6](../src/vstudio/cards/guitar-rig-6.json) 6.2.4+3 | VST3 | 实测出声 | 机架输入门限 −52 / −34 / −21 dB，未加载音箱预设。 | `vstudio play guitar-rig-6` |
+| [REEV-R](../src/vstudio/cards/reev-r.json) 1.4.0 | VST3 | 实测出声 | 鼓组混响 44% 和 100%，重复渲染有差异 | `vstudio play reev-r` |
+| [Surge XT Effects](../src/vstudio/cards/surge-xt-effects.json) 1.4.2 | VST3 | 实测出声 | 延迟反馈归零，混合量 47% 和 100% | `vstudio play surge-xt-effects` |
+| [TIME-12](../src/vstudio/cards/time-12.json) 1.2.3 | VST3 | 实测出声 | 音频触发、自由速率，比较鼓组时间效果混合量 | `vstudio play time-12` |
 | [Xfer Records OTT](../src/vstudio/cards/ott-au.json) 1.3.7 | AU | 实测出声 | Depth 15 / 60%。受限环境扫描失败，常规宿主重测通过。 | `vstudio play ott-au` |
 | [Xfer Records OTT](../src/vstudio/cards/ott.json) 1.3.1 | VST3 | 实测出声 | Depth 12 / 40 / 85%。同参数重复渲染有小幅波形差异。 | `vstudio play ott` |
 | [Xfer Records Serum 2](../src/vstudio/cards/serum-2.json) 2.0.16 | VST3 | 实测出声 | 振荡器 A 的 Unison 1 / 4 / 7。选 Serum 2 乐器成员，首次加载可能较慢。 | `vstudio play serum-2` |
 | [YMCK Magical 8bit Plug 2](../src/vstudio/cards/magical-8bit-au.json) 1.1.0 | AU | 实测出声 | MIDI 触发，脉冲占空比 12.5 / 25 / 50%。 | `vstudio play magical-8bit-au` |
 | [YMCK Magical 8bit Plug 2](../src/vstudio/cards/magical-8bit.json) 1.1.0 | VST3 | 实测出声 | MIDI 起音 0 / 18 / 65 毫秒。 | `vstudio play magical-8bit` |
+| [ZL Compressor](../src/vstudio/cards/zl-compressor.json) 0.6.1 | VST3 | 实测出声 | 固定 6 比 1，比较鼓组压缩门限 | `vstudio play zl-compressor` |
+| [ZL Equalizer 2](../src/vstudio/cards/zl-equalizer-2.json) 1.4.2 | VST3 | 实测出声 | 第一段打开，比较 600 Hz 增益 | `vstudio play zl-equalizer-2` |
+| [ZL Splitter](../src/vstudio/cards/zl-splitter.json) 0.4.0 | VST3 | 实测出声 | 高低频拆分，比较三个分频点的立体声返回 | `vstudio play zl-splitter` |
 | [iZotope Neutron 4](../src/vstudio/cards/neutron-4-strip.json) 4.5.0 | VST3 | 实测出声 | 通道条整套插件，EQ 第 2 段增益 −7 / +1.5 / +6 dB。 | `vstudio play neutron-4-strip` |
 | [iZotope Neutron 4 Compressor](../src/vstudio/cards/neutron-4-compressor-modern.json) 4.5.0 | VST3 | 实测出声 | Modern 模式，Attack 1 / 15 / 55 ms，阈值 −24 dB，关闭自动补偿。 | `vstudio play neutron-4-compressor-modern` |
 | [iZotope Neutron 4 Equalizer](../src/vstudio/cards/neutron-4-equalizer.json) 4.5.0 | VST3 | 实测出声 | 第 2 频段约 500 Hz，增益 −8 / −3 / +4 dB。 | `vstudio play neutron-4-equalizer` |
@@ -31,10 +41,15 @@
 | [iZotope RX 10 Spectral De-noise](../src/vstudio/cards/rx-10-spectral-de-noise.json) 10.3.0 | VST3 | 实测出声 | 自适应学习，联动降噪量 3 / 11 / 19 dB。 | `vstudio play rx-10-spectral-de-noise` |
 | [iZotope RX 10 Voice De-noise](../src/vstudio/cards/rx-10-voice-de-noise.json) 10.3.0 | VST3 | 实测出声 | 自适应模式，带噪音调，降噪量 3 / 10 / 18 dB。 | `vstudio play rx-10-voice-de-noise` |
 | [iZotope VocalSynth 2](../src/vstudio/cards/vocalsynth-2.json) 2.6.1 | VST3 | 实测出声 | 开启声码器，合成器输入，干湿比 12 / 45 / 85%。 | `vstudio play vocalsynth-2` |
+| [js80p](../src/vstudio/cards/js80p.json) 4.1.1 | VST3 | 实测出声 | 三个内置音色的起音与延音 | `vstudio play js80p` |
+| Fire 2.1.1 | VST3 | 超时 | 参数探测 40 秒超时，渲染进程 25 秒超时 | — |
 | Native Instruments Guitar Rig 6 6.2.4+3 | AU | 进程退出 | FX 成员在机架门限测试时导致工作进程退出。 | — |
 | Nicky Romero Kickstart 1.0.9 | AU | 加载失败 | 本机未能加载该 AU。 | — |
 | Nicky Romero Kickstart 2 2.0 | AU | 进程退出 | 读取参数时工作进程退出。 | — |
 | Nicky Romero Kickstart 2 2.0 | VST3 | 静音 | 可读取 Mix 参数，最近三组处理结果均为静音。 | — |
+| RipplerX 1.5.20 | VST3 | 差异未确认 | 弦与马林巴模型差异未超过重复渲染差异 | — |
+| SpectrumWorx 3.0.0 | VST3 | 差异未确认 | 默认机架改变 FFT 大小未测出差异 | — |
+| Surge XT 1.4.2 | VST3 | 差异未确认 | 仅插件包，声像与八度变化未稳定超过重复渲染差异 | — |
 | Xfer Records Serum 1 1.334 | AU | 差异未确认 | 振荡器 A 随机相位置零，八度 −1 / 0 / +1。重复波动大于设置间差异。 | — |
 | Xfer Records Serum 2 2.0.16 | AU | 差异未确认 | 乐器成员，齐奏和八度两轮扫参都有较大重复波动。 | — |
 | Xfer Records Serum 2 FX 2.0.16 | AU | 差异未确认 | 默认机架，首个效果参数槽未确认有效。未加载自定义预设。 | — |
@@ -109,16 +124,17 @@ MCP 能列工具时，DAW 仍可能处于关闭状态。本机另行读过 ALS �
 [`arturia-cz-v`](https://github.com/valongo-audio/pazo) | 已读取数据 | Pazo 返回 CZ V 的 46 个参数定义。未加载该乐器。
 [`arturia-dx7-v`](https://github.com/valongo-audio/pazo) | 已读取数据 | Pazo 返回 DX7 V 的 44 个参数定义。未加载该乐器。
 [`arturia-matrix-12-v2`](https://github.com/valongo-audio/pazo) | 已读取数据 | Pazo 返回 Matrix-12 V2 的 39 个参数定义。未加载该乐器。
+[`surge-docs`](https://github.com/rithulkamesh/surgext-mcp) | 已读取数据 | 列出 4 个工具，查到 Classic 振荡器和滤波截止频率的手册段落。
 
 [服务版本](modules.md) · [Ableton 和 Vital 未合并 PR 实验](upstream.md) · [DAW 接入](daws.md)
 
 ## 哪些 DAW、乐器、效果器和专用 MCP 有接入配置？
 
-267 个配置使用 239 个后端标识。其中 246 个配置一共有 877 条工具映射，另有 21 个只有发现模板。一个后端可服务多个配置，一个仓库也可包含多个服务。工具映射只给出需在本机核对的名字，不赋予调用权限。
+268 个配置使用 240 个后端标识。其中 247 个配置一共有 881 条工具映射，另有 21 个只有发现模板。一个后端可服务多个配置，一个仓库也可包含多个服务。工具映射只给出需在本机核对的名字，不赋予调用权限。
 
 点产品名看上游，运行 `uv run vstudio config ID` 生成模板，核对程序路径和白名单后运行 `uv run vstudio probe ID`。可以按下面的分类跳转，也可以直接在页内搜索。
 
-[VST3、Audio Unit、CLAP 宿主及封装器 (20)](#family-host) · [合成器、乐器和预设 (69)](#family-synth) · [效果器、EQ 和吉他音色 (7)](#family-fx) · [DAW、编辑器和工程桥接 (86)](#family-daw) · [音频分析和分轨 (15)](#family-analysis) · [人声、修音和歌声合成器 (18)](#family-vocal) · [MIDI、硬件和声部 (39)](#family-midi) · [采样管理 (5)](#family-samples) · [插件开发、搜索和音频路由 (4)](#family-tools) · [DJ 曲库 (4)](#family-dj)
+[VST3、Audio Unit、CLAP 宿主及封装器 (20)](#family-host) · [合成器、乐器和预设 (70)](#family-synth) · [效果器、EQ 和吉他音色 (7)](#family-fx) · [DAW、编辑器和工程桥接 (86)](#family-daw) · [音频分析和分轨 (15)](#family-analysis) · [人声、修音和歌声合成器 (18)](#family-vocal) · [MIDI、硬件和声部 (39)](#family-midi) · [采样管理 (5)](#family-samples) · [插件开发、搜索和音频路由 (4)](#family-tools) · [DJ 曲库 (4)](#family-dj)
 
 <a id="family-host"></a>
 
@@ -208,6 +224,7 @@ MCP 能列工具时，DAW 仍可能处于关闭状态。本机另行读过 ALS �
 [Strudel • patterns, chords, scales and voicings](https://github.com/takeachangs/strudel-mcp) | `strudel` | 已读取数据 | `@pattern`, `@explain`, `@scales`, `@scale`, `@chord`, `@sounds`
 [SuperCollider • Claude Collider live session](https://github.com/jeremyruppel/claude-collider) | `sc-collider` | 有工具映射 | `@status`, `@effects`, `@midi`
 [Surge XT headless render and VST presets](https://github.com/redsquidleader/surge-xt-mcp) | `surge-print` | 有工具映射 | `@params`, `@inspect`, `@info`, `@cc`, `@render`, `@chord`
+[Surge XT • manual search and parameter documentation](https://github.com/rithulkamesh/surgext-mcp) | `surge-docs` | 已读取数据 | `@search`, `@section`, `@sections`, `@params`
 [Surge XT • OSC, effects and offline parameter catalog](https://github.com/RandyNorthrup/surge-xt-mcp) | `surge` | 已读取数据 | `@inspect`, `@presets`, `@params`, `@effects`, `@catalog`, `@render`
 [Surge XT • Pazo patch files](https://github.com/valongo-audio/pazo) | `pazo-surge` → `pazo` | 已读取数据 | `@params`, `@inspect`, `@create`, `@presets`, `@tables`
 [SynthLab modular patches](https://github.com/j0KZ/synthlab-mcp-server) | `synthlab` | 有工具映射 | `@inspect`, `@catalog`

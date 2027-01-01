@@ -1,0 +1,22 @@
+{
+  "plugin": "Bombo.vst3",
+  "id": "bombo",
+  "version": 1,
+  "source": "midi",
+  "listen_for": "Listen for the kick tail settling at a different pitch.",
+  "recipe": {
+    "noise": [
+      0
+    ],
+    "pitch_end": [
+      35,
+      61,
+      105
+    ]
+  },
+  "controls": {
+    "pitch_end": "Final pitch (Hz)",
+    "noise": "Noise amount (0–1)"
+  },
+  "tested": "macOS arm64, Bombo 1.0.1 VST3"
+}

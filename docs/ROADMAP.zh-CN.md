@@ -2,7 +2,7 @@
 
 ## 一次请求连接多个模块
 
-- [模块目录](support.zh-CN.md)已覆盖 267 个可选配置。一个后端能服务多台乐器，现有 20 款 Arturia、Vital 与 Surge XT 都可以向同一台 Pazo 查询参数。
+- [模块目录](support.zh-CN.md)已覆盖 268 个可选配置。一个后端能服务多台乐器，现有 20 款 Arturia、Vital 与 Surge XT 都可以向同一台 Pazo 查询参数。
 - [文件交接](connections.md)已经通过四个独立 MCP 联动验证。音符生成、WAV 渲染、响度及峰值分析可以在一次调用里完成，独立分析任务可以并行。
 - 新增 13 个通过双轮渲染的[插件配方](compatibility.zh-CN.md)，包括 Neutron 4 Compressor 的 Modern 模式、RX 10 的七个模块、Guitar Rig 6 和 VocalSynth 2。
 - 后续重点是对接真实工程，验证插件实例身份、选区、控制器映射、写入后的回读和撤销。模型的听觉能力单独评估。

@@ -59,3 +59,54 @@ def test_changed_recipe_cannot_inherit_check(tmp_path, monkeypatch):
     monkeypatch.setattr(pc, "REPORTS", p)
     with pytest.raises(ValueError, match="recheck"):
         pc.index()
+
+
+def test_trusted_standalone_bundles(tmp_path, monkeypatch):
+    import sys
+    from types import SimpleNamespace
+
+    from vstudio import host
+
+    config = tmp_path / "config.toml"
+    monkeypatch.setenv("VSTUDIO_CONFIG", str(config))
+    bundle = tmp_path / "Test Synth.vst3"
+    bundle.mkdir()
+    installed = []
+    monkeypatch.setitem(
+        sys.modules,
+        "pedalboard",
+        SimpleNamespace(VST3Plugin=SimpleNamespace(installed_plugins=installed)),
+    )
+    config.write_text(f'vst3_paths = ["{bundle}", "{bundle}", "{tmp_path}/missing.vst3"]')
+    assert host.plugins() == [str(bundle.resolve())]
+    assert host.resolve("test synth") == str(bundle.resolve())
+    with pytest.raises(ValueError, match="got 0"):
+        host.resolve(str(bundle))
+    installed.append(str(tmp_path / "elsewhere" / bundle.name))
+    with pytest.raises(ValueError, match="got 2"):
+        host.resolve(bundle.name)
+
+
+@pytest.mark.parametrize("paths", ["path", [1], ["relative.vst3"], ["/tmp/example.component"]])
+def test_invalid_standalone_paths(paths):
+    from vstudio import host
+
+    with (
+        patch.object(host, "settings", return_value={"vst3_paths": paths}),
+        pytest.raises(ValueError),
+    ):
+        host.plugins()
+
+
+def test_open_synth_plan_uses_verified_settings():
+    from vstudio.plan import Session
+
+    rows = pc.index("open-source")
+    assert rows and all(r["release_url"].startswith("https://github.com/") for r in rows)
+    recipes = {r["plugin"]: r["recipe_values"] for r in rows if r["result"] == "distinct"}
+    plan = Session.model_validate_json(Path("examples/open-synths.json").read_text())
+    assert len(list(plan.expand())) == plan.limit == 6
+    for take in plan.takes:
+        for stage in take.chain:
+            for key, values in stage.sweep.items():
+                assert set(values) <= set(recipes[stage.plugin][key])

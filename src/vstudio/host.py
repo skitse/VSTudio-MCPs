@@ -55,6 +55,22 @@ def plugins():
     paths = set(pb.VST3Plugin.installed_plugins)
     if hasattr(pb, "AudioUnitPlugin"):
         paths.update(pb.AudioUnitPlugin.installed_plugins)
+    # Only local TOML can opt a specific standalone bundle into discovery.
+    # Never load a path taken from an MCP request, project or downloaded card.
+    extra = settings().get("vst3_paths", [])
+    if not isinstance(extra, list):
+        raise ValueError("vst3_paths must be an array of absolute VST3 bundle paths")
+    for entry in extra:
+        if not isinstance(entry, str):
+            raise ValueError("Expected a VST3 bundle path")
+        path = Path(entry).expanduser()
+        if not path.is_absolute() or path.suffix.lower() != ".vst3":
+            raise ValueError("Use absolute paths to individual .vst3 plugins")
+        target = path.resolve()
+        if target.suffix.lower() != ".vst3":
+            raise ValueError("Expected a .vst3 bundle target")
+        if target.is_file() or target.is_dir():
+            paths.add(str(target))
     return sorted(paths, key=str.casefold)
 
 

@@ -1,0 +1,22 @@
+{
+  "plugin": "ZL Compressor.vst3",
+  "id": "zl-compressor",
+  "version": 1,
+  "source": "drums",
+  "listen_for": "Compare drum transients at a fixed 6 to 1 ratio.",
+  "recipe": {
+    "ratio_ratio": [
+      6
+    ],
+    "threshold_db_threshold_db": [
+      -55,
+      -30,
+      -15
+    ]
+  },
+  "controls": {
+    "threshold_db_threshold_db": "Threshold (dB)",
+    "ratio_ratio": "Compression ratio"
+  },
+  "tested": "macOS arm64, ZL Compressor 0.6.1 VST3"
+}
