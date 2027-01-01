@@ -1,8 +1,26 @@
 # **VSTudio MCP**s
 
-**One MCP for your DAW and your plugins.** VSTudio is an open music production harness for
-multimodal AI. Stay in the DAW you use, connect independent VST3, Audio Unit and music MCP
-tools through community modules, and compare coordinated changes across tracks.
+**Our bet is that future multimodal AI will be able to follow every track in a full
+stereo mix in one listen.** In the same drop, a model could hear whether the bass masks
+the kick, whether opening the synth filter pushes the vocal back, and whether the delay
+tail spills into the next phrase.
+
+Today, even auditioning one MIDI part on three synths can take repeated trips back to
+the model to look up controls, change patches, render audio, move files and put each
+version back in the mix. As sessions grow, those round trips eat into the time and
+context available for musical decisions.
+
+**VSTudio MCPs brings independent VST helpers and DAW MCP servers together behind six
+tools.** Keep your DAW and discover each plugin’s controls on demand. In one `batch`
+request, the model can propose several combinations across plugins. VSTudio runs
+independent jobs in parallel, keeps commands to the same DAW in order and aligns each
+mix with its stems. The model can follow several cues in the same recording and replay just the beat or tracks it needs
+to hear again.
+
+We design the full arrangement and mixing workflow for **next-generation multimodal
+models, starting with GPT-6.3 Astra**. How reliably a model can follow those cues is
+a question for blind listening tests. Smaller models can still use individual VST
+modules to find presets, adjust controls and prepare batches for you to audition.
 
 [中文](README.zh-CN.md) · [Plugin and DAW support](docs/support.md) · [Batch workflow](docs/batch.md) · [Benchmarks](docs/harness.md) · [Contribute a module](CONTRIBUTING.md)
 
@@ -21,24 +39,6 @@ tools through community modules, and compare coordinated changes across tracks.
 | **Kontakt**, **Maschine+**, **SEQTRAK**, **Roland SE-02**, **BOSS SY-300** | `kontakt-dev`, `maschine-plus`, `seqtrak`, `se02`, `sy300` | Upstream mappings. Kontakt covers script diagnostics. Hardware access untested |
 
 [All 267 profiles](docs/support.md) · [One-call workflows](docs/connections.md) · [877 tool mappings](docs/catalog.md) · [Upstream references](docs/research/tool-sources.tsv)
-
-## What we’re building for
-
-Imagine asking a model to compare three versions of a drop. Did the bass mask the kick?
-Did the vocal lose its place when the synth opened up? Does the delay tail reach the next
-phrase? All three questions concern the **same mix**.
-
-Our design assumes future models will track more of these relationships in one listen.
-VSTudio can already prepare the comparisons, keep the full mix and individual stems aligned,
-and replay a particular beat. How reliably a model can hear a difference or make a musical
-decision remains an open question. The producer chooses what to keep.
-
-- **One DAW, many plugins.** Discover a particular instrument, effect or helper when needed.
-  The model sees six top-level tools, even as the module catalog grows.
-- **One request, several mixes.** Specify the combinations worth comparing. Independent
-  plugin jobs can run in parallel. Commands for the same DAW stay ordered.
-- **One mix, several observation points.** Mark the times and tracks that matter. Recall
-  a window in context or solo the relevant stems without rerunning the plugins.
 
 [How batch works](docs/batch.md) · [DAW connections](docs/daws.md) · [Provider setup](docs/modules.md) · [Roadmap in Chinese](docs/ROADMAP.zh-CN.md)
 
@@ -110,8 +110,7 @@ Keep the server running to reuse plugin instances.
 }
 ```
 
-For listening experiments, our suggested starting point is GPT-6.3 Astra or a newer
-multimodal model. Check that the client delivers the audio and image blocks to the model.
+For listening experiments, check that the client delivers the audio and image blocks to the model.
 With a text-only client, play the local WAV yourself and return your notes.
 No model API key goes into this server.
 
