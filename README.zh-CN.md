@@ -75,7 +75,7 @@ uv run vstudio config arturia-dx7-v pazo-vital surge
 
 | 工具 | 作用 |
 |---|---|
-| `discover` | 查插件、参数、轨道和单个曲风 Skill |
+| `discover` | [工程感知](docs/awareness.md#工程感知) · 查插件、参数、轨道和单个曲风 Skill |
 | `module` | 调用已授权的 DAW 或插件助手 |
 | `arrange` | 读取工程片段、建立新版本、局部改写和导出 |
 | `batch` | 协调多组插件任务、输出多版混音、回听观察点 |

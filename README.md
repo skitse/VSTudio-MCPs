@@ -122,7 +122,7 @@ No model API key goes into this server.
 
 | Tool | What it does |
 |---|---|
-| `discover` | Find installed plugins, inspect parameters in native units, page through tracks or load one skill |
+| `discover` | [Session awareness](docs/awareness.md) · Find installed plugins, inspect parameters in native units, page through tracks or load one skill |
 | `module` | Run permitted operations on a selected DAW or plugin helper |
 | `arrange` | Read MIDI, FLP or ALS excerpts, branch a revision, punch in notes and export tracks |
 | `batch` | Coordinate provider jobs, print alternative mixes and recall observation points |

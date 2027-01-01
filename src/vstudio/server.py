@@ -36,12 +36,27 @@ async def discover(
     controls: list[dict] | None = None,
     style: str | None = None,
     revision: str | None = None,
+    awareness: bool = False,
+    since: str | None = None,
 ) -> str:
-    """controls=[{"plugin":"OTT.vst3","keys":["depth"]}] inspects multiple plugins. Or use query/start, option_start and member per entry.
+    """awareness=true reads DAW focus and transport (since=cursor for changes), or compares revision to parent. Changes have unknown authors.
+    controls=[{"plugin":"OTT.vst3","keys":["depth"]}] inspects multiple plugins. Or use query/start, option_start and member per entry.
     Page a revision's tracks with query and start, or give style="*" for genre layers and an ID for one guide. tested=true lists published plugin checks. catalog=true searches DAW and plugin modules. Otherwise browse installed VST3/AU names, ready recipes and modules. Set plugin to inspect 16
     parameters filtered by query, in native units. Use member for bundles or profile for a recipe and its helpers."""
     if start < 0:
         raise ValueError("Start at zero or later")
+    if awareness:
+        from . import awareness as context
+
+        if revision is not None:
+            if since is not None:
+                raise ValueError("Revisions compare to their parent. Omit since.")
+            data = await anyio.to_thread.run_sync(context.revision_summary, revision, start)
+        else:
+            data = await context.live(since)
+        return json.dumps(data, ensure_ascii=False, allow_nan=False, separators=(",", ":"))
+    if since is not None:
+        raise ValueError("Use since with awareness=true")
     if controls is not None:
         from .controls import inspect_many
 
