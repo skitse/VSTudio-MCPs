@@ -8,6 +8,8 @@ from pathlib import Path
 
 from .config import settings
 
+MASCHINE_ENDPOINT = "http://maschine-plus.local:3019/mcp"
+
 
 @cache
 def registry():
@@ -28,10 +30,20 @@ def registry():
         source = row["repository"]
         row["url"] = source if source.startswith("https://") else "https://github.com/" + source
         result[name] = row
+    defaults = json.loads(Path(__file__).with_name("module_args.json").read_text(encoding="utf-8"))
+    if unknown := defaults.keys() - result.keys():
+        raise ValueError(f"Unknown profiles with fixed arguments: {unknown}")
     for name, row in result.items():
         row["provider"] = row["launcher"][4:] if row["launcher"].startswith("via:") else name
         if row["provider"] not in result or result[row["provider"]]["launcher"].startswith("via:"):
             raise ValueError(f"Invalid shared backend: {name}")
+        if name in defaults:
+            fixed = defaults[name]
+            if fixed.keys() - row["bindings"].keys() or not all(
+                isinstance(v, dict) for v in fixed.values()
+            ):
+                raise ValueError(f"Invalid fixed arguments: {name}")
+            row["fixed"] = fixed
     return result
 
 
@@ -55,13 +67,24 @@ def routes(query=""):
     return result
 
 
-def template(name):
+def template(*names):
+    """Emit one opt-in configuration block for each distinct backend."""
     directory = registry()
-    row = directory[name]
-    name = row["provider"]
+    grouped = {}
+    for key in names:
+        if key not in directory:
+            raise ValueError(f"Unknown profile {key}. Search vstudio catalog first.")
+        row = directory[key]
+        grouped.setdefault(row["provider"], []).append(row)
+    return "\n\n".join(_template(backend, rows, directory) for backend, rows in grouped.items())
+
+
+def _template(name, rows, directory):
     cmd = directory[name]["launcher"]
     if cmd.startswith("http://"):
         cfg = dict(url=cmd)
+        if cmd == MASCHINE_ENDPOINT:
+            cfg["device"] = "maschine-plus"
     elif cmd == "socket":
         cfg = dict(type="plugshell", port=8767)
     elif cmd == "cli":
@@ -71,12 +94,15 @@ def template(name):
         cfg = dict(command="/path/to/" + (name if path == "LOCAL" else path), args=args)
     return "\n".join(
         [
-            f"# {row['url']}",
+            *(
+                f"# {url}"
+                for url in dict.fromkeys([directory[name]["url"], *(r["url"] for r in rows)])
+            ),
             f"[modules.{name}]",
             *(f"{k} = {json.dumps(v)}" for k, v in cfg.items()),
             "allow = []",
             "# Review and allow only the operations you trust: "
-            + ", ".join(row["bindings"].values()),
+            + ", ".join(dict.fromkeys(tool for r in rows for tool in r["bindings"].values())),
         ]
     )
 
@@ -92,6 +118,18 @@ def resolve(name, tool, conf=None):
         return (hints | overrides)[tool[1:]]
     except KeyError as error:
         raise ValueError(f"Unknown capability {name}/{tool}") from error
+
+
+def binding(name, label, conf):
+    """Attach a selector only to the catalog alias for which it was reviewed."""
+    tool = resolve(name, label, conf)
+    if not label or not label.startswith("@"):
+        return tool, {}
+    key = label[1:]
+    entry = registry().get(name, {})
+    if tool != entry.get("bindings", {}).get(key):
+        return tool, {}
+    return tool, entry.get("fixed", {}).get(key, {})
 
 
 def guide():
@@ -111,7 +149,13 @@ def guide():
         "---|---|---|---|---",
     ]
     for name, row in registry().items():
-        aliases = ", ".join(f"`@{k}` → `{v}`" for k, v in row["bindings"].items())
+
+        def display(k, v, profile=row):
+            args = profile.get("fixed", {}).get(k)
+            suffix = " " + json.dumps(args, ensure_ascii=False) if args else ""
+            return f"`@{k}` → `{v}{suffix}`"
+
+        aliases = ", ".join(display(k, v) for k, v in row["bindings"].items())
         lines.append(
             f"`{name}` | [{row['product']}]({row['url']}) | {row['family']} | `{row['provider']}` | {aliases or 'discover'}"
         )

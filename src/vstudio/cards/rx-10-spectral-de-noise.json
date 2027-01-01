@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "rx-10-spectral-de-noise",
+  "plugin": "RX 10 Spectral De-noise.vst3",
+  "source": "repair",
+  "listen_for": "Does hiss fall evenly in the quiet gaps, or do isolated tones start to linger?",
+  "controls": {
+    "adaptive_learning": "Learn the noise floor during playback",
+    "linked_reduction_db": "Linked tonal and noise reduction in dB"
+  },
+  "recipe": {
+    "adaptive_learning": [
+      true
+    ],
+    "linked_reduction_db": [
+      3.0,
+      11.0,
+      19.0
+    ]
+  },
+  "tested": "macOS arm64, iZotope RX 10 Spectral De-noise 10.3.0, two uncached passes on the bundled input",
+  "helpers": [
+    "rx-stats"
+  ]
+}

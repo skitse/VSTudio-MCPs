@@ -13,11 +13,11 @@ experimental, commercial and archived projects. Presence is not an endorsement.
 
 | What you need | What we checked | Evidence |
 |---|---|---|
-| A sound you can try now | Seven VST3 recipes plus one separate AU build passed two offline renders per setting on one Mac. Five other probes were inconclusive, silent or timed out | [Plugin versions and controls](../compatibility.md) |
-| A particular backend | Seven external MCP processes probed locally, including the optional Ableton stack and a local DAW Tools helper | [Per-provider results](../modules.md) |
-| An integration profile | 173 profile IDs, 167 distinct provider keys. 152 profiles include named mappings. 21 provide discovery or launch hints only | [Templates and aliases](../catalog.md) |
+| A sound you can try now | 19 VST3 recipes and two AU recipes passed two offline renders per setting on one Mac. 21 other checks recorded limits or failures | [Plugin versions and controls](../compatibility.md) |
+| A particular backend | 27 external server configurations probed over two rounds. See [20 pinned providers](provider-probes.json) from the most recent pass | [Per-provider results](../modules.md) |
+| An integration profile | 267 profile IDs, 239 distinct provider keys. 246 profiles include named mappings. 21 provide discovery or launch hints only | [Templates and aliases](../catalog.md) |
 | A DAW connection | Live, FL and Cubase note conversions tested with representative fixtures. We read real ALS and FLP files locally. No claim of a simultaneous live host test | [DAW setup](../daws.md) |
-| An approach to build on | 614 external candidate identifiers after grouping obvious duplicates and aliases. 130 match at least one profile by source identifier or documented alias | [Research leads](leads.tsv) |
+| An approach to build on | 614 external candidate identifiers after grouping obvious duplicates and aliases. 159 match at least one profile by source identifier or documented alias | [Research leads](leads.tsv) |
 | Unmerged work | 83 Ableton proposals inventoried. The pinned PR stack and selected adjacent tests were examined separately | [Upstream work](../upstream.md) |
 
 One profile can name multiple plugins, one backend can serve several profiles and a plugin can
@@ -61,10 +61,26 @@ three registry searches returned zero rows. This is a stopping rule, not proof o
   duplicated PyPI versions, a Beat/FX article, integration profiles and music studies.
   Multiple URLs for the same package or paper are preserved in the source ledger only.
 
+## Module follow-up on 2027-01-01 UTC
+
+The original search snapshot is preserved. Its profile pointers were refreshed. A later
+[102-repository review](module-review.tsv) used a mixture of previously screened results,
+targeted searches and official integration documentation. 71 of these repositories supplied 72 backend IDs. The other 31 have individual screening notes. One
+repository can serve multiple targets, including the separate Kontakt and Maschine+ protocols
+from Native Instruments. On top of those 72 profiles we added 22 synth-specific routes
+on an existing Pazo server. See [binding examples](../connections.md).
+
+We started 20 independent provider builds in temporary, network-isolated environments.
+They reported 624 tool definitions in aggregate. We confirmed the presence of 115
+distinct backend/tool pairs used by the mappings for these 20 providers.
+A [per-provider record](provider-probes.json) includes source revisions, observed tool
+counts, mapped names and results of selected calls. Nothing here implies all 624 actions
+were executed. Separate file-level and real-time capabilities matter.
+
 ## How to check a mapping
 
-The [source ledger](tool-sources.tsv) has a reference for all 479 profile-to-tool mappings,
-plus one entry per discovery-only profile. We located 443 names in public repository files
+The [source ledger](tool-sources.tsv) has a reference for all 877 profile-to-tool mappings,
+plus one entry per discovery-only profile. We located 841 names in public repository files
 and 36 in vendor manuals. Each GitHub row includes a link and the observed file blob SHA.
 Links following a branch can move as a repository changes. The ledger is evidence for names
 in public materials. It does not establish that your edition exposes the tool, that a protocol

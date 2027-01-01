@@ -3,7 +3,7 @@ gh:1424106785	gh	direct	Erraticer/errasynth	Erraticer/errasynth	erra	gh-1 gh-8 g
 gh:1325479147	gh	adjacent	n1m21n/Infinite	n1m21n/Infinite		gh-1 gh-6 gh-8
 gh:1450395157	gh	direct	dev-universe/fender-studio-pro-mcp	dev-universe/fender-studio-pro-mcp	fender	gh-1 gh-6
 gh:1495289150	gh	direct	johannhartmann/cubase-mcp	johannhartmann/cubase-mcp	cubase	gh-1 gh-6
-gh:1339229451	gh	direct	miskibin/synkopa	miskibin/synkopa		gh-1 gh-6
+gh:1339229451	gh	direct	miskibin/synkopa	miskibin/synkopa	synkopa	gh-1 gh-6
 gh:1404057058	gh	direct	luolianst/tsov	luolianst/tsov	tsov	gh-1 gh-6
 gh:1240812394	gh	direct	fortunto2/superduper-dsp	fortunto2/superduper-dsp	superduper	gh-1 gh-3 gh-4 gh-8 gh-12
 gh:1357785427	gh	direct	xDarkzx/Audacity4-MCP	xDarkzx/Audacity4-MCP	audacity	gh-1
@@ -35,7 +35,7 @@ gh:1271889379	gh	adjacent	sgm-audio/apc-mcp	sgm-audio/apc-mcp	apc	gh-1 gh-3 gh-4
 gh:1421501620	gh	direct	cristonj/VibeDAW	cristonj/VibeDAW		gh-1 gh-6 gh-17
 gh:1484120691	gh	direct	alge2402/OpenDAW	alge2402/OpenDAW		gh-1 gh-6
 gh:1499275385	gh	direct	gio-dev-bio/cubase-bridge	gio-dev-bio/cubase-bridge		gh-1
-gh:1493530493	gh	direct	justConf1ict/fl-studio-mcp-community	justConf1ict/fl-studio-mcp-community		gh-1
+gh:1493530493	gh	direct	justConf1ict/fl-studio-mcp-community	justConf1ict/fl-studio-mcp-community	fl-community	gh-1
 gh:1404415272	gh	direct	gradetwo/yeban	gradetwo/yeban		gh-1 gh-6 gh-17
 gh:1490302447	gh	direct	Baccan-Audio/baccan-studio	Baccan-Audio/baccan-studio		gh-1 gh-6 gh-12
 gh:1499071756	gh	direct	LogicCuteGuy/bitwig-mcp	LogicCuteGuy/bitwig-mcp	bitwig	gh-1 gh-6 gh-14
@@ -111,7 +111,7 @@ gh:1333224233	gh	irrelevant	novolgit/vstok-agent-plugins			gh-2
 gh:1332492973	gh	adjacent	Justinandjohnson/vst-installer-agent	Justinandjohnson/vst-installer-agent		gh-2 gh-3 gh-4
 gh:1225031977	gh	direct	Julalo/FLCreator	Julalo/FLCreator		gh-2
 gh:1252465968	gh	direct	enkerewpo/soniq	enkerewpo/soniq	soniq	gh-2 gh-6 gh-9 gh-13 gh-14 gh-18 gh-21
-gh:1447188317	gh	direct	WTdusk/GP-Bridge	WTdusk/GP-Bridge		gh-2 gh-16
+gh:1447188317	gh	direct	WTdusk/GP-Bridge	WTdusk/GP-Bridge	gp-bridge	gh-2 gh-16
 gh:1517316158	gh	direct	Lasty777/MasterLab	Lasty777/MasterLab		gh-2
 gh:1273520724	gh	direct	T-Rzeznik/reaper-composer	T-Rzeznik/reaper-composer		gh-2 gh-6
 gh:1457417788	gh	adjacent	AllegroMoltoV/audio-plugin-soko-kun	AllegroMoltoV/audio-plugin-soko-kun	soko	gh-2 gh-3 gh-4 gh-12
@@ -193,7 +193,7 @@ gh:1159202394	gh	direct	koltyj/logic-pro-mcp	koltyj/logic-pro-mcp	logic-pro	gh-6
 gh:1212953179	gh	direct	xDarkzx/Reaper-MCP	xDarkzx/Reaper-MCP	reaper-plugins	gh-6 gh-17 gh-20 gh-21
 gh:1114543213	gh	direct	TwelveTake-Studios/reaper-mcp	TwelveTake-Studios/reaper-mcp	reaper-twelve	gh-6 gh-17 gh-21
 gh:1297571002	gh	direct	wstierhout/ableton-live-mcp	wstierhout/ableton-live-mcp	live-notation	gh-6 gh-13
-gh:1125853543	gh	direct	ptaczek/daw-mcp	ptaczek/daw-mcp		gh-6 gh-13
+gh:1125853543	gh	direct	ptaczek/daw-mcp	ptaczek/daw-mcp	daw-px	gh-6 gh-13
 gh:976725068	gh	direct	wegitor/reaper-reapy-mcp	wegitor/reaper-reapy-mcp		gh-6
 gh:1250009810	gh	direct	rosasynthesiz/flstudio-mcp	rosasynthesiz/flstudio-mcp	fl-mix	gh-6
 gh:1143513174	gh	direct	jpoindexter/ableton-mcp	jpoindexter/ableton-mcp		gh-6 gh-13
@@ -204,26 +204,26 @@ gh:1311645784	gh	direct	user1303836/kumi	user1303836/kumi		gh-6
 gh:1422996048	gh	direct	heshengtao/ai-daw	heshengtao/ai-daw		gh-6
 gh:1346544228	gh	direct	BanneBanning/logician-mcp	BanneBanning/logician-mcp	logician	gh-6
 gh:954602402	gh	direct	pyroqbit/ardour-mcp	pyroqbit/ardour-mcp		gh-6
-gh:1327057331	gh	direct	pajdarova/FenderStudioProMCP	pajdarova/FenderStudioProMCP		gh-6
+gh:1327057331	gh	direct	pajdarova/FenderStudioProMCP	pajdarova/FenderStudioProMCP	studio-mcu	gh-6
 gh:1222788897	gh	direct	fadelabs/phantom	fadelabs/phantom	phantom	gh-6
 gh:1256742259	gh	irrelevant	kwakseongjae/dawn-cut			gh-6
 gh:1226118023	gh	direct	jarmstrong158/waveform-MCP	jarmstrong158/waveform-MCP	waveform	gh-6 gh-17
-gh:1477828057	gh	direct	8cheh/dsh-medit	8cheh/dsh-medit		gh-6 gh-26
+gh:1477828057	gh	direct	8cheh/dsh-medit	8cheh/dsh-medit	medit	gh-6 gh-26
 gh:1364346312	gh	direct	valentijnh/livebridge-ableton-mcp	valentijnh/livebridge-ableton-mcp	livebridge	gh-6 gh-13 gh-14 gh-17
 gh:1136451573	gh	adjacent	Conceptual-Machines/magda-core	Conceptual-Machines/magda-core		gh-6 gh-21
 gh:1261908097	gh	direct	yokadeeds-dev/yoka-cubase-mcp	yokadeeds-dev/yoka-cubase-mcp	cubase-mcu	gh-6
-gh:1271567250	gh	direct	wretcher207/reaper-daemon	wretcher207/reaper-daemon		gh-6
+gh:1271567250	gh	direct	wretcher207/reaper-daemon	wretcher207/reaper-daemon	rpr-daemon	gh-6
 gh:1093241392	gh	irrelevant	samvas-codes/dawshund_mcp			gh-6
-gh:1409452345	gh	direct	rosasynthesiz/logic-pro-mcp	rosasynthesiz/logic-pro-mcp		gh-6
+gh:1409452345	gh	direct	rosasynthesiz/logic-pro-mcp	rosasynthesiz/logic-pro-mcp	logic-pro-files	gh-6
 gh:1222125132	gh	adjacent	glincker/ableton-skills	glincker/ableton-skills		gh-6 gh-13
 gh:1331374720	gh	direct	synopsys0/postfader-fl-studio-mcp	synopsys0/postfader-fl-studio-mcp	postfader	gh-6
 gh:994304163	gh	direct	Aavishkar-Kolte/reaper-daw-mcp-server	Aavishkar-Kolte/reaper-daw-mcp-server		gh-6
 gh:1109741345	gh	adjacent	s2d01/daw-midi-generator-mcp	s2d01/daw-midi-generator-mcp		gh-6
-gh:1420384855	gh	direct	BANANASJIM/bitwig-agent	BANANASJIM/bitwig-agent		gh-6
+gh:1420384855	gh	direct	BANANASJIM/bitwig-agent	BANANASJIM/bitwig-agent	bitwig-grid	gh-6
 gh:1262397371	gh	direct	samarthmahendraneu/cadence-live	samarthmahendraneu/cadence-live		gh-6 gh-13
 gh:1463096809	gh	direct	shvaykovski/reaper-daw-mcp-server	shvaykovski/reaper-daw-mcp-server		gh-6
 gh:1143283601	gh	direct	wastee/REAPER-MCP-Skills-Example	wastee/REAPER-MCP-Skills-Example		gh-6
-gh:1183796109	gh	direct	dreamrec/LivePilot	dreamrec/LivePilot		gh-6 gh-13
+gh:1183796109	gh	direct	dreamrec/LivePilot	dreamrec/LivePilot	livepilot	gh-6 gh-13
 gh:1257675919	gh	direct	Axyom/openwig	Axyom/openwig		gh-6
 gh:1427599793	gh	direct	juancruzmunozalbelo/oxide-studio	juancruzmunozalbelo/oxide-studio		gh-6
 gh:1382305538	gh	direct	BerkantACUN/bandlab-mcp	BerkantACUN/bandlab-mcp	bandlab	gh-6 gh-17
@@ -231,7 +231,7 @@ gh:1268158232	gh	direct	hrubiian/daw-ai	hrubiian/daw-ai		gh-6
 gh:1292424254	gh	direct	zhanghuisen/ReaperAI	zhanghuisen/ReaperAI		gh-6
 gh:1239824875	gh	irrelevant	MillenniumDawn/millennium-dawn-mcp			gh-6
 gh:1507444010	gh	adjacent	Vanuan/awesome-bitwig-mcp	Vanuan/awesome-bitwig-mcp		gh-6
-gh:1471434387	gh	direct	Tayhirro/fl-native-bridge	Tayhirro/fl-native-bridge		gh-6
+gh:1471434387	gh	direct	Tayhirro/fl-native-bridge	Tayhirro/fl-native-bridge	fl-native	gh-6
 gh:1424496550	gh	direct	iltempe/openband	iltempe/openband		gh-6 gh-8 gh-26
 gh:985418283	gh	adjacent	PradeepaRW/project-nova	PradeepaRW/project-nova		gh-6
 gh:1497548825	gh	direct	Tobias2888/syntra	Tobias2888/syntra		gh-6
@@ -243,8 +243,8 @@ gh:1389424110	gh	direct	newsbubbles/ismail	newsbubbles/ismail		gh-6 gh-8
 gh:1323021371	gh	direct	flujo-app/mcp-audio-studio-mcpapp	flujo-app/mcp-audio-studio-mcpapp		gh-6
 gh:1441769306	gh	direct	Rtur2003/FL-MCP	Rtur2003/FL-MCP	fl-mcp	gh-6
 gh:1257609811	gh	direct	OthmanAdi/loophole	OthmanAdi/loophole		gh-6 gh-13
-gh:1350108308	gh	direct	muhwagwa0112/cubase-complete-mcp	muhwagwa0112/cubase-complete-mcp		gh-6
-gh:1194716054	gh	direct	gpulga/ableton-dj-mcp	gpulga/ableton-dj-mcp		gh-6 gh-13 gh-18 gh-21
+gh:1350108308	gh	direct	muhwagwa0112/cubase-complete-mcp	muhwagwa0112/cubase-complete-mcp	cubase-complete	gh-6
+gh:1194716054	gh	direct	gpulga/ableton-dj-mcp	gpulga/ableton-dj-mcp	live-dj	gh-6 gh-13 gh-18 gh-21
 gh:1267975062	gh	direct	AnqiPinku/reaper-mcp-v2	AnqiPinku/reaper-mcp-v2		gh-6
 gh:1463992637	gh	direct	cedrati/ableton-studio-mcp	cedrati/ableton-studio-mcp	live-studio	gh-6 gh-8 gh-13 gh-17 gh-21
 gh:1273472282	gh	direct	T-Rzeznik/reaper-mcp	T-Rzeznik/reaper-mcp	reaper-fx	gh-6
@@ -365,7 +365,7 @@ gh:1310424666	gh	irrelevant	D10100111001/dawat-plugin			gh-6
 gh:1255534151	gh	direct	kalashnikxvxiii/fl-studio-claude-mcp	kalashnikxvxiii/fl-studio-claude-mcp		gh-6
 gh:1469438029	gh	direct	thegdsks/composer-ai-daw	thegdsks/composer-ai-daw		gh-6
 gh:1403175151	gh	direct	vidux/GreanTeaDawy	vidux/GreanTeaDawy		gh-6
-gh:1512551892	gh	direct	remygui/nuendo-mcp	remygui/nuendo-mcp		gh-6
+gh:1512551892	gh	direct	remygui/nuendo-mcp	remygui/nuendo-mcp	nuendo	gh-6
 gh:1462014286	gh	adjacent	blaze-apps/monody-mcp	blaze-apps/monody-mcp		gh-6 gh-9
 gh:1457288691	gh	irrelevant	HissingSpider/DeerDawn			gh-6
 gh:1474818304	gh	fork	drtranceypants/hypnomix-daw			gh-6
@@ -391,10 +391,10 @@ gh:1136459191	gh	adjacent	PlumbMonkey/local-ai-agent	PlumbMonkey/local-ai-agent	
 gh:1465567152	gh	direct	Uncheese1Unko/rust-studio	Uncheese1Unko/rust-studio		gh-6
 gh:1433250289	gh	adjacent	wassertim/tonpult-skills	wassertim/tonpult-skills		gh-6
 gh:1506977429	gh	irrelevant	m7mdra/dawr			gh-6
-gh:1419139973	gh	direct	jhonsu01/soundcraft-mcp-server	jhonsu01/soundcraft-mcp-server		gh-6
+gh:1419139973	gh	direct	jhonsu01/soundcraft-mcp-server	jhonsu01/soundcraft-mcp-server	soundcraft	gh-6
 gh:1482433144	gh	direct	Pabsetchak/fl-studio-mcp	Pabsetchak/fl-studio-mcp		gh-6
 gh:1458550544	gh	adjacent	tuttidaw/tutticode	tuttidaw/tutticode		gh-6 gh-26
-gh:1478623612	gh	direct	thehamsti/faderrelay	thehamsti/faderrelay		gh-6
+gh:1478623612	gh	direct	thehamsti/faderrelay	thehamsti/faderrelay	faderrelay	gh-6
 gh:1486956171	gh	adjacent	Rouzzf/LumaForge	Rouzzf/LumaForge		gh-6
 gh:1499298871	gh	adjacent	gyopiazza/aeai	gyopiazza/aeai		gh-6 gh-26
 gh:1493935526	gh	irrelevant	SasoGH/DAWXE.Releases			gh-6
@@ -422,7 +422,7 @@ gh:1449895333	gh	adjacent	xt-ml/shadow-claw-daw	xt-ml/shadow-claw-daw		gh-6
 gh:1428639691	gh	fork	kovtun-oleksii/ableton-producer-mcp			gh-6 gh-13
 gh:1458071459	gh	direct	CristianAntVal85/Reaper-Copilot	CristianAntVal85/Reaper-Copilot		gh-6
 gh:1477414342	gh	adjacent	Mindhikers/mindhikers-music-director	Mindhikers/mindhikers-music-director		gh-6
-gh:1262489871	gh	direct	mal0ware/Orpheus	mal0ware/Orpheus		gh-6
+gh:1262489871	gh	direct	mal0ware/Orpheus	mal0ware/Orpheus	orpheus	gh-6
 gh:1282972547	gh	direct	undistracted2cha/cadence	undistracted2cha/cadence		gh-6
 gh:1216097556	gh	direct	Griffisaurus/serenade	Griffisaurus/serenade		gh-6
 gh:1476285918	gh	direct	shogo-yanuma/sdfx-music-maker	shogo-yanuma/sdfx-music-maker		gh-6
@@ -467,7 +467,7 @@ gh:1506252710	gh	direct	jayzone80/AMDL-Studio	jayzone80/AMDL-Studio		gh-6
 gh:1468979880	gh	irrelevant	Dibaledesma/winematch			gh-6
 gh:1511505253	gh	direct	KrasimirKralev/krasibeats	KrasimirKralev/krasibeats		gh-6 gh-17
 gh:1244098656	gh	direct	RicaLongoBr/mosaic-live-vibe-coding	RicaLongoBr/mosaic-live-vibe-coding		gh-6
-gh:1495417529	gh	direct	valongo-audio/pazo	valongo-audio/pazo	pazo	gh-6 gh-10 gh-15
+gh:1495417529	gh	direct	valongo-audio/pazo	valongo-audio/pazo	pazo pazo-vital pazo-surge arturia-mini-v4 arturia-jun-6-v arturia-prophet-5-v arturia-jup-8-v4 arturia-op-xa-v arturia-cs-80-v4 arturia-korg-ms-20-v arturia-acid-v arturia-sem-v3 arturia-minifreak-v arturia-solina-v2 arturia-minibrute-v arturia-memory-v arturia-synthx-v arturia-jup-8000-v arturia-sq80-v arturia-prophet-vs-v arturia-cz-v arturia-dx7-v arturia-matrix-12-v2	gh-6 gh-10 gh-15
 gh:1462718788	gh	direct	marcushorndt/loopstudio	marcushorndt/loopstudio		gh-6 gh-11 gh-13
 gh:1438833872	gh	direct	MarkRoyal44/FL-Studio-Agent-Composer	MarkRoyal44/FL-Studio-Agent-Composer		gh-6
 gh:1518454371	gh	direct	yagofor/upstroke	yagofor/upstroke		gh-6
@@ -717,7 +717,7 @@ gh:1173178164	gh	direct	nicholasbien/ableton-mcp-pro	nicholasbien/ableton-mcp-pr
 gh:1079528206	gh	adjacent	Ziforge/ableton-liveapi-tools	Ziforge/ableton-liveapi-tools		gh-13
 gh:1413114871	gh	direct	CanArslanDev/ableton-live-mcp	CanArslanDev/ableton-live-mcp		gh-13
 gh:949101296	gh	direct	androidStern-personal/ableton-vibe	androidStern-personal/ableton-vibe		gh-13
-gh:1182146042	gh	direct	jmedure/talkback-mcp	jmedure/talkback-mcp		gh-13
+gh:1182146042	gh	direct	jmedure/talkback-mcp	jmedure/talkback-mcp	live-talkback	gh-13
 gh:1261460894	gh	direct	jasper-zheng/ableton-sdk-mcp	jasper-zheng/ableton-sdk-mcp		gh-13
 gh:1147471152	gh	direct	christopherwxyz/remix-mcp	christopherwxyz/remix-mcp		gh-13
 gh:1137188291	gh	direct	chasewhughes/AbletonComposer	chasewhughes/AbletonComposer		gh-13
@@ -730,9 +730,9 @@ gh:1295969586	gh	direct	ntworm/ableton-mcp-server	ntworm/ableton-mcp-server	live
 gh:1464712846	gh	direct	alanmiron966-prog/mcp-ableton-full	alanmiron966-prog/mcp-ableton-full		gh-13
 gh:1089026711	gh	direct	closestfriend/ableton-proj-mcp	closestfriend/ableton-proj-mcp		gh-13
 gh:1260338593	gh	direct	jon-wrennall/ableton-mcp-extended	jon-wrennall/ableton-mcp-extended		gh-13
-gh:1260068757	gh	direct	pnomolos/live-wire	pnomolos/live-wire		gh-13
+gh:1260068757	gh	direct	pnomolos/live-wire	pnomolos/live-wire	live-wire	gh-13
 gh:1047111172	gh	direct	mattypie/ableton-mcp-extended	mattypie/ableton-mcp-extended		gh-13
-gh:1266638562	gh	direct	pawelknorps/maxmsp-mcp	pawelknorps/maxmsp-mcp		gh-13
+gh:1266638562	gh	direct	pawelknorps/maxmsp-mcp	pawelknorps/maxmsp-mcp	maxmsp	gh-13
 gh:952495646	gh	direct	WitchElaina/ableton-live-mcp	WitchElaina/ableton-live-mcp		gh-13
 gh:1300095025	gh	adjacent	zayansalman/ableton-ai-toolkit	zayansalman/ableton-ai-toolkit		gh-13
 gh:1290326269	gh	direct	TropinAlexey/ableton-and-max-mcp	TropinAlexey/ableton-and-max-mcp		gh-13
@@ -764,9 +764,9 @@ gh:1414553203	gh	direct	cmdiego/ableton_live_mcp	cmdiego/ableton_live_mcp		gh-13
 gh:1057627185	gh	direct	ccrraaiigg/ableton-mcp	ccrraaiigg/ableton-mcp		gh-13
 gh:1181932294	gh	direct	rokbag/ableton-mcp	rokbag/ableton-mcp		gh-13
 gh:1501631714	gh	direct	Alex-Roch/AbletonMCPLiveListen	Alex-Roch/AbletonMCPLiveListen		gh-13
-gh:1315491135	gh	direct	ju5tinz/ableton-mcp-server	ju5tinz/ableton-mcp-server		gh-13
+gh:1315491135	gh	direct	ju5tinz/ableton-mcp-server	ju5tinz/ableton-mcp-server	ableton-agent	gh-13
 gh:1230988585	gh	direct	djspilot/ableton-llm-mcp	djspilot/ableton-llm-mcp		gh-13
-gh:597315188	gh	direct	cafeTechne/toneloom	cafeTechne/toneloom		gh-13
+gh:597315188	gh	direct	cafeTechne/toneloom	cafeTechne/toneloom	toneloom	gh-13
 gh:1236239771	gh	direct	mrinalghosh/ableton-mcp	mrinalghosh/ableton-mcp		gh-13
 gh:1374028694	gh	direct	AhmSulman/AbletonMCP	AhmSulman/AbletonMCP		gh-13
 gh:1106706052	gh	uncertain	vl4duu/ableton-live-assistant-mcp	vl4duu/ableton-live-assistant-mcp		gh-13
@@ -838,7 +838,7 @@ gh:1485760690	gh	direct	53hp/ableton-bridge	53hp/ableton-bridge		gh-13
 gh:1392925214	gh	direct	aoe1928/live-bridge	aoe1928/live-bridge		gh-13
 gh:1325398271	gh	direct	Alberton-projects/alberton_mcp-for-live	Alberton-projects/alberton_mcp-for-live		gh-13
 gh:1250183608	gh	adjacent	dnkrow/claude-code-ableton-mac	dnkrow/claude-code-ableton-mac		gh-13
-gh:1440259047	gh	direct	paulpwo/batuta-mcp	paulpwo/batuta-mcp		gh-13
+gh:1440259047	gh	direct	paulpwo/batuta-mcp	paulpwo/batuta-mcp	batuta	gh-13
 gh:1441369952	gh	direct	ecarter/als-tools-mcp	ecarter/als-tools-mcp		gh-13
 gh:1305272823	gh	adjacent	Florkin/claude-ableton-skills	Florkin/claude-ableton-skills		gh-13
 gh:1469104132	gh	direct	yokadeeds-dev/ableton-y-bridge	yokadeeds-dev/ableton-y-bridge		gh-13
@@ -884,7 +884,7 @@ gh:1441703615	gh	irrelevant	Alpha-Park/genpark-personal-agent-intermittent-fasti
 gh:1310582365	gh	irrelevant	api-evangelist/blume			gh-14
 gh:1486959197	gh	irrelevant	ASB-Engineering/kontakt-mcp			gh-16
 gh:1509147854	gh	direct	BetterInc/mcp-bridge-playbox	BetterInc/mcp-bridge-playbox	fl-playbox	gh-16
-gh:1320088898	gh	direct	calesthio/Resonant	calesthio/Resonant		gh-17
+gh:1320088898	gh	direct	calesthio/Resonant	calesthio/Resonant	resonant	gh-17
 gh:1296959361	gh	adjacent	wassermanproductions/unofficial-davinci-mcp	wassermanproductions/unofficial-davinci-mcp		gh-17
 gh:1439666264	gh	irrelevant	bvdr/autodeck			gh-17
 gh:1421365304	gh	adjacent	soundza/soundza-mcp	soundza/soundza-mcp		gh-17
@@ -895,7 +895,7 @@ gh:1514905888	gh	adjacent	luvdoping/luvdoping	luvdoping/luvdoping		gh-17
 gh:1435994753	gh	direct	Igriscodes/dj-mcp	Igriscodes/dj-mcp		gh-17 gh-21
 gh:1491061432	gh	direct	gogoymh/composing-mcp	gogoymh/composing-mcp		gh-17
 gh:1397174416	gh	direct	perzibel/ai-music-studio	perzibel/ai-music-studio		gh-17
-gh:1474037896	gh	direct	libraz/libsonare-mcp	libraz/libsonare-mcp		gh-17
+gh:1474037896	gh	direct	libraz/libsonare-mcp	libraz/libsonare-mcp	sonare	gh-17
 gh:1495652304	gh	direct	TheRealGalli/roccia-mcp	TheRealGalli/roccia-mcp		gh-17
 gh:1498638921	gh	direct	SauersML/logic-mcpl	SauersML/logic-mcpl		gh-17
 gh:1518134906	gh	adjacent	speechgen/speechgen-audio-mcp	speechgen/speechgen-audio-mcp		gh-17
@@ -972,7 +972,7 @@ gh:302603001	gh	irrelevant	qier222/YesPlayMusic			gh-26
 gh:1424819645	gh	irrelevant	fzn0x/mixmusic			gh-26
 gh:1434107940	gh	adjacent	groovesheet/groovesheet-plugins	groovesheet/groovesheet-plugins		gh-26
 gh:1433474907	gh	irrelevant	TheMarco/claude-music-video			gh-26
-gh:1335412785	gh	direct	Zierax/fl-studio-mcp	Zierax/fl-studio-mcp		gh-26
+gh:1335412785	gh	direct	Zierax/fl-studio-mcp	Zierax/fl-studio-mcp	fl-zierax	gh-26
 gh:1460857601	gh	adjacent	flymuxdotdev/suno2api-go	flymuxdotdev/suno2api-go		gh-26
 gh:710240121	gh	irrelevant	Aquaticats/Monochromatic			gh-26
 gh:1415241137	gh	irrelevant	linpengishero/VideoFreeStudio			gh-26
@@ -1203,7 +1203,7 @@ reg:io.github.jordySylva/cybersreapers-alpha	reg	irrelevant	io.github.jordySylva
 reg:io.github.mechreaper007x/clipacanvas	reg	irrelevant	io.github.mechreaper007x/clipacanvas			reg-7
 reg:io.github.stan220/stainless-reaper-mcp	reg	direct	io.github.stan220/stainless-reaper-mcp	stan220/stainless-reaper-mcp		reg-7
 reg:io.github.systemblueio/deadcat-reaper	reg	direct	io.github.systemblueio/deadcat-reaper	systemblueio/DeadCat		reg-7
-reg:io.github.wretcher207/reaper-daemon	reg	direct	io.github.wretcher207/reaper-daemon	wretcher207/reaper-daemon		reg-7
+reg:io.github.wretcher207/reaper-daemon	reg	direct	io.github.wretcher207/reaper-daemon	wretcher207/reaper-daemon	rpr-daemon	reg-7
 reg:store.chaladshop.www/agent-session-reaper	reg	irrelevant	store.chaladshop.www/agent-session-reaper			reg-7
 reg:io.github.zkyron-de/agent-bridge-for-bitwig	reg	direct	io.github.zkyron-de/agent-bridge-for-bitwig	zkyron-de/agent-bridge-for-bitwig	bitwig-agent	reg-8
 reg:io.github.johannhartmann/cubase-mcp	reg	direct	io.github.johannhartmann/cubase-mcp	johannhartmann/cubase-mcp	cubase	reg-9
@@ -1212,7 +1212,7 @@ reg:io.github.adam-classic/mcp-server-for-fl-studio	reg	direct	io.github.adam-cl
 reg:io.github.origami-research/fl-studio-agent	reg	direct	io.github.origami-research/fl-studio-agent	origami-research/fl-studio-agent		reg-10
 reg:io.github.synopsys0/postfader-fl-studio-mcp	reg	direct	io.github.synopsys0/postfader-fl-studio-mcp	synopsys0/postfader-fl-studio-mcp	postfader	reg-10
 reg:xyz.tavlas/trackwright-fl-studio	reg	direct	xyz.tavlas/trackwright-fl-studio	xyz.tavlas/trackwright-fl-studio	fl-tw	reg-10
-reg:io.github.purahmanian/flstudio-mcp-mac	reg	direct	io.github.purahmanian/flstudio-mcp-mac	purahmanian/flstudio-mcp-mac		reg-11
+reg:io.github.purahmanian/flstudio-mcp-mac	reg	direct	io.github.purahmanian/flstudio-mcp-mac	purahmanian/flstudio-mcp-mac	fl-mac	reg-11
 reg:io.github.rosasynthesiz/flstudio-mcp	reg	direct	io.github.rosasynthesiz/flstudio-mcp	rosasynthesiz/flstudio-mcp	fl-mix	reg-11 reg-18
 reg:io.github.MongLong0214/logic-pro-mcp	reg	direct	io.github.MongLong0214/logic-pro-mcp	MongLong0214/logic-pro-mcp	logic-bridge	reg-17
 reg:io.github.koltyj/logic-pro-mcp	reg	direct	io.github.koltyj/logic-pro-mcp	koltyj/logic-pro-mcp	logic-pro	reg-17
@@ -1347,7 +1347,7 @@ reg:com.storeprospects/mcp	reg	irrelevant	com.storeprospects/mcp			reg-32
 reg:dev.mayleaf/fireproofquote	reg	irrelevant	dev.mayleaf/fireproofquote			reg-32
 reg:fr.scoreprotect/assurance	reg	irrelevant	fr.scoreprotect/assurance			reg-32
 reg:io.github.CloudCorpRecords/reprocheck	reg	irrelevant	io.github.CloudCorpRecords/reprocheck			reg-32
-reg:io.github.asampat3090/scoreproof	reg	direct	io.github.asampat3090/scoreproof	asampat3090/scoreproof		reg-32
+reg:io.github.asampat3090/scoreproof	reg	direct	io.github.asampat3090/scoreproof	asampat3090/scoreproof	scoreproof	reg-32
 reg:io.github.dev-shiki/gh-repro	reg	irrelevant	io.github.dev-shiki/gh-repro			reg-32
 reg:io.github.mattyb12345nyc/futureproof-aeo	reg	irrelevant	io.github.mattyb12345nyc/futureproof-aeo			reg-32
 reg:io.github.tcgtracker-boop/offshoreproz-agent-api	reg	irrelevant	io.github.tcgtracker-boop/offshoreproz-agent-api			reg-32
@@ -1380,7 +1380,7 @@ web:w0020	web	direct	github.com/TwelveTake-Studios/reaper-mcp	TwelveTake-Studios
 web:w0021	web	direct	github.com/xdarkzx/reaper-mcp	xDarkzx/Reaper-MCP	reaper-plugins	github-2 awesome-5
 web:w0022	web	direct	github.com/cedrati/ableton-studio-mcp/blob/main/README.md	cedrati/ableton-studio-mcp	live-studio	github-2 awesome-3
 web:w0023	web	direct	github.com/ZipseLu/lmms-mcp	ZipseLu/lmms-mcp	lmms	github-2
-web:w0024	web	direct	github.com/ptaczek/daw-mcp/blob/main/README.md	ptaczek/daw-mcp		github-2
+web:w0024	web	direct	github.com/ptaczek/daw-mcp/blob/main/README.md	ptaczek/daw-mcp	daw-px	github-2
 web:w0025	web	adjacent	github.com/linxule/mcp-music-studio	linxule/mcp-music-studio		github-2 awesome-2
 web:w0026	web	direct	github.com/TwelveTake-Studios/reaper-mcp/blob/main/README.md	TwelveTake-Studios/reaper-mcp	reaper-twelve	github-2 github-3 github-4
 web:w0027	web	direct	github.com/jagdeepsinghdev/fl-studio-mcp/blob/main/README.md	jagdeepsinghdev/fl-studio-mcp		github-2 awesome-2
@@ -1410,7 +1410,7 @@ web:w0050	web	direct	github.com/vaporif/mcp-server-ableton	vaporif/mcp-server-ab
 web:w0051	web	adjacent	github.com/transit-audio/transit/blob/main/docs/mcp.md	transit-audio/transit		github-5
 web:w0052	web	direct	github.com/juampicosta/ableton-mcp	juampicosta/ableton-mcp		github-5
 web:w0053	web	direct	github.com/WeModulate/bitwig-mcp-server/blob/main/README.md	WeModulate/bitwig-mcp-server		github-5 awesome-3
-web:w0054	web	direct	github.com/karl-andres/fl-studio-mcp/blob/main/README.md	karl-andres/fl-studio-mcp		github-5
+web:w0054	web	direct	github.com/karl-andres/fl-studio-mcp/blob/main/README.md	karl-andres/fl-studio-mcp	fl-andres	github-5
 web:w0055	web	direct	github.com/heshengtao/ai-daw	heshengtao/ai-daw		github-5
 web:w0056	web	direct	github.com/us/abletonMCP/blob/main/README.md	us/abletonMCP		github-5 awesome-3
 web:w0057	web	adjacent	github.com/iPlug3	iPlug3		github-5
@@ -1682,7 +1682,7 @@ web:w0322	web	direct	www.pulsemcp.com/servers/reaper-daw	shiehn/total-reaper-mcp
 web:w0323	web	index	www.pulsemcp.com/servers/itsuzef-ableton			pulse-3
 web:w0324	web	index	www.pulsemcp.com/servers/xdarkzx-reaper		reaper-plugins	pulse-3
 web:w0325	web	index	www.pulsemcp.com/servers/itsuzef-reaper			pulse-3
-web:w0326	web	direct	www.pulsemcp.com/servers/gh-jmedure-ableton-live	jmedure/talkback-mcp		pulse-3
+web:w0326	web	direct	www.pulsemcp.com/servers/gh-jmedure-ableton-live	jmedure/talkback-mcp	live-talkback	pulse-3
 web:w0327	web	direct	www.pulsemcp.com/servers/bschoepke-ableton-live	bschoepke/ableton-live-mcp		pulse-3
 web:w0328	web	direct	www.pulsemcp.com/servers/geezoria-fl-studio	geezoria/FLStudioMCP		pulse-3
 web:w0329	web	direct	www.pulsemcp.com/servers/peterkolbe-ableton	peterkolbe/ableton-for-ai		pulse-3

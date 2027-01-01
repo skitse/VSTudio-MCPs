@@ -60,6 +60,14 @@ uv run vstudio directory > docs/catalog.md
 uv run pytest -q
 ```
 
+When multiple instruments share a provider, put the selector under the alias in
+[module_args.json](src/vstudio/module_args.json). For example,
+`{"arturia-dx7-v":{"params":{"instrument":"DX7 V"}}}` supplies the instrument to
+`@params`. Keep explicit identifiers in the upstream documentation. Test one alias on
+each model, a conflicting model, a missing permission and the raw native tool name.
+The [handoff example](docs/connections.md) shows how to route media through another
+provider without adding a top-level tool.
+
 For typed note import, add a reader with an anonymized fixture in
 [bridges.py](src/vstudio/bridges.py). Check timing, pitch convention, velocity, channel,
 muted events and the absence of stale selections. Include an example of a rejected

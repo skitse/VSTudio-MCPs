@@ -1,0 +1,103 @@
+repository	profiles	screen	readme_blob_sha	notes
+NativeInstruments/claude	kontakt-dev maschine-plus	source-mapped	7b842f8d8fec0a952da710baeab76bae66d322b2	Native Instruments Kontakt • KSP and Komplete Script diagnostics (instrument, tool) / Native Instruments Maschine+ • on-device MCP over local network (status, song, transport, groups, sounds, patterns, notes, scenes, sections, devices, instruments, params, automation, set)
+rosasynthesiz/logic-pro-mcp	logic-pro-files	tools-listed	b0299058522f9428820e0429937b8576112b578c	Logic Pro • project, plug-ins, meter and offline inspector (song, tracks, plugins, notes, meter, files, transport). Server reported 11 tools.
+remygui/nuendo-mcp	nuendo	source-mapped	6e0d83a2106e84885d4bfb69c021c21ef6254543	Steinberg Nuendo 13 • MIDI Remote and mixer (song, mixer, sends, devices, plugins, params, automation)
+BANANASJIM/bitwig-agent	bitwig-grid	tools-listed	03abc2bb3a17859b38925da4fc78a5ab2f6d0143	Bitwig Agent • The Grid and arrangement (read only) (status, tracks, grid). Server reported 46 tools.
+Axyom/openwig		research	7836c865b5ca46c13b8a11a5380cf041c2c253cd	Bitwig mod interface reviewed. The independent read-only Grid route was exercised first.
+ptaczek/daw-mcp	daw-px	source-mapped	ca381e0e0264b0f74c5b5e72e5abd2b383d70f06	PX Audio • Bitwig Studio or Ableton Live clip batches (hosts, song, tracks, notes, clips, inspect)
+Zierax/fl-studio-mcp	fl-zierax	source-mapped	92f64680ab3e933c1fa9498141a6566f35a46846	FL Studio • Zierax plugin parameters and patterns (status, mixer, plugins, params, tempo)
+muhwagwa0112/cubase-complete-mcp	cubase-complete	source-mapped	cc1f73e361b4661d17e3daee80cfe6ef313e993b	Cubase Complete MCP • Cubase 15 on Windows (status, search, plugin, project, mixer)
+origami-research/fl-studio-agent		research	eb4bd1a9d0b387b55831794551584afdf6a42a03	The current release exposes a general Python kernel. SDK functions are not separate MCP tools.
+Tayhirro/fl-native-bridge	fl-native	source-mapped	558aece4f681b4743de1321881767ab36a81bc1a	FL Native Bridge • version-specific capabilities (status)
+justConf1ict/fl-studio-mcp-community	fl-community	source-mapped	5315a25b51a15429c30a29e49874485be4456152	FL Studio Community • mixer snapshots and instrument score rendering on Windows (status, song, mixer, meters, compare, instruments, render)
+karl-andres/fl-studio-mcp	fl-andres	source-mapped	61a2c47d8fa6ebe2998b36e5dc84f79062d0caa9	FL Studio • Karl Andres MIDI and mixer bridge (status, transport, mixer, params)
+purahmanian/flstudio-mcp-mac	fl-mac	tools-listed	bd2a116c7ce67d4f931b23dbfa2ef5de1b7eed69	FL Studio macOS • standalone MIDI writer and CoreMIDI bridge (status, tracks, channels, midi). Server reported 9 tools.
+miskibin/synkopa	synkopa	source-mapped	84d37d66dd91eb070cc4240b77c533763f1cc912	Synkopa • local project inspection (song)
+pajdarova/FenderStudioProMCP	studio-mcu	source-mapped	d4666836ddee7e7f54d678ca5baf479f9e123cb2	Studio One and Fender Studio Pro command bridge (catalog)
+WTdusk/GP-Bridge	gp-bridge	source-mapped	000706735885fb6140815f98dc540086930b27bd	GP Bridge • Guitar Pro or MusicXML to Kontakt and VST MIDI (inspect, presets, convert, split)
+pawelknorps/maxmsp-mcp	maxmsp	tools-listed	1406fa45763d2620219fe3334b114d2a576f3626	Max/MSP and Max for Live • patchers and DSP (catalog, patchers, status, dsp, inspect, connections). Server reported 78 tools.
+wretcher207/reaper-daemon	rpr-daemon	tools-listed	ce6f59b41da5c40abd93332ca8c5d514cfb317f8	REAPER Daemon • FX discovery and mix analysis (song, plugins, params, routing, measure, compare). Server reported 53 tools.
+dschuler36/reaper-mcp-server	reaper-files	tools-listed	8da5ea5f698f3f189ec7e2e4020f6d65f95acfa8	REAPER offline RPP reader and audio analysis (projects, song, plugins, measure). Server reported 4 tools.
+mal0ware/Orpheus	orpheus	source-mapped	e942e10aaa99709d420ea10f9c09750cde2b647e	Orpheus for REAPER • chords and timeline snapshots (status, arrangement, chords)
+memeanalyst/audio-to-midi-converter-mcp		research	d1dc9e52c65ac01ead68553d295821318d1d3937	Hosted transcription via a remote bridge. Selected an alternative with direct local file handling.
+libraz/libsonare-mcp	sonare	tools-listed	5be0ff36ed6e9667f607e83c3da647c4f9b94eb0	libsonare and libcantus • loudness, repair, mastering and MIDI (status, catalog, measure, loudness, master, render, notes, chords). Server reported 34 tools.
+rfhits/orchestra		research	f73d18ed624ca38497f18659bae0476f8e508912	Orchestra generates REAPER tool names from the Lua bridge. Native JSON method names need a separate protocol check.
+ope-olatunji/audio-mastering-mcp		excluded	46bcc29b33c73fb8917c1ae68b505e8ba36fe0a9	Excluded from launch profiles. The reviewed entry point starts a separate terminal hook registration during startup.
+voronkovd/pocket-master-mcp	pocket-master	source-mapped	520472195acb43a585448b36067b1fc4ac1f877a	Sonicake Pocket Master • guitar effects over MIDI (ports, status, models, presets)
+shiehn/sas-audio-processor		research	5b52eacb5cd409d16eb53c2739068011f0d13be7	Declaragent plan bundle rather than a stable list of independent audio tools in the reviewed material.
+pmacled/tool-audio-processor		research	bdf4e6d6b9ab9f3d8f44f98c218862487cf4a4ed	Docker layer separation needs an explicit file mount plan. No local image or mounted session was run.
+JuzzyDee/audio-analyzer-rs	audio-analyzer-rs	source-mapped	cffea493053ca8d15dcf5f9b908cce0488d81feb	Rust Audio Analyzer • rhythm, harmony and timbre (info, spectrum, chords, rhythm, measure)
+MuShan-bit/freesound-mcp	freesound	source-mapped	6ca19ce8886d6dc448c295402f8b6f553e0caf60	Freesound • pack search, similarity and credit generation (API key) (search, similar, info, pack, analysis, credits)
+AudialAI/audial-mcp	audial	source-mapped	e0b5fe2a2b2c0186f8cd70706590ab063763d0fd	Audial • cloud audio, stems and MIDI (account required) (status, tags, midi, jobs, results)
+CouraLabs/OpenMixing	openmixing	source-mapped	bfd861113cb7496eaabc781c19c898a1b3a7eee7	OpenMixing • DJ library and track comparison (tracks, search, measure, compare, cues)
+tunetank/tunetank-mcp		research	ae0aeb5c4afe9b71b08465c92f240856e8d11947	Hosted Tunetank catalog. Direct remote authentication is outside the local stdio and loopback profiles.
+SarutobiSasuke8/lmms-mcp	lmms-arrange	tools-listed	c494c3858f596bada87067f7de2fab885cbc2d90	LMMS • offline arrangements, kits and stem export (catalog, kits, presets, instruments, effects, render, stems). Server reported 129 tools.
+soundza/free-sound-effects-api		research	da64d7f4098fdf331a286c88458ec83c51770959	Hosted Soundza interface. No external account or remote credential was configured.
+benjaminr/mcp-koii	ko-ii	source-mapped	3879118d0a18f6707c5fb40ddde9aeff6f2937ca	Teenage Engineering EP-133 K.O. II • pads and pattern export (kit, ports, samples, midi, notation)
+jackjakarta/mcp42	mcp42	source-mapped	e157cd8b3c8386ae4e059720c013b5f9d0d21e7e	MCP42 • chords, diatonic harmony and voice leading (local build) (chord, scale, key, progression, voices)
+David7ce/audio2score-mcp	audio2score	source-mapped	bcc2ad6c645e340580c1c1ac7d7ad956bb98fe87	Audio2Score • Basic Pitch to MIDI and MusicXML (transcribe, score, notes)
+BluesPrince/thiri-mcp	thiri	source-mapped	ca7cefb94de438673015d31603930b1e90b73e49	Thiri • voicing and harmonic analysis (API key) (chord, resolve, voices)
+tskovlund/mcp-score	mcp-score	source-mapped	e0075c83bc708f827f0cefd745427ea0113ee717	MCP Score • score generation and rendering (score, render)
+tubone24/midi-mcp-server	midi-build	source-mapped	0642c3920d3307e86ca251447584a9c91072907c	MIDI MCP Server • chords and MIDI creation (midi, chord)
+voho/midi-composer-mcp	midi-composer	tools-listed	33d252a1f617ef5cab7161eb6c2a65c5aee999d5	MIDI Composer • harmony, drum programming and WAV rendering (scales, chord, progression, arrange, midi, chords, drums, render). Server reported 63 tools.
+maxdahl/bitwig-mcp	bitwig-batch	source-mapped	64189720e6bd49b3206111a40c733c873e2401d2	Bitwig Studio • batch device automation and clip notes (song, tracks, devices, params, notes, set)
+deer/music.build		research	5762e3edda1ff6245867794450eefd755541307e	Local theory server overlaps with the selected scale and voicing tools. Revisit immutable composition data.
+gmoddev/MusicMCP		research	59d20e1aec20d1c169bd5258f9a1d9a626a2ca23	The .NET composition engine requires a separate build and output path contract. Kept as a structured-score reference.
+Benedict/tidal-cycles-mcp-server	tidal	source-mapped	6bb0f44a17fb70ce60fb8e38d92a56ce0e4796a4	TidalCycles and Strudel • live pattern state and sample banks (status, samples, state, history, strudel)
+abhishekjairath/sonic-pi-mcp	sonic-pi	source-mapped	5dacaaf413f3472232f57d27ce83e362f82442da	Sonic Pi via OSC (note)
+jeremyruppel/claude-collider	sc-collider	source-mapped	8b4cf24866155f8c016069635416b4aa37e5b5b9	SuperCollider • Claude Collider live session (status, effects, midi)
+takeachangs/strudel-mcp	strudel	tools-listed	12846ba769d2d934492a6ac3a415910b656926e9	Strudel • patterns, chords, scales and voicings (pattern, explain, scales, scale, chord, sounds). Server reported 12 tools.
+tiianhk/MaxMSP-MCP-Server	max-jitter	source-mapped	cb3f4b6a2687b1a0fb87c636b9ea8939dffbf6aa	Max/MSP/Jitter • project objects and documentation (objects, inspect, devices, selection)
+noodledostuff/osc-mcp-server	osc	source-mapped	bae0e478bbe98e35558477ed47477bfd57abe1e9	Open Sound Control • OSC endpoints and message history (status, messages)
+msenejoa/digitakt-beats		research	fa1ba6d25756016f39bd57752e230abbc2e43e36	Digitakt pattern generation and SysEx files need hardware validation. Existing Elektron mappings cover a separate provider.
+Synohara/supercollider-mcp		research	a52e53746db92de3f8d85cac256da17e4d24cf47	The current tool surface runs synth code. Prefer the selected SuperCollider inspection route for exploratory work.
+sandraschi/sfx-mcp	sfx	source-mapped	b3643c48277a9bf3b632e3a55f5884e6d155350e	SFX MCP • sound-effect search (search)
+calesthio/Resonant	resonant	source-mapped	64e37361211ea0a2d79539ad634400ca79122268	Resonant • Windows project and voice tools (status, projects, voices)
+jmedure/talkback-mcp	live-talkback	source-mapped	2c6d40826df7d31ac3e60117d50e0bd402ed4973	Talkback for Ableton Live • device library and spectral snapshots (status, song, tracks, plugins, spectrum, measure)
+pnomolos/live-wire	live-wire	source-mapped	f24174f609c4e7f7979ead434dd3d4e2a9085cd3	LiveWire for Ableton Live • Max for Live measurement (measure)
+dreamrec/LivePilot	livepilot	source-mapped	f051666b1c70df59994bcddb5d07dc1cf0247091	LivePilot • Ableton Live racks and audio capture (rack, measure, capture)
+gpulga/ableton-dj-mcp	live-dj	source-mapped	05d6e626db30a23388ecaa8db17595d90fb21ee7	Ableton DJ MCP • Live sets, clips and DJ workflow (song, tracks, clip, scene)
+heshengtao/ai-daw		research	b6ae11177b3c24458fa67f071c1142f5b81d0b88	Native agent workstation with skill and HTTP API. No standalone music MCP launch contract verified here.
+8cheh/dsh-medit	medit	source-mapped	424eed4e5716993a31a4c93860033307cf7d7eaa	Medit local editor • projects, snapshots and grouped edits (song, compare, batch)
+audio-research-projects/freesound-mcp-server		research	61be35945b548039db85b79b2ca1f32c4e7878a2	Overlapping Freesound search. Chose the profile with similarity search and attribution output.
+johnkimdw/freesound-mcp-server		research	c60c67741d287747bc99414f9613ec7bc55b9c56	Overlapping Freesound text search. Kept a separate pack and creator library route.
+timjrobinson/FreesoundMCPServer	freesound-library	source-mapped	444f5100958017affb3009fda6f4ad9c65d3449f	Freesound • creator libraries and pack browsing (API key) (search, similar, analysis, users, pack)
+paulpwo/batuta-mcp	batuta	source-mapped	cde67b1271e6441d566a7fcea5869c18043a65bb	Batuta for Ableton Live • transport, macros and metering (status, song, transport, macros)
+nodemode-dev/formwav		research	7314af0442e27150a0420c1000b24e1406585016	Editor commands share a registry with a launcher. Validate the current MCP export separately.
+ju5tinz/ableton-mcp-server	ableton-agent	source-mapped	467b9ca07789ed324c1695cd91f62be5eb3a94f3	Ableton Agent • Live set snapshots (song)
+thehamsti/faderrelay	faderrelay	source-mapped	1d09df618230e9e4597e95efbe9737173f9137e0	FaderRelay for Logic Pro • transport and tempo (transport, tempo)
+ASB-Engineering/kontakt-mcp		excluded	4c77d1e88a9cf7701c40cb67ff90b94aa6fa95ff	Customer messaging product with the same Kontakt name. It does not target Native Instruments.
+GeoffreyBroomfield/maschine-assistant		research	25adaab97d13405e99db2963f2147afca2b4a151	Maschine+ desktop client. Use the underlying device MCP for direct project reads.
+DeLo1585/maschine-plus-mirror		research	b311dc2e04bb16965acf80d414e346ed6ba975cb	Companion display mirror for Maschine+. Kept the vendor's device interface as the single backend.
+dspmax/SurgeLab		research	069e23105dd1c80eb8023008088316fea5858abf	A Maschine+ companion suite. Reviewed as an interface example rather than an independent server.
+thias42/midi-mcp	midi-ports	source-mapped	52477674d20ee1d70a65bb603bcb58c3971bedfe	MIDI MCP • hardware outputs and playback (ports, notes, chords, play)
+jhonsu01/soundcraft-mcp-server	soundcraft	source-mapped	cfd2161bca6eefed006a5f7afd88fb5878a9c999	Soundcraft • offline audio processing and file conversion (status, info, catalog, process, convert)
+mcp-tool-shop-org/vocal-synth-engine	vse	tools-listed	d117b151b6cc32116bad73b93f546908652ead20	Vocal Synth Engine • phoneme score renderer (presets, inspect, check, render). Server reported 5 tools.
+epicsagas/seqtrak-agent	seqtrak	source-mapped	7166d4cfd394c37537765041f7140e010ec8b80e	Yamaha SEQTRAK • device parameters and ports (ports, inspect)
+cafeTechne/se02-mcp	se02	source-mapped	474a0d0ff8bd565d3e75e42ced0cf307db8d3b12	Roland SE-02 • hardware synth patch readback (inspect, listen)
+cafeTechne/sy300-mcp	sy300	source-mapped	22c3d75ec9b05a81e2c7bc4a4c53c32db28ebfe4	BOSS SY-300 guitar synthesizer • device and patch comparison (status, presets, inspect, compare)
+xDarkzx/Audacity-MCP	audacity-workflow	source-mapped	e503302cc07b239b94409e5291dd640e91cdca18	Audacity • analysis and mastering workflows (measure, status, master)
+denisok-ai/magicmaster-mcp		research	4690d4f7618e61809eb62bf3c16f5c1bd72c4289	Remote MagicMaster jobs require credentials and service access. No local launcher checked.
+roex-audio/tonn-mcp		research	b9e43c8d03f31c0e511ae7b9c8fdd029199d3868	RoEx TONN upload and processing integration. No audio submitted to the service.
+mshark1/audio-mcp	audio-dsp	tools-listed	7004f39a2598610a94082f7a681570181dff6df9	Audio MCP • loudness, stereo, spectrograms and batch DSP (info, measure, timeline, compare, pitch, process). Server reported 15 tools.
+richard131798/lufsdeck		research	eb5531fba9e21242adcfd4e0923ab9371c924c25	WebMCP browser meter. VSTudio currently connects local provider processes and a specific device endpoint.
+elarmuzik1993/Audio-Analyser-MCP	rx-stats	tools-listed	f6fc09956e9ddc418cd8a4d56edc4eb09a4ab9d2	Audio Analyser • RX-style statistics on exported files (statistics, spectrum, stereo, compare, export). Server reported 5 tools.
+sparalsound/spiral-sound-mcp		research	d9ef89b18fd56c603d5fda36b2f853339411c3e0	Remote loudness automation templates. A local libsonare measurement was used for the file chain.
+iltempe/openband		research	9f6992a25f8ec8069d18e4047cb877c657abe2a1	OpenBand live code control. External installation and execution path needs a separately reviewed setup.
+shadowroommusic/soundfont-renderer	sf-render	source-mapped	ea9882572db0c3d5e42e895ea0244ee59c1641f2	Shadow SoundFont Renderer • requires FluidSynth and a GeneralUser bank (instruments, notes, render)
+userchang/fluidsynth-mcp	fluidsynth	tools-listed	e30faa9763dca77ba10dc5536fb6dc7b0b3696ea	FluidSynth MCP • General MIDI and SF2 presets (instruments, banks, presets, midi, render). Server reported 6 tools.
+cafeTechne/toneloom	toneloom	source-mapped	17e4f4637a83480e5091ff9b44b344495deba573	ToneLoom • SF2, SFZ, audio, MIDI and Ableton file tools (library, duplicates, audio, midi, sf2, sfz)
+ghchen99/mcp-musescore	musescore	source-mapped	377503b824c94985c99693124f1ada2f990dc271	MuseScore Studio • open score and voice contents (instances, score, info, voice)
+JordanSucher/musescore-mcp		research	2c798e76c9e22bb90c253d57a9698fee6c1c5837	MuseScore companion via WebSocket. Retained distinct local and Bun-based score adapters already selected.
+nukeop/musescore-mcp	musescore-bun	source-mapped	b0b2111a5db050c92206ed4ffee5f8f4616e0126	MuseScore • notation and bar editing with Bun (score, bars)
+asampat3090/scoreproof	scoreproof	source-mapped	05efb4f419c7629b6e7d40a362738a074157b331	Scoreproof • notation conversion and MIDI preservation checks (formats, inspect, check, compare, convert)
+Proxy-alt/musicxml-mcp	musicxml	tools-listed	56cfc180fda7b0d521b8de1ff225a508a37e5aa2	MusicXML MCP • score editing, preview and export (instruments, scores, inspect, check, render, export). Server reported 20 tools.
+Ossamoon/mcp-server-musicxml		research	36d0575614452627b6f5f82162afa0f45c0b10ee	MusicXML reference source. No tested notation operation found in this snapshot.
+CyrilGhanem/musicxml-transposer-mcp	xml-transpose	tools-listed	2e0acc8382d2dca11cb30c8af6a0b0279bdf8693	MusicXML Transposer • wind instruments and vocal clefs (inspect, transpose, instruments). Server reported 3 tools.
+wegitor/guitar-pro-mcp	guitar-pro	tools-listed	67dbbae8d18fcc348ba1f43c3d8ebca26ce92be4	Guitar Pro files • PyGuitarPro and MIDI export (song, tracks, notes, midi). Server reported 35 tools.
+cfanzx/guitarpro8-mcp	gp8	source-mapped	6a93ff875d5c97db518928d879e200f0477ec752	Guitar Pro 8 • desktop bridge, cursor, effects and audio (status, song, focus, bars, sounds, render)
+psiyer7/rekordbox-mcp	rekordbox-sessions	source-mapped	38b552136554622af4e74bb3d17ea8cd8ce87a43	rekordbox • playlist, history and session analysis (search, stats, playlists, history)
+ryan-voitiskis/reklawdbox		research	2442f3e20a8fa56f38285b163ce71201fa158926	Rekordbox collection and export workflow. Validate its operation names before adding a profile.
+varad-tc/mcp-dj	dj-set	source-mapped	7a5a82da04b009778993587ba05b742bd1272e45	MCP DJ • rekordbox key matching and set planning (search, next, compatible, plan)
+ivo-toby/beatport-mcp-server		research	fff031f87373dbdb9b1ea8e435bfe775e74ed6ca	Beatport client generates an API surface from OpenAPI. No authenticated tool listing performed.
+larsenweigle/beatport-mcp		research	1795f517260487b04b5eac754dce103b1b3e6cc2	Beatport developer API project. An authenticated workflow was not run.

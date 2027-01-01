@@ -12,6 +12,26 @@ Results are capped by `chars` (default 2400). Set an explicit local executable p
 fixed arguments and a list of allowed tools. Use `url = "http://127.0.0.1:PORT/mcp"`
 instead of command for MCP Streamable HTTP. PlugShell and PlugProbe use separate adapters.
 
+See [instrument selectors and file handoffs](connections.md). To combine profiles in one
+TOML template run `vstudio config arturia-dx7-v pazo-vital fl-serum fl-fabfilter`.
+The output groups the entries by backend and leaves each allowlist empty.
+
+Check several profile aliases with one command, after reviewing the local configurations.
+Only configured MCP backends named on the command line start. Each is queried once,
+even when several profiles share it. The check sends `tools/list` and invokes no provider
+operations. Provider startup itself can have side effects. Run only trusted programs.
+
+```sh
+uv run vstudio probe --matrix arturia-dx7-v arturia-mini-v4 pazo-vital surge fl-fabfilter
+```
+
+`ready` means the backend reported the tool and your local configuration allows its name.
+`disabled` indicates a reported name without permission. `missing` means the backend did
+not list the name. A closed DAW or an absent plugin can still prevent a ready tool from
+working. `unconfigured` needs a local connection. PlugShell and PlugProbe use their own
+protocols and report `no_mcp_discovery`. A single `vstudio probe ID` retains the original
+native tool-list output.
+
 ## One DAW with many modules
 
 Set top-level `active_daw = "ableton"` or another configured provider. If exactly one
@@ -52,6 +72,30 @@ omit compare, then use the render step's sources.
 | [Ableton PR 212 stack](upstream.md) | 119 tools, all 21 selected read tools listed. Detail clip tests used simulated Live objects |
 | [Vital MCP plus PRs 2 and 3](upstream.md) | Eight tools, three selected. Detected a changed LFO in two generated presets. No Vital audio test |
 | Local DAW Tools | Tool discovery. This private helper is optional and has no catalog ID |
+
+A [second round of 20 providers](research/provider-probes.json) covered FL Studio file
+writing, RPP reading, MusicXML, Guitar Pro, Strudel, independent synth and DSP helpers,
+and isolated schema discovery with several DAW servers. Their exact commit IDs, observed
+tool counts, successful and failed calls and WAV counts are recorded separately.
+[Check the result for an individual module](support.md). These probes used isolated
+processes with networking disabled. Strudel and Guitar Pro emitted startup text that
+the MCP client logged as invalid protocol lines before it successfully handled requests.
+The SoundFont Renderer profile needs a separate native FluidSynth library and sound bank.
+It was not included in the successful discovery count.
+
+### Native Instruments
+
+[Kontakt developer tools](https://github.com/NativeInstruments/claude/blob/main/plugins/kontakt-developer/commands/setup-mcp.md)
+default to a local MCP endpoint on port 3006. The `kontakt-dev` profile offers
+`@instrument` and `@tool` for script diagnostics. These operations do not load sound libraries.
+
+[Maschine+](https://github.com/NativeInstruments/claude/blob/main/plugins/maschine-plus/skills/maschine-plus-mcp/SKILL.md)
+runs its own server. `vstudio config maschine-plus` prints the one device exception to
+the loopback HTTP rule. Only the exact `http://maschine-plus.local:3019/mcp` address with
+`device = "maschine-plus"` in local TOML is supported. It uses unencrypted HTTP on the
+local network. Enable it only for a trusted device on a trusted network. The template
+grants no tools. The profile includes project, group, pattern, MIDI, modulation and
+plugin parameter names. No hardware connection was tested.
 
 Additional launch templates cover [Sidechain](https://github.com/blackwell-systems/mcp-vst-sidechain),
 [Simply Nexus](https://github.com/simply-audio/nexus), [Carla](https://github.com/agrathwohl/carla-mcp-server),

@@ -1,0 +1,59 @@
+{
+  "jobs": {
+    "notes": {
+      "module": "fl-mac",
+      "calls": [
+        {
+          "tool": "@midi",
+          "args": {
+            "name": "check",
+            "tempo_bpm": 120,
+            "notes": [
+              {"pitch": 53, "start": 0, "duration": 0.8},
+              {"pitch": 60, "start": 1, "duration": 0.6},
+              {"pitch": 63, "start": 2, "duration": 0.5},
+              {"pitch": 60, "start": 3, "duration": 1}
+            ],
+            "output_dir": "$out"
+          }
+        }
+      ]
+    },
+    "synth": {
+      "module": "midi-composer",
+      "calls": [
+        {"tool": "@render", "args": {"midi_file": "$from:notes:1", "wav_file": "$wav"}}
+      ]
+    },
+    "levels": {
+      "module": "sonare",
+      "calls": [
+        {"tool": "@loudness", "args": {"path": "$from:synth:1"}}
+      ],
+      "report": true,
+      "chars": 2600
+    },
+    "peaks": {
+      "module": "rx-stats",
+      "calls": [
+        {"tool": "@statistics", "args": {"path": "$from:synth:1"}}
+      ],
+      "report": true,
+      "chars": 1200
+    }
+  },
+  "tracks": {
+    "Keys": {"source": "$synth"},
+    "Beat": {"source": "drums", "db": -12}
+  },
+  "seconds": 2,
+  "bpm": 120,
+  "mixes": {
+    "Current": {},
+    "Slap": {"Keys": {"chain": [{"plugin": "@delay", "params": {"delay_seconds": 0.125, "mix": 0.35}}]}}
+  },
+  "points": [
+    {"start": 0.01, "end": 0.8, "cue": "How close are the first two attacks?", "tracks": ["Keys", "Beat"]},
+    {"start": 1.2, "end": 1.9, "cue": "Does the short echo mask the next note?", "tracks": ["Keys"]}
+  ]
+}

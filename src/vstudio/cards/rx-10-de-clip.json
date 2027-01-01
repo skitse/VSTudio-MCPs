@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "rx-10-de-clip",
+  "plugin": "RX 10 De-clip.vst3",
+  "source": "repair",
+  "listen_for": "Compare the flattened peaks between 1.0 and 1.5 seconds. Which threshold changes the softer parts as well?",
+  "controls": {
+    "clipping_threshold": "Clipping threshold in dB",
+    "makeup_gain": "Makeup gain fixed at 0 dB"
+  },
+  "recipe": {
+    "clipping_threshold": [
+      -10.0,
+      -15.0,
+      -21.0
+    ],
+    "makeup_gain": [
+      0.0
+    ]
+  },
+  "tested": "macOS arm64, iZotope RX 10 De-clip 10.3.0, two uncached passes on the bundled input",
+  "helpers": [
+    "rx-stats"
+  ]
+}

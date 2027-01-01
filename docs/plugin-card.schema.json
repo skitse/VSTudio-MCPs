@@ -37,7 +37,8 @@
         "drums",
         "lead",
         "bed",
-        "midi"
+        "midi",
+        "repair"
       ],
       "title": "Source",
       "type": "string"

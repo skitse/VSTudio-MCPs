@@ -1,6 +1,6 @@
 id	reference	screening_note	profiles	github_stars	github_license	archived	sources
 53hp/ableton-bridge	https://github.com/53hp/ableton-bridge	在命令行、Python 或 MCP 读写打开的 Live Set		0		False	gh:1485760690
-8cheh/dsh-medit	https://github.com/8cheh/dsh-medit	通过 DSH 插件和 MCP 操作音乐编辑器		193	MIT	False	gh:1477828057
+8cheh/dsh-medit	https://github.com/8cheh/dsh-medit	通过 DSH 插件和 MCP 操作音乐编辑器	medit	193	MIT	False	gh:1477828057
 Aadharprasai33/AbletonAIAssist	https://github.com/Aadharprasai33/AbletonAIAssist	通过 AbletonBridge 制作伴奏并混音、母带		0	MIT	False	gh:1295548032
 Aavishkar-Kolte/reaper-daw-mcp-server	https://github.com/Aavishkar-Kolte/reaper-daw-mcp-server	REAPER 智能制作助手，具体接口待查		11		False	gh:994304163
 Abdullah73k/pulse	https://github.com/Abdullah73k/pulse	通过 CLI 和 MCP 实时演奏桌面合成器		0	MIT	False	gh:1519819869
@@ -44,7 +44,7 @@ aricsangchat/ableton-producer-mcp	https://github.com/aricsangchat/ableton-produc
 Arnav-W-Coder/soundpilot	https://github.com/Arnav-W-Coder/soundpilot	FL Studio assistant. Publisher reports fake-DAW only testing.		0		False	gh:1433592770
 ArritosRecords/nucleus-blast	https://github.com/ArritosRecords/nucleus-blast	Logic Pro 与 Suno 接入，生成结果导入工程		7	MIT	False	gh:1483101421
 artimath/overvoice	https://github.com/artimath/overvoice	macOS 记谱渲染、合成及混音工作站		0	MIT	False	gh:1508449236
-asampat3090/scoreproof	https://github.com/asampat3090/scoreproof	Converts and quantizes MIDI and compares note preservation across score formats.					reg:io.github.asampat3090/scoreproof
+asampat3090/scoreproof	https://github.com/asampat3090/scoreproof	Converts and quantizes MIDI and compares note preservation across score formats.	scoreproof				reg:io.github.asampat3090/scoreproof
 Asdisarson/ultimate-synthesizer	https://github.com/Asdisarson/ultimate-synthesizer	通过 MCP 共同操作 SuperCollider 工作站		0		False	gh:1348727623
 asterix-sh/plugindyno	https://github.com/asterix-sh/plugindyno	插件测量 MCP，包含曲线、响应、谐波与延迟	plugindyno	1	Apache-2.0	False	gh:1490688303
 AudialAI/audial-assist	https://github.com/AudialAI/audial-assist	现面向 Live，简介列出智能体协作及逐轮撤销		1	Apache-2.0	False	gh:1475410383
@@ -59,7 +59,7 @@ Axyom/openwig	https://github.com/Axyom/openwig	面向 Bitwig 的智能体访问�
 Ayesy/mixcraft-mcp	https://github.com/Ayesy/mixcraft-mcp	连接 Sonic Pi、Live 和 Rekordbox 自动混合过渡		0		False	gh:1176240447
 b4blue/fender-studio-mcp	https://github.com/b4blue/fender-studio-mcp	Fender Studio fork controls mixer and plug-ins and measures the recorded mix.					web:w0013
 Baccan-Audio/baccan-studio	https://github.com/Baccan-Audio/baccan-studio	自建 Linux DAW，列出 CLAP、VST3 和 MCP		0	GPL-3.0	False	gh:1490302447
-BANANASJIM/bitwig-agent	https://github.com/BANANASJIM/bitwig-agent	Bitwig 编曲、The Grid 及音频分析		29	MIT	False	gh:1420384855
+BANANASJIM/bitwig-agent	https://github.com/BANANASJIM/bitwig-agent	Bitwig 编曲、The Grid 及音频分析	bitwig-grid	29	MIT	False	gh:1420384855
 BanneBanning/logician-mcp	https://github.com/BanneBanning/logician-mcp	Logic Pro 混音、编辑、导出及试听	logician	13	MIT	False	gh:1346544228 web:w0040
 bbboyko/ableton-live-capture	https://github.com/bbboyko/ableton-live-capture	基于 ahujasid 的 Windows 回采及 WAV 录制		0	MIT	False	gh:1518192903
 bblurock/circuit-tracks-sim	https://github.com/bblurock/circuit-tracks-sim	Circuit Tracks 风格浏览器鼓机及 MCP		3	MIT	False	gh:1479613738
@@ -79,9 +79,9 @@ brontosauri/brontosound-backline	https://github.com/brontosauri/brontosound-back
 bschoepke/ableton-live-mcp	https://github.com/bschoepke/ableton-live-mcp	通用 Ableton Live MCP 连接桥		243	MIT	False	gh:1228117001 web:w0327
 bsw0610/daw-agent-kit	https://github.com/bsw0610/daw-agent-kit	首个模块指向 Logic Pro、Neural DSP Archetype 和 AIRSTEP		0	MIT	False	gh:1488768143
 buntec/live-mcp	https://github.com/buntec/live-mcp	面向 Ableton Live 的 MCP 服务	live-ear	2	MIT	False	gh:1448024841 web:w0009 web:w0010
-cafeTechne/toneloom	https://github.com/cafeTechne/toneloom	Live、MIDI、音色库与记谱组合的 MCP		7		False	gh:597315188
+cafeTechne/toneloom	https://github.com/cafeTechne/toneloom	Live、MIDI、音色库与记谱组合的 MCP	toneloom	7		False	gh:597315188
 caix42088-spec/codex-dsh-music-production	https://github.com/caix42088-spec/codex-dsh-music-production	FL Studio 与 Synthesizer V 2 Pro 联动编曲、调音及混音		0		False	gh:1402340987
-calesthio/Resonant	https://github.com/calesthio/Resonant	Windows 本地工作室可由智能体编曲、混音及输出 WAV		190	AGPL-3.0	False	gh:1320088898
+calesthio/Resonant	https://github.com/calesthio/Resonant	Windows 本地工作室可由智能体编曲、混音及输出 WAV	resonant	190	AGPL-3.0	False	gh:1320088898
 Calli-mathieu/sillon	https://github.com/Calli-mathieu/sillon	自建节拍工作室可连接 Claude MCP		0	MIT	False	gh:1503921601
 calvinw/LemonStudioMCP	https://github.com/calvinw/LemonStudioMCP	通过 JSON-RPC 控制 Lemon Studio		1	MIT	False	gh:1442461352
 CanArslanDev/ableton-live-mcp	https://github.com/CanArslanDev/ableton-live-mcp	Live 对象模型、音乐生成与音频分析		21	MIT	False	gh:1413114871
@@ -145,7 +145,7 @@ dongyoun/hyperseven-studio-mcp	https://github.com/dongyoun/hyperseven-studio-mcp
 DonMischo/synthforge	https://github.com/DonMischo/synthforge	声音、效果和整曲合成，含 MCP 与图形编辑器		1	MIT	False	gh:1504393795
 dontravious91193-hue/soundgrep	https://github.com/dontravious91193-hue/soundgrep	智能体集成 Ableton 控制、样本搜索和分离		1		False	gh:1353987007
 DonutsDelivery/donutstudio	https://github.com/DonutsDelivery/donutstudio	谐律编曲工作站提供智能体 MCP 与宿主功能		2	MIT	False	gh:1249092804
-dreamrec/LivePilot	https://github.com/dreamrec/LivePilot	Live 12 音符、乐器与效果编辑，保留前可对比音频		118	NOASSERTION	False	gh:1183796109
+dreamrec/LivePilot	https://github.com/dreamrec/LivePilot	Live 12 音符、乐器与效果编辑，保留前可对比音频	livepilot	118	NOASSERTION	False	gh:1183796109
 dsgarage/LiveMCP	https://github.com/dsgarage/LiveMCP	Live 内嵌 MCP 并从样本包生成工程		0	MIT	False	gh:1357785771
 dsgarage/MaxMCP	https://github.com/dsgarage/MaxMCP	用 Claude 构建 Max 及 Live 补丁		4		False	gh:1176896215
 DWP-16	https://www.kvraudio.com/news/dwp16-updates-dwp-16-to-v3-1-0-with-ai-agent-control-via-mcp-and-interactive-tutorials-70585	Release announcement describes MCP control of a multichannel sampler and sequencer.					web:w0692
@@ -199,7 +199,7 @@ gio-dev-bio/cubase-bridge	https://github.com/gio-dev-bio/cubase-bridge	Cubase �
 gitRasheed/kleos	https://github.com/gitRasheed/kleos	智能体无界面工作站，结合乐谱与声学质检		0	MIT	False	gh:1472499581
 gogoymh/composing-mcp	https://github.com/gogoymh/composing-mcp	多轨编曲、合成、DSP 混音与音频分析		1	MIT	False	gh:1491061432
 GPSstub/Cubase-MCP-for-claude	https://github.com/GPSstub/Cubase-MCP-for-claude	Cubase 相关 MCP，简介提示轨道 VST 功能受限		0		False	gh:1448347464
-gpulga/ableton-dj-mcp	https://github.com/gpulga/ableton-dj-mcp	Live 电子音乐制作助手		9	NOASSERTION	False	gh:1194716054
+gpulga/ableton-dj-mcp	https://github.com/gpulga/ableton-dj-mcp	Live 电子音乐制作助手	live-dj	9	NOASSERTION	False	gh:1194716054
 gradetwo/synth	https://github.com/gradetwo/synth	网页复音合成器内置 MCP		1	NOASSERTION	False	gh:1377160071
 gradetwo/yeban	https://github.com/gradetwo/yeban	自建 Rust DAW 的编曲与混音 MCP		10	GPL-3.0	False	gh:1404415272
 gramlot-org/synthlot	https://github.com/gramlot-org/synthlot	Web Audio 合成器的 WebSocket 和 MCP 控制		0	Apache-2.0	False	gh:1479117774
@@ -250,9 +250,9 @@ JavierBaal/four-hands-studio	https://github.com/JavierBaal/four-hands-studio	人
 jayzone80/AMDL-Studio	https://github.com/jayzone80/AMDL-Studio	自建 DAW 通过音乐语言协作，简介明确无需 MCP		0	Apache-2.0	False	gh:1506252710
 jefgmz/ableton-cadence	https://github.com/jefgmz/ableton-cadence	Live 和声创作、回读和可撤销修改		1	MIT	False	gh:1488839411 reg:io.github.jefgmz/ableton-cadence
 Jest-Test-Team/DAW-Plugin-MCP	https://github.com/Jest-Test-Team/DAW-Plugin-MCP	Rust MCP 服务与 VST3、CLAP、AU 插件外壳	daw-agent	0		False	gh:1407494651
-jhonsu01/soundcraft-mcp-server	https://github.com/jhonsu01/soundcraft-mcp-server	SoundCraft 多轨制作、效果器与响度处理		1	Apache-2.0	False	gh:1419139973
+jhonsu01/soundcraft-mcp-server	https://github.com/jhonsu01/soundcraft-mcp-server	SoundCraft 多轨制作、效果器与响度处理	soundcraft	1	Apache-2.0	False	gh:1419139973
 JimmyLu69/WIRELUDE	https://github.com/JimmyLu69/WIRELUDE	浏览器 DAW 有智能体编曲及 A/B 测量		9	GPL-3.0	False	gh:1517462191
-jmedure/talkback-mcp	https://github.com/jmedure/talkback-mcp	将语言模型接入运行中的 Live 会话		25	NOASSERTION	False	gh:1182146042 web:w0326
+jmedure/talkback-mcp	https://github.com/jmedure/talkback-mcp	将语言模型接入运行中的 Live 会话	live-talkback	25	NOASSERTION	False	gh:1182146042 web:w0326
 joaobalzer/ableton-live-mcp	https://github.com/joaobalzer/ableton-live-mcp	Ableton Live effects, notes and transport control.		1	MIT	False	gh:1213675506
 johannhartmann/cubase-mcp	https://github.com/johannhartmann/cubase-mcp	Cubase 16 内嵌扩展，列出 MIDI 编辑、渲染试听及撤销	cubase	24	Apache-2.0	False	gh:1495289150 reg:io.github.johannhartmann/cubase-mcp web:w0044 web:w0659
 john-j-whitehat/name-mcp-live-11-suite	https://github.com/john-j-whitehat/name-mcp-live-11-suite	Live 11 的远程 MCP 服务		0		False	gh:1226857920
@@ -264,7 +264,7 @@ joshuapointer/vst3-mcp	https://github.com/joshuapointer/vst3-mcp	Plugin wrapper 
 joyce5438/HelioVox	https://github.com/joyce5438/HelioVox	macOS 自建多轨人声与音乐 DAW，集成 MCP		2	NOASSERTION	False	gh:1479120324
 jpoindexter/ableton-mcp	https://github.com/jpoindexter/ableton-mcp	结合 MCP、REST 和 Max for Live 控制 Live		68	MIT	False	gh:1143513174
 jterratsdev/ableton-live-mcp	https://github.com/jterratsdev/ableton-live-mcp	Live 的 Remote Script 与 MCP 桥	live-jt	1	MIT	False	gh:1316645848 web:w0459
-ju5tinz/ableton-mcp-server	https://github.com/ju5tinz/ableton-mcp-server	Live MCP 服务，简介未列功能清单		1	MIT	False	gh:1315491135
+ju5tinz/ableton-mcp-server	https://github.com/ju5tinz/ableton-mcp-server	Live MCP 服务，简介未列功能清单	ableton-agent	1	MIT	False	gh:1315491135
 juampicosta/ableton-mcp	https://github.com/juampicosta/ableton-mcp	Claude Code bridge exposes Ableton Live track edits.					web:w0052
 juancruzmunozalbelo/ableton-live12-mcp	https://github.com/juancruzmunozalbelo/ableton-live12-mcp	Live 12 Suite 及 Control Surface 桥		0	Apache-2.0	False	gh:1430150885
 juancruzmunozalbelo/oxide-studio	https://github.com/juancruzmunozalbelo/oxide-studio	自建电子音乐 DAW 含 DSP 设备和 MCP		7	Apache-2.0	False	gh:1427599793
@@ -273,13 +273,13 @@ julienhalgand/musictomidi-mcp	https://github.com/julienhalgand/musictomidi-mcp	C
 junek-pikovy/beat-twin	https://github.com/junek-pikovy/beat-twin	连接 Bitwig 的 MCP 及音乐制作实验室		0	MIT	False	gh:1423536315
 jurek-zsl/Songsheet	https://github.com/jurek-zsl/Songsheet	Mac 上通过文字和 MCP 操作节拍、乐器和混音		0	MIT	False	gh:1510483367
 jurusmonyetngemil-bit/audicee	https://github.com/jurusmonyetngemil-bit/audicee	本地网页多轨 DAW，带原生 MCP		0		False	gh:1488170762
-justConf1ict/fl-studio-mcp-community	https://github.com/justConf1ict/fl-studio-mcp-community	FL Studio 混音快照、音频分析及配套插件		0	MIT	False	gh:1493530493
+justConf1ict/fl-studio-mcp-community	https://github.com/justConf1ict/fl-studio-mcp-community	FL Studio 混音快照、音频分析及配套插件	fl-community	0	MIT	False	gh:1493530493
 jwang47/Space_Dust_Synthesizer_MCP	https://github.com/jwang47/Space_Dust_Synthesizer_MCP	Patch companion for the Space Dust synthesizer.	space-dust	0	MIT	False	gh:1318808242
 jxoesneon/silverwave	https://github.com/jxoesneon/silverwave	现场编程与合成插件，简介列出 MCP 协奏	silverwave	0	NOASSERTION	False	gh:1458519371
 k0n1m4k1/KoniSynth	https://github.com/k0n1m4k1/KoniSynth	合成器及仿真音源提供插件版与 MCP	konisynth	10	AGPL-3.0	False	gh:1431263383
 kalashnikxvxiii/fl-studio-claude-mcp	https://github.com/kalashnikxvxiii/fl-studio-claude-mcp	以 Linux/Wine 控制 FL 混音及通道		0	MIT	False	gh:1255534151
 kaloyanstefanov66/ableton-mcp	https://github.com/kaloyanstefanov66/ableton-mcp	读取并编辑 Live 工程，含 Lite 和音频分析		0	MIT	False	gh:1410595934
-karl-andres/fl-studio-mcp	https://github.com/karl-andres/fl-studio-mcp/blob/main/README.md	FL Studio MCP uses MIDI and piano-roll scripts for control.					web:w0054
+karl-andres/fl-studio-mcp	https://github.com/karl-andres/fl-studio-mcp/blob/main/README.md	FL Studio MCP uses MIDI and piano-roll scripts for control.	fl-andres				web:w0054
 kaupau/flai-mcp	https://github.com/kaupau/flai-mcp	FL Studio 音乐制作 MCP，操作未细列		1	MIT	False	gh:1199024731
 kitze/powerwave	https://github.com/kitze/powerwave	macOS 混音器兼有 AU/VST3 与 MCP，具体插件操作待查	powerwave	9	MIT	False	gh:1512801474
 knobo/aura-daw	https://github.com/knobo/aura-daw	自建音频工作站，含 CLAP/LV2 和 MCP	aura	7	GPL-3.0	False	gh:1332444747
@@ -299,7 +299,7 @@ leroidubuffet/AbletonMCP	https://github.com/leroidubuffet/AbletonMCP	Live 10 的
 LesToqz/zederia	https://github.com/LesToqz/zederia	Windows 波表合成器的 MCP 音色设计	zederia	2	AGPL-3.0	False	gh:1465479457
 lexi-personal/ableton-live-mcp	https://github.com/lexi-personal/ableton-live-mcp	TCP/JSON 形式的 Live 操作桥		0	MIT	False	gh:1225155478
 lianbeast/FL-STUDIO-AI	https://github.com/lianbeast/FL-STUDIO-AI	自有网页编曲引擎，描述与 IzzoSol 同名仓库一致		0	NOASSERTION	False	gh:1423788801
-libraz/libsonare-mcp	https://github.com/libraz/libsonare-mcp	通过 libsonare 编辑、混音及编写音频和 MIDI		0	MIT	False	gh:1474037896
+libraz/libsonare-mcp	https://github.com/libraz/libsonare-mcp	通过 libsonare 编辑、混音及编写音频和 MIDI	sonare	0	MIT	False	gh:1474037896
 Link2theWorld/melorb-app	https://github.com/Link2theWorld/melorb-app	自建 DAW 及直播调音台，简介标明闭源公测		6	NOASSERTION	False	gh:1475785971
 lirish30/ableton-multi-mcp	https://github.com/lirish30/ableton-multi-mcp	智能体在 macOS 上同时打开多个 Live 工程		0	MIT	False	gh:1391677828
 littleclock2/AKDAgent-Plugin	https://github.com/littleclock2/AKDAgent-Plugin	Synthesizer V 的独立 MCP 与多客户端工作流	sv-akd	1	MIT	False	gh:1408927551
@@ -316,7 +316,7 @@ MadeByAdi/ai-music-production	https://github.com/MadeByAdi/ai-music-production	A
 MadeByAdi/pluginbridge	https://github.com/MadeByAdi/pluginbridge	插件源码中有回环 MCP 实现，可查实例、参数和电平。端口取决于打开的实例。	pluginbridge	0		False	gh:1241592015
 Make-Tech-ptyltd/mcp-daw	https://github.com/Make-Tech-ptyltd/mcp-daw	自建循环编曲工具，支持人机编辑及撤销		0	AGPL-3.0	False	gh:1398247600 web:w0598
 makongno733/Harmonia	https://github.com/makongno733/Harmonia	自称 AI 原生的跨平台像素音乐 DAW，接口不详		3	MIT	False	gh:1504024700
-mal0ware/Orpheus	https://github.com/mal0ware/Orpheus	Claude 读取及试听 REAPER 工程并写回音轨和效果		0	MIT	False	gh:1262489871
+mal0ware/Orpheus	https://github.com/mal0ware/Orpheus	Claude 读取及试听 REAPER 工程并写回音轨和效果	orpheus	0	MIT	False	gh:1262489871
 malmazuke/Ableton-Live-MCP	https://github.com/malmazuke/Ableton-Live-MCP	面向 Live 的 MCP 服务，操作不详		1	MIT	False	gh:1188319029
 manueltarouca/fl-studio-web-daw	https://github.com/manueltarouca/fl-studio-web-daw	浏览器 DAW，可由智能体实时编曲		4		False	gh:1188345251
 MAP Audio PAM	https://www.npmjs.com/package/%40map-audio/pam-mcp-server	Dedicated PAM MCP package controls sample and pattern variation and modulation.	pam mfx				web:w0438 web:w0617 web:w0646 web:w0649
@@ -345,7 +345,7 @@ mikamika06/earful	https://github.com/mikamika06/earful	自建轻量 DAW 可转�
 MikaStiebitz/Wavefunction	https://github.com/MikaStiebitz/Wavefunction	浏览器工作室以数学函数编曲，并提供 MCP		2	MIT	False	gh:1495643460
 Minebot17/agent-music	https://github.com/Minebot17/agent-music	无界面编曲、渲染、混音和分析 MCP		0	MIT	False	gh:1480926363
 minimaltek/cardinal-mcp-server	https://github.com/minimaltek/cardinal-mcp-server	面向 Cardinal 和 VCV Rack 的模块补丁	cardinal	0		False	gh:1283971609
-miskibin/synkopa	https://github.com/miskibin/synkopa	自建 DAW 提供智能体可操作的 CLI		506	AGPL-3.0	False	gh:1339229451
+miskibin/synkopa	https://github.com/miskibin/synkopa	自建 DAW 提供智能体可操作的 CLI	synkopa	506	AGPL-3.0	False	gh:1339229451
 miyabisun/synthv-server	https://github.com/miyabisun/synthv-server	Mac Studio 上 Synthesizer V Studio 2 Pro 自动化桥	sv-mac	0		False	gh:1504355663
 mlmil/Ableton-Live-MCP-ULTRA-v2	https://github.com/mlmil/Ableton-Live-MCP-ULTRA-v2	基于 bschoepke 项目扩展 Live 工程与推子自动化		2	MIT	False	gh:1291863662
 mnoori/ableton-studio-mcp	https://github.com/mnoori/ableton-studio-mcp	Live 12 设备检查、律动恢复及等响度对比		0	MIT	False	gh:1498651703
@@ -357,7 +357,7 @@ MrDesjardins/audiorouter	https://github.com/MrDesjardins/audiorouter	Windows 路
 MRET302/ableton-mcp	https://github.com/MRET302/ableton-mcp	Live 轨道、片段与作曲，描述与 ahujasid 一致		0	MIT	False	gh:1477065331
 mrinalghosh/ableton-mcp	https://github.com/mrinalghosh/ableton-mcp	面向 Claude 和 Live 12 的适配器		0	MIT	False	gh:1236239771
 mthines/reaper-mcp	https://github.com/mthines/reaper-mcp	REAPER 实时测量与混音、路由和母带调整	reaper-mix	59	MIT	False	gh:1187847970 web:w0428 web:w0429 web:w0451
-muhwagwa0112/cubase-complete-mcp	https://github.com/muhwagwa0112/cubase-complete-mcp	Windows Cubase 15 的 MIDI Remote、插件和回读		8	NOASSERTION	False	gh:1350108308
+muhwagwa0112/cubase-complete-mcp	https://github.com/muhwagwa0112/cubase-complete-mcp	Windows Cubase 15 的 MIDI Remote、插件和回读	cubase-complete	8	NOASSERTION	False	gh:1350108308
 mumumedia/studioworks-core	https://github.com/mumumedia/studioworks-core	Live 音轨、设备、MIDI 和自动化控制		2	MIT	False	gh:1262685915 web:w0059
 muser-audio/muser	https://github.com/muser-audio/muser	Instrument and effect hosting plus an audition MCP. Local CLI measurements available.	muser	45	Apache-2.0	False	gh:1432839320 web:w0028 web:w0582
 nafianjaaay/ultimate-ableton-mcp	https://github.com/nafianjaaay/ultimate-ableton-mcp	Live 12 监听、WASAPI 回录与离线工程工具	live-rack	3	MIT	False	gh:1506864387 web:w0204
@@ -394,26 +394,26 @@ owdez/AbletonConnect	https://github.com/owdez/AbletonConnect	本地 LiveBridge R
 oziomaugochukwu78-ux/Meridian	https://github.com/oziomaugochukwu78-ux/Meridian	Claude 经 MCP 驱动的 JUCE 工作站		0	AGPL-3.0	False	gh:1415432836
 pabloagrafojo-dev/pianoman	https://github.com/pabloagrafojo-dev/pianoman	Windows 的乐谱、MIDI、混音及本地 MCP		0	MIT	False	gh:1508923064
 Pabsetchak/fl-studio-mcp	https://github.com/Pabsetchak/fl-studio-mcp	Windows FL 钢琴卷帘、插件、混音和导出		1	MIT	False	gh:1482433144
-pajdarova/FenderStudioProMCP	https://github.com/pajdarova/FenderStudioProMCP	Studio One controller with a dedicated bridge.		15	MIT	False	gh:1327057331
+pajdarova/FenderStudioProMCP	https://github.com/pajdarova/FenderStudioProMCP	Studio One controller with a dedicated bridge.	studio-mcu	15	MIT	False	gh:1327057331
 Pantani/ableton-mind	https://github.com/Pantani/ableton-mind	Live 对象模型、设备知识库和制作配方	live-mind	12	MIT	False	gh:1263599727 reg:io.github.Pantani/ableton-mind
 Parumezatizu/piapro-v4x-mcp	https://github.com/Parumezatizu/piapro-v4x-mcp	Piapro Studio、VOCALOID4 与 VST 音源实验性服务，已归档	piapro	0	MIT	True	gh:1496146097
-paulpwo/batuta-mcp	https://github.com/paulpwo/batuta-mcp	Live 12 设备、混音和响度分析		0	MIT	False	gh:1440259047
-pawelknorps/maxmsp-mcp	https://github.com/pawelknorps/maxmsp-mcp	Max/MSP 补丁生成、撤销与 Live 桥		9	MIT	False	gh:1266638562
+paulpwo/batuta-mcp	https://github.com/paulpwo/batuta-mcp	Live 12 设备、混音和响度分析	batuta	0	MIT	False	gh:1440259047
+pawelknorps/maxmsp-mcp	https://github.com/pawelknorps/maxmsp-mcp	Max/MSP 补丁生成、撤销与 Live 桥	maxmsp	9	MIT	False	gh:1266638562
 Pawnd180/Vireo	https://github.com/Pawnd180/Vireo	自建 DAW 内含 MCP 和自有乐器		0	NOASSERTION	False	gh:1453182092
 pertyjons/pertylizer	https://github.com/pertyjons/pertylizer	模块合成、音序与空间音频工作站提供 MCP 音色设计		9	MIT	False	gh:1171008224
 perzibel/ai-music-studio	https://github.com/perzibel/ai-music-studio	本地智能体工作室，含采样音源、吉他、人声与混音		0	GPL-3.0	False	gh:1397174416
 peterkolbe/ableton-for-ai	https://github.com/peterkolbe/ableton-for-ai	通过 MCP 输出 Live 工程快照与可听素材		3	MIT	False	gh:1184256201 reg:io.github.peterkolbe/ableton-for-ai web:w0329
 philtzjp/live-connector	https://github.com/philtzjp/live-connector	以图结构读写 Ableton Live Set		12	MIT	False	gh:1282073648
 Planetary air	https://air.planetary.music/manual	Early Windows VST3 synth offers an MCP companion for rack and sound editing.	air				web:w0618
-pnomolos/live-wire	https://github.com/pnomolos/live-wire	通过 Max for Live 代理及扩展平台控制 Live		7	GPL-3.0	False	gh:1260068757
+pnomolos/live-wire	https://github.com/pnomolos/live-wire	通过 Max for Live 代理及扩展平台控制 Live	live-wire	7	GPL-3.0	False	gh:1260068757
 ppzbr/lh-synthv-mcp	https://github.com/ppzbr/lh-synthv-mcp	在打开的 Synthesizer V 工程修改音符、歌词和音素	sv-lhai	0	MIT	False	gh:1449940330
 PracticalSwan/FLStudio-Plugin-Pro	https://github.com/PracticalSwan/FLStudio-Plugin-Pro	FL Studio 智能体制作 MCP		0	MIT	False	gh:1495296080
 PROcrush/PRO-Ableton-MCP	https://github.com/PROcrush/PRO-Ableton-MCP	扫描 Live 编曲、映射插件参数并离线比较		1	MIT	False	gh:1509747136
 project-kingmaker/synthetic-conductor	https://github.com/project-kingmaker/synthetic-conductor	多个 MCP 编排 MIDI 及 Live 12 自动制作		1	MIT	False	gh:1479622123
 ProjectFlowmar/project5pi-midi-for-claude	https://github.com/ProjectFlowmar/project5pi-midi-for-claude	直接写 FLP 文件、无界面渲染及混音检查		3	MIT	False	gh:1449348363
 proofstudio/proof-studio	https://github.com/proofstudio/proof-studio	用户与 AI 共用操作的节拍制作工作站		0	AGPL-3.0	False	gh:1508321518
-ptaczek/daw-mcp	https://github.com/ptaczek/daw-mcp	同时面向 Bitwig 与 Ableton Live		26	MIT	False	gh:1125853543 web:w0024
-purahmanian/flstudio-mcp-mac	https://github.com/purahmanian/flstudio-mcp-mac	Connects FL Studio to CoreMIDI and Python MIDI scripts on Mac.					reg:io.github.purahmanian/flstudio-mcp-mac
+ptaczek/daw-mcp	https://github.com/ptaczek/daw-mcp	同时面向 Bitwig 与 Ableton Live	daw-px	26	MIT	False	gh:1125853543 web:w0024
+purahmanian/flstudio-mcp-mac	https://github.com/purahmanian/flstudio-mcp-mac	Connects FL Studio to CoreMIDI and Python MIDI scripts on Mac.	fl-mac				reg:io.github.purahmanian/flstudio-mcp-mac
 pyroqbit/ardour-mcp	https://github.com/pyroqbit/ardour-mcp	连接 Ardour 9 的 MCP 服务		6	MIT	False	gh:954602402
 quonic/dawkey	https://github.com/quonic/dawkey	Linux DAW 兼容三种插件格式并自带 MCP		5	AGPL-3.0	False	gh:1428908411
 R3dTh3Ging3r-s-Creations/Model-Arcade-Sound-Self-Hosted	https://github.com/R3dTh3Ging3r-s-Creations/Model-Arcade-Sound-Self-Hosted	自托管的 Linux 音乐、音效和合成器工作室		0	MIT	False	gh:1517427480
@@ -426,7 +426,7 @@ Rayul0325/adaw	https://github.com/Rayul0325/adaw	自建本地 DAW 结合延迟�
 Realynx/FL-Automation	https://github.com/Realynx/FL-Automation	FL Studio 的程序化控制、MCP 与无界面模式		4		False	gh:1295801794
 redsquidleader/surge-xt-mcp	https://github.com/redsquidleader/surge-xt-mcp	无界面控制 Surge XT 参数、管理预设和渲染	surge-print	1	MIT	False	gh:1182031689
 reeldemo/reeldemo-daw	https://github.com/reeldemo/reeldemo-daw	自建 DAW 包含生成器与 MCP		0	MIT	False	gh:1452691874
-remygui/nuendo-mcp	https://github.com/remygui/nuendo-mcp	Nuendo 13 的 MIDI Remote 和实时工程读取		0	Apache-2.0	False	gh:1512551892
+remygui/nuendo-mcp	https://github.com/remygui/nuendo-mcp	Nuendo 13 的 MIDI Remote 和实时工程读取	nuendo	0	Apache-2.0	False	gh:1512551892
 remymazmanian/ableton-control-deck	https://github.com/remymazmanian/ableton-control-deck	Mac 本地控制 Ableton Live 并回读状态		0	MIT	False	gh:1338693069
 remymazmanian/bitwig-control-deck	https://github.com/remymazmanian/bitwig-control-deck	Bitwig 本地操控、仪表板及指令结果回读		3	MIT	False	gh:1336713840
 RenasDemirbas/SoundBit	https://github.com/RenasDemirbas/SoundBit	芯片音乐编辑器与智能体工作站		11	GPL-3.0	False	gh:1433751198
@@ -447,7 +447,7 @@ romanbelaire/vital-synth-harness	https://github.com/romanbelaire/vital-synth-har
 romanstark/live-maestro	https://github.com/romanstark/live-maestro	Live MCP 创作和修改音乐		1	AGPL-3.0	False	gh:1362890295
 ronreiter/pulsar	https://github.com/ronreiter/pulsar	可用编程语言创作电子音乐的 AI 工作站及混音报告		2	GPL-3.0	False	gh:1432054045
 rosasynthesiz/flstudio-mcp	https://github.com/rosasynthesiz/flstudio-mcp	FL Studio 混音诊断、插件、路由及撤销	fl-mix	246	MIT	False	gh:1250009810 reg:io.github.rosasynthesiz/flstudio-mcp web:w0358 web:w0601
-rosasynthesiz/logic-pro-mcp	https://github.com/rosasynthesiz/logic-pro-mcp	Logic Pro 插件物理单位控制、响度与分轨导出		11	MIT	False	gh:1409452345
+rosasynthesiz/logic-pro-mcp	https://github.com/rosasynthesiz/logic-pro-mcp	Logic Pro 插件物理单位控制、响度与分轨导出	logic-pro-files	11	MIT	False	gh:1409452345
 Roska-x/FL-STUDIO-MCP	https://github.com/Roska-x/FL-STUDIO-MCP	通过 MIDI 控制 FL Studio 音符和混音设置		1		False	gh:1177169524
 rremedio-web/composing-sidekick	https://github.com/rremedio-web/composing-sidekick	通过 Producer Pal 在 Live 内按个人 MIDI 风格作曲		0	MIT	False	gh:1418820937
 Rtur2003/FL-MCP	https://github.com/Rtur2003/FL-MCP	FL Studio 插件物理单位、自动化及响度目标	fl-mcp	17	MIT	False	gh:1441769306
@@ -507,7 +507,7 @@ T-Rzeznik/reaper-composer	https://github.com/T-Rzeznik/reaper-composer	多个智
 T-Rzeznik/reaper-mcp	https://github.com/T-Rzeznik/reaper-mcp	REAPER 的音轨、效果、MIDI、自动化及渲染	reaper-fx	3		False	gh:1273472282 web:w0001 web:w0004
 t1merickson/next-live-mcp	https://github.com/t1merickson/next-live-mcp	Extensions SDK 编曲和编辑 Live		0	MIT	False	gh:1360974519
 tanhtuscode/sfx-creator-tool	https://github.com/tanhtuscode/sfx-creator-tool	自有工作站经 MCP 编曲混音并回读响度和频谱		0	MIT	False	gh:1452130024
-Tayhirro/fl-native-bridge	https://github.com/Tayhirro/fl-native-bridge	FL Studio 效果状态克隆、预设加载及编曲切换		72	MIT	False	gh:1471434387
+Tayhirro/fl-native-bridge	https://github.com/Tayhirro/fl-native-bridge	FL Studio 效果状态克隆、预设加载及编曲切换	fl-native	72	MIT	False	gh:1471434387
 TayPE	https://www.pulsemcp.com/servers/taylormadeapps-taype	Vendor documents a Mac tape DAW with MCP access and sandboxed VST3 hosting.					web:w0303
 tayupov/ableton-mcp-node	https://github.com/tayupov/ableton-mcp-node	Node.js 通过 AbletonOSC 操作 Live		1		False	gh:1249923533
 teamallnighter/ableton-cookbook-mcp	https://github.com/teamallnighter/ableton-cookbook-mcp	Live 版本控制、机架分析和实时操作		0	MIT	False	gh:1157792518
@@ -517,7 +517,7 @@ theflu-cymk/ableton-mcp	https://github.com/theflu-cymk/ableton-mcp	Live 远控�
 theflu-cymk/unified-ableton-mcp	https://github.com/theflu-cymk/unified-ableton-mcp	基于 wstierhout 扩展 Live 的 warp 标记与律动		0	MIT	False	gh:1468306194
 thegdsks/composer-ai-daw	https://github.com/thegdsks/composer-ai-daw	实验性自建工作站包含 MCP 与 CLI		1	AGPL-3.0	False	gh:1469438029
 thegiantsnail/fm1-workbench-public	https://github.com/thegiantsnail/fm1-workbench-public	M-VAVE FM-1 控制器插件与 MCP，目标是硬件合成器	fm1-lab	11	GPL-3.0	False	gh:1400622210
-thehamsti/faderrelay	https://github.com/thehamsti/faderrelay	macOS 的 Logic Pro 本地控制		0	MIT	False	gh:1478623612
+thehamsti/faderrelay	https://github.com/thehamsti/faderrelay	macOS 的 Logic Pro 本地控制	faderrelay	0	MIT	False	gh:1478623612
 TheIcarusWings/pedaleira	https://github.com/TheIcarusWings/pedaleira	吉他效果系统，列出 VST3/AU 插件托管与 MCP	pedaleira	0	MIT	False	gh:1415918940
 Themoyouknow13/ace-flash-studio	https://github.com/Themoyouknow13/ace-flash-studio	基于 ACE Music 的本地 DAW 有母带、分析及 MCP		1		False	gh:1498176184
 TheRealGalli/roccia-mcp	https://github.com/TheRealGalli/roccia-mcp	Roccia 整体工作室含音乐模块，另有音频引擎仓库		1	Apache-2.0	False	gh:1495652304 web:w0213
@@ -553,7 +553,7 @@ user1303836/kumi	https://github.com/user1303836/kumi	自称多 DAW 智能体，�
 vacuum-collapse/supertracker	https://github.com/vacuum-collapse/supertracker	Tracker 式 DAW 自带 MCP，列出多种插件格式		3	GPL-3.0	False	gh:1485890815
 vadagama/music-production-with-mcp	https://github.com/vadagama/music-production-with-mcp	利用 MCP 在 MuseScore 和 REAPER 制作音乐		0		False	gh:1247525434
 valentijnh/livebridge-ableton-mcp	https://github.com/valentijnh/livebridge-ableton-mcp	Live 12 编曲、Serum 2、自动化与样本操作	livebridge	24	MIT	False	gh:1364346312
-valongo-audio/pazo	https://github.com/valongo-audio/pazo	面向 Trado、Casal、Reza 的音色预设及现场编辑	pazo	1	AGPL-3.0	False	gh:1495417529
+valongo-audio/pazo	https://github.com/valongo-audio/pazo	面向 Trado、Casal、Reza 的音色预设及现场编辑	pazo pazo-vital pazo-surge arturia-mini-v4 arturia-jun-6-v arturia-prophet-5-v arturia-jup-8-v4 arturia-op-xa-v arturia-cs-80-v4 arturia-korg-ms-20-v arturia-acid-v arturia-sem-v3 arturia-minifreak-v arturia-solina-v2 arturia-minibrute-v arturia-memory-v arturia-synthx-v arturia-jup-8000-v arturia-sq80-v arturia-prophet-vs-v arturia-cz-v arturia-dx7-v arturia-matrix-12-v2	1	AGPL-3.0	False	gh:1495417529
 vaporif/mcp-server-ableton	https://github.com/vaporif/mcp-server-ableton	OSC-backed MCP controls a running Ableton Live session.					web:w0050
 vecnode/dawmcp	https://github.com/vecnode/dawmcp	自称通用 DAW MCP，未列具体宿主		1	MIT	False	gh:1296694137 web:w0030
 veenastudio/flstudio-mcp	https://www.pulsemcp.com/servers/veenastudio-fl-studio	Linked FL Studio project covers MIDI and live recording through a bridge.					web:w0313
@@ -580,9 +580,9 @@ WitchElaina/ableton-live-mcp	https://github.com/WitchElaina/ableton-live-mcp	简
 WizardofTryout/salban-mcp-server	https://github.com/WizardofTryout/salban-mcp-server	SAL BAN 引擎通过 MCP 编序、载入样本和实时合成		0	NOASSERTION	False	gh:1292611601
 wong-aka-albert/motiflow	https://github.com/wong-aka-albert/motiflow	MIDI 编曲工作台，智能体可通过 MCP 编辑工程		1	MIT	False	gh:1478179766
 WONHEEJANG/auditory-link	https://github.com/WONHEEJANG/auditory-link	从既有 DAW 向智能体提供本地音频测量		0	MIT	False	gh:1504419208
-wretcher207/reaper-daemon	https://github.com/wretcher207/reaper-daemon	REAPER 插件参数、自动化与操作前后测量		64	MIT	False	gh:1271567250 reg:io.github.wretcher207/reaper-daemon
+wretcher207/reaper-daemon	https://github.com/wretcher207/reaper-daemon	REAPER 插件参数、自动化与操作前后测量	rpr-daemon	64	MIT	False	gh:1271567250 reg:io.github.wretcher207/reaper-daemon
 wstierhout/ableton-live-mcp	https://github.com/wstierhout/ableton-live-mcp	Live 设备、混音、听觉分析及离线工程检查	live-notation	147	MIT	False	gh:1297571002 reg:io.github.wstierhout/ableton-live-mcp web:w0211 web:w0479 web:w0487 web:w0506 web:w0507 web:w0531 web:w0604 web:w0605 web:w0650
-WTdusk/GP-Bridge	https://github.com/WTdusk/GP-Bridge	Guitar Pro 到 Kontakt/VST 的 MIDI 桥		0		False	gh:1447188317
+WTdusk/GP-Bridge	https://github.com/WTdusk/GP-Bridge	Guitar Pro 到 Kontakt/VST 的 MIDI 桥	gp-bridge	0		False	gh:1447188317
 x7-u/cakewalk-next-mcp	https://github.com/x7-u/cakewalk-next-mcp	Cakewalk Next 工程检查、MIDI 与界面自动化	cakewalk	0	MIT	False	gh:1354957201
 xaversebastian/ableton-live-cli	https://github.com/xaversebastian/ableton-live-cli	在命令行或 MCP 客户端中控制 Live		0	MIT	False	gh:1499100975
 xDarkzx/Audacity4-MCP	https://github.com/xDarkzx/Audacity4-MCP	Audacity 4 编辑 MCP，作者标为早期 alpha	audacity	11	Apache-2.0	False	gh:1357785427 web:w0480
@@ -607,7 +607,7 @@ Zacxxx/canwesynth	https://github.com/Zacxxx/canwesynth	面向 Codex 的波表音
 zapadiot/vstXpresets-mcp	https://github.com/zapadiot/vstXpresets-mcp	Controller and preset snapshots via VST3 SDK. Does not render.	vst-presets	0		False	gh:1459059966
 zdhoward/abletonlivemcp	https://github.com/zdhoward/abletonlivemcp	Live 读写及 Remote Script，默认只读		0	MIT	False	gh:1452985488
 zhanghuisen/ReaperAI	https://github.com/zhanghuisen/ReaperAI	REAPER 内嵌助手与本地编辑		15	MIT	False	gh:1292424254
-Zierax/fl-studio-mcp	https://github.com/Zierax/fl-studio-mcp	通过虚拟 MIDI 与 JSON 控制 FL Studio 通道和插件		11	MIT	False	gh:1335412785
+Zierax/fl-studio-mcp	https://github.com/Zierax/fl-studio-mcp	通过虚拟 MIDI 与 JSON 控制 FL Studio 通道和插件	fl-zierax	11	MIT	False	gh:1335412785
 ZipseLu/lmms-mcp	https://github.com/ZipseLu/lmms-mcp	Writes editable LMMS arrangements and mix settings as native project files.	lmms				web:w0023
 zkyron-de/agent-bridge-for-bitwig	https://github.com/zkyron-de/agent-bridge-for-bitwig	Bitwig 6 编曲、混音及操作后回读	bitwig-agent	8	MIT	False	gh:1466379644 reg:io.github.zkyron-de/agent-bridge-for-bitwig
 zmk5566/shallowgroove	https://github.com/zmk5566/shallowgroove	基于 Faust 的自建 DAW，整合语言模型		14	MIT	False	gh:1465220780

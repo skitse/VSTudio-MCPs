@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "rx-10-de-ess",
+  "plugin": "RX 10 De-ess.vst3",
+  "source": "repair",
+  "listen_for": "How much of the high-frequency noise burst near 1.75 s survives each setting?",
+  "controls": {
+    "threshold": "Detection threshold in dB",
+    "cutoff_freq": "Crossover frequency in Hz"
+  },
+  "recipe": {
+    "threshold": [
+      -8.0,
+      -21.0,
+      -40.0
+    ],
+    "cutoff_freq": [
+      3800.0
+    ]
+  },
+  "tested": "macOS arm64, iZotope RX 10 De-ess 10.3.0, two uncached passes on the bundled input",
+  "helpers": [
+    "rx-stats"
+  ]
+}

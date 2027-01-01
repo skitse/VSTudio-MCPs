@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "neutron-4-sculptor",
+  "plugin": "Neutron 4 Sculptor.vst3",
+  "source": "lead",
+  "listen_for": "Which amount keeps the lead clear without bringing too much edge into the tail?",
+  "controls": {
+    "sc_target": "Sculptor target family",
+    "sc_amount": "Processing amount from 0 to 100"
+  },
+  "recipe": {
+    "sc_target": [
+      "Synth Lead"
+    ],
+    "sc_amount": [
+      12.0,
+      46.0,
+      84.0
+    ]
+  },
+  "tested": "macOS arm64, iZotope Neutron 4 Sculptor 4.5.0, two uncached passes on the bundled input"
+}

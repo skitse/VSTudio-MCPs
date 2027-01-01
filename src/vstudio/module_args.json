@@ -1,0 +1,303 @@
+{
+  "pazo": {
+    "instruments": {
+      "category": "arturia_instruments"
+    },
+    "presets": {
+      "category": "arturia_presets"
+    }
+  },
+  "pazo-vital": {
+    "presets": {
+      "category": "vital_presets"
+    }
+  },
+  "pazo-surge": {
+    "presets": {
+      "category": "surge_presets"
+    },
+    "tables": {
+      "category": "surge_wavetables"
+    }
+  },
+  "arturia-mini-v4": {
+    "params": {
+      "instrument": "Mini V4"
+    },
+    "inspect": {
+      "instrument": "Mini V4"
+    },
+    "create": {
+      "instrument": "Mini V4"
+    },
+    "export": {
+      "instrument": "Mini V4"
+    }
+  },
+  "arturia-jun-6-v": {
+    "params": {
+      "instrument": "Jun-6 V"
+    },
+    "inspect": {
+      "instrument": "Jun-6 V"
+    },
+    "create": {
+      "instrument": "Jun-6 V"
+    },
+    "export": {
+      "instrument": "Jun-6 V"
+    }
+  },
+  "arturia-prophet-5-v": {
+    "params": {
+      "instrument": "Prophet-5 V"
+    },
+    "inspect": {
+      "instrument": "Prophet-5 V"
+    },
+    "create": {
+      "instrument": "Prophet-5 V"
+    },
+    "export": {
+      "instrument": "Prophet-5 V"
+    }
+  },
+  "arturia-jup-8-v4": {
+    "params": {
+      "instrument": "Jup-8 V4"
+    },
+    "inspect": {
+      "instrument": "Jup-8 V4"
+    },
+    "create": {
+      "instrument": "Jup-8 V4"
+    },
+    "export": {
+      "instrument": "Jup-8 V4"
+    }
+  },
+  "arturia-op-xa-v": {
+    "params": {
+      "instrument": "OP-Xa V"
+    },
+    "inspect": {
+      "instrument": "OP-Xa V"
+    },
+    "create": {
+      "instrument": "OP-Xa V"
+    },
+    "export": {
+      "instrument": "OP-Xa V"
+    }
+  },
+  "arturia-cs-80-v4": {
+    "params": {
+      "instrument": "CS-80 V4"
+    },
+    "inspect": {
+      "instrument": "CS-80 V4"
+    },
+    "create": {
+      "instrument": "CS-80 V4"
+    },
+    "export": {
+      "instrument": "CS-80 V4"
+    }
+  },
+  "arturia-korg-ms-20-v": {
+    "params": {
+      "instrument": "KORG MS-20 V"
+    },
+    "inspect": {
+      "instrument": "KORG MS-20 V"
+    },
+    "create": {
+      "instrument": "KORG MS-20 V"
+    },
+    "export": {
+      "instrument": "KORG MS-20 V"
+    }
+  },
+  "arturia-acid-v": {
+    "params": {
+      "instrument": "Acid V"
+    },
+    "inspect": {
+      "instrument": "Acid V"
+    },
+    "create": {
+      "instrument": "Acid V"
+    },
+    "export": {
+      "instrument": "Acid V"
+    }
+  },
+  "arturia-sem-v3": {
+    "params": {
+      "instrument": "SEM V3"
+    },
+    "inspect": {
+      "instrument": "SEM V3"
+    },
+    "create": {
+      "instrument": "SEM V3"
+    },
+    "export": {
+      "instrument": "SEM V3"
+    }
+  },
+  "arturia-minifreak-v": {
+    "params": {
+      "instrument": "MiniFreak V"
+    },
+    "inspect": {
+      "instrument": "MiniFreak V"
+    },
+    "create": {
+      "instrument": "MiniFreak V"
+    },
+    "export": {
+      "instrument": "MiniFreak V"
+    }
+  },
+  "arturia-solina-v2": {
+    "params": {
+      "instrument": "Solina V2"
+    },
+    "inspect": {
+      "instrument": "Solina V2"
+    },
+    "create": {
+      "instrument": "Solina V2"
+    },
+    "export": {
+      "instrument": "Solina V2"
+    }
+  },
+  "arturia-minibrute-v": {
+    "params": {
+      "instrument": "MiniBrute V"
+    },
+    "inspect": {
+      "instrument": "MiniBrute V"
+    },
+    "create": {
+      "instrument": "MiniBrute V"
+    },
+    "export": {
+      "instrument": "MiniBrute V"
+    }
+  },
+  "arturia-memory-v": {
+    "params": {
+      "instrument": "Memory V"
+    },
+    "inspect": {
+      "instrument": "Memory V"
+    },
+    "create": {
+      "instrument": "Memory V"
+    },
+    "export": {
+      "instrument": "Memory V"
+    }
+  },
+  "arturia-synthx-v": {
+    "params": {
+      "instrument": "Synthx V"
+    },
+    "inspect": {
+      "instrument": "Synthx V"
+    },
+    "create": {
+      "instrument": "Synthx V"
+    },
+    "export": {
+      "instrument": "Synthx V"
+    }
+  },
+  "arturia-jup-8000-v": {
+    "params": {
+      "instrument": "Jup-8000 V"
+    },
+    "inspect": {
+      "instrument": "Jup-8000 V"
+    },
+    "create": {
+      "instrument": "Jup-8000 V"
+    },
+    "export": {
+      "instrument": "Jup-8000 V"
+    }
+  },
+  "arturia-sq80-v": {
+    "params": {
+      "instrument": "SQ80 V"
+    },
+    "inspect": {
+      "instrument": "SQ80 V"
+    },
+    "create": {
+      "instrument": "SQ80 V"
+    },
+    "export": {
+      "instrument": "SQ80 V"
+    }
+  },
+  "arturia-prophet-vs-v": {
+    "params": {
+      "instrument": "Prophet-VS V"
+    },
+    "inspect": {
+      "instrument": "Prophet-VS V"
+    },
+    "create": {
+      "instrument": "Prophet-VS V"
+    },
+    "export": {
+      "instrument": "Prophet-VS V"
+    }
+  },
+  "arturia-cz-v": {
+    "params": {
+      "instrument": "CZ V"
+    },
+    "inspect": {
+      "instrument": "CZ V"
+    },
+    "create": {
+      "instrument": "CZ V"
+    },
+    "export": {
+      "instrument": "CZ V"
+    }
+  },
+  "arturia-dx7-v": {
+    "params": {
+      "instrument": "DX7 V"
+    },
+    "inspect": {
+      "instrument": "DX7 V"
+    },
+    "create": {
+      "instrument": "DX7 V"
+    },
+    "export": {
+      "instrument": "DX7 V"
+    }
+  },
+  "arturia-matrix-12-v2": {
+    "params": {
+      "instrument": "Matrix-12 V2"
+    },
+    "inspect": {
+      "instrument": "Matrix-12 V2"
+    },
+    "create": {
+      "instrument": "Matrix-12 V2"
+    },
+    "export": {
+      "instrument": "Matrix-12 V2"
+    }
+  }
+}

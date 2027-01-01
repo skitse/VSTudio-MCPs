@@ -16,7 +16,7 @@ The first result is a timeline of [letter, start second, end second] and a local
 The second is a 24 kHz stereo audio block. If your client drops it, play the 44.1 kHz
 master locally. For short clips listen once straight through, then focus on attacks and tails.
 
-- Sources: `demo`, `drums`, `bed`, `lead`, `midi`, a previous `run_id:letter`, or an allowed local
+- Sources include `demo`, `drums`, `bed`, `lead`, `midi`, `repair` (synthetic faults), a previous `run_id:letter`, or an allowed local
   WAV, FLAC, AIFF, MP3 or OGG. Add `audio_roots = ["~/Music/My Excerpts"]` at the top of
   `~/.config/vstudio-mcps/config.toml`. Only grant folders you want exposed. Use an absolute
   path, and set `seconds` and `offset` to fit the excerpts. Offset applies to file inputs.

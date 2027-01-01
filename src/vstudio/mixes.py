@@ -5,7 +5,7 @@ import json
 import math
 import secrets
 import time
-from collections import defaultdict
+from graphlib import CycleError, TopologicalSorter
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import Annotated, Literal
@@ -15,7 +15,7 @@ import numpy as np
 import soundfile as sf
 from pydantic import Field, model_validator
 
-from . import audio, host, modules
+from . import audio, handoff, host, modules
 from .config import RATE, RUN, SLOT, run_dir, settings, workspace
 from .plan import Model, Stage, note_events
 from .session import process
@@ -26,6 +26,7 @@ Letter = Annotated[str, Field(pattern="^" + SLOT + "$")]
 
 class Task(Model):
     module: str
+    report: bool = False
     calls: list[dict] = Field(min_length=1, max_length=128)
     chars: int = Field(800, ge=200, le=120000)
 
@@ -215,34 +216,51 @@ def validate_points(points, names, seconds):
 
 
 async def fanout(jobs):
-    """Preflight the entire request. A shared DAW or resource has one ordered lane."""
+    """Validate all jobs before launching. Only runnable jobs consume concurrency slots."""
     config = settings()
-    lanes = defaultdict(list)
-    for key, j in jobs.items():
-        args = modules.prepare(j.module, j.calls, chars=j.chars)
-        name, cfg, _, _ = args
+    prepared = {}
+    counts = {key: len(job.calls) for key, job in jobs.items()}
+    last_owner = {}
+    graph = TopologicalSorter()
+    for key, job in jobs.items():
+        args = modules.prepare(job.module, job.calls, chars=job.chars)
+        name, cfg, calls, _ = args
         resource = modules.resource(name, cfg)
-        lanes[resource].append((key, args, j.chars))
-    results = {}
+        needs = handoff.dependencies(calls, counts)
+        previous = last_owner.get(resource)
+        waiting = needs | ({previous} if previous else set())
+        graph.add(key, *sorted(waiting))
+        prepared[key] = (args, needs, waiting)
+        last_owner[resource] = key
+    try:
+        order = list(graph.static_order())
+    except CycleError as error:
+        raise ValueError(
+            f"Cyclic job dependencies or conflicting resource order: {error.args[1]}"
+        ) from error
     slots = asyncio.Semaphore(max(1, min(32, int(config.get("provider_slots", 3)))))
+    pending = {}
 
-    async def run(lane):
+    async def run(key, args, needs, waiting):
+        prior = {}
+        for dependency in sorted(waiting):
+            result = await pending[dependency]
+            if isinstance(result, dict) or any(row["error"] for row in result):
+                return {"error": f"Skipped after failed job {dependency}"}
+            if dependency in needs:
+                prior[dependency] = result
         async with slots:
-            failed = False
-            for key, args, chars in lane:
-                if failed:
-                    results[key] = {"error": "Skipped after failure on the same resource"}
-                    continue
-                try:
-                    rows = await modules.execute(*args, chars=chars)
-                    results[key] = rows
-                    failed = any(r["error"] for r in rows)
-                except Exception as exc:
-                    results[key] = {"error": f"{type(exc).__name__}: {str(exc)[:350]}"}
-                    failed = True
+            try:
+                return await modules.execute(
+                    *args, chars=jobs[key].chars, **({"prior": prior} if prior else {})
+                )
+            except Exception as exc:
+                return {"error": f"{type(exc).__name__}: {str(exc)[:350]}"}
 
-    await asyncio.gather(*(run(lane) for lane in lanes.values()))
-    return {key: results[key] for key in jobs}
+    async with asyncio.TaskGroup() as group:
+        for key in order:
+            pending[key] = group.create_task(run(key, *prepared[key]))
+    return {key: pending[key].result() for key in jobs}
 
 
 def resolve_source(stem, results):
@@ -448,4 +466,6 @@ async def run(plan: Batch):
     summary["elapsed"] = round(time.monotonic() - t, 3)
     if results:
         summary["completed_jobs"] = list(results)
+        if selected := {key: rows for key, rows in results.items() if plan.jobs[key].report}:
+            summary["reports"] = selected
     return summary, wav

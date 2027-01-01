@@ -126,6 +126,8 @@ def table(zh=False):
         "inconclusive": "差异未确认" if zh else "Inconclusive",
         "silent": "静音" if zh else "Silent",
         "timeout": "超时" if zh else "Timed out",
+        "exited": "进程退出" if zh else "Worker exited",
+        "unavailable": "加载失败" if zh else "Load failed",
     }
     lines = [
         "| 插件及版本 | 格式 | 测试结果 | 实测内容 | 复现 |"

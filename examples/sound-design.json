@@ -1,0 +1,9 @@
+{
+  "jobs": {
+    "dx7": {"module": "arturia-dx7-v", "calls": [{"filter": "attack", "names_only": true, "tool": "@params"}]},
+    "acid": {"module": "arturia-acid-v", "calls": [{"filter": "drive", "names_only": true, "tool": "@params"}]},
+    "mini": {"module": "arturia-mini-v4", "calls": [{"filter": "cutoff", "names_only": true, "tool": "@params"}]},
+    "vital": {"module": "pazo-vital", "calls": [{"filter": "cutoff", "names_only": true, "tool": "@params"}]},
+    "surge": {"module": "surge", "calls": [{"filter": "cutoff", "names_only": true, "tool": "@catalog", "args": {"search": "cutoff"}}]}
+  }
+}

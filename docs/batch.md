@@ -83,6 +83,14 @@ to process the chosen mix. A run keeps immutable WAV prints and an explicit gain
 `run.json`; recall generates a separate reel. Blind mode withholds the mapping in the
 response. Leave the manifest closed until you vote.
 
+## Pass files between jobs
+
+[Run a four-provider example](connections.md#move-midi-to-a-synth-and-two-analysers-in-one-request).
+Within `args`, use `$file:1` for the first call in the current job, or
+`$from:notes:1` for the first call in a job named `notes`. Select a specific
+file with a final index if there are several. The receiver gets a copy of staged media.
+Use `report:true` on a job for compact analysis alongside the final mix.
+
 ## Several MCPs, one decision
 
 ```json

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "neutron-4-compressor-modern",
+  "plugin": "Neutron 4 Compressor.vst3",
+  "source": "drums",
+  "listen_for": "With Modern compression, does the kick keep its initial attack as the gain reduction starts later?",
+  "controls": {
+    "c1_processing_mode": "Select the compressor model that uses band attack and release",
+    "c1_vintage_mode": "Off for Modern",
+    "c1_b1_threshold": "Threshold in dB",
+    "c1_b1_ratio": "Band 1 compression ratio",
+    "c1_auto_gain": "Automatic makeup gain",
+    "c1_b1_attack_ms": "Attack in milliseconds"
+  },
+  "recipe": {
+    "c1_processing_mode": [
+      "ModernOrVintage"
+    ],
+    "c1_vintage_mode": [
+      false
+    ],
+    "c1_b1_threshold": [
+      -24.0
+    ],
+    "c1_b1_ratio": [
+      4.0
+    ],
+    "c1_auto_gain": [
+      false
+    ],
+    "c1_b1_attack_ms": [
+      1.0,
+      15.0,
+      55.0
+    ]
+  },
+  "tested": "macOS arm64, iZotope Neutron 4 Compressor 4.5.0, two uncached passes on the bundled input"
+}

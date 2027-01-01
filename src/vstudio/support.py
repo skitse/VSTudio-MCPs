@@ -21,6 +21,7 @@ def profiles():
             provider=row["provider"],
             url=row["url"],
             aliases=row["bindings"],
+            **({"fixed": row["fixed"]} if "fixed" in row else {}),
             **checked.get(key, {"level": "mapped" if row["bindings"] else "discovery"}),
         )
         for key, row in catalog.items()

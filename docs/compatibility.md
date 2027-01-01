@@ -7,25 +7,54 @@ A suite name never implies coverage of every module in the suite. Run the comman
 `uv run` from the checkout. The named plugin must already be installed.
 
 Testing environment: macOS on Apple Silicon, Python 3.12, Pedalboard 0.9.26,
-44.1 kHz stereo. Checks dated 2026-12-31 UTC. A different plugin version, license state,
+44.1 kHz stereo. Checks from 2026-12-31 and 2027-01-01 UTC. A different plugin version, license state,
 sandbox or plugin format can change the result.
 
 <!-- checks:start -->
 | Plugin and version | Format | Result | Tested control or limitation | Reproduce |
 |---|---|---|---|---|
+| [Native Instruments Guitar Rig 6](../src/vstudio/cards/guitar-rig-6.json) 6.2.4+3 | VST3 | Distinct audio | Rack input gate at −52 / −34 / −21 dB. No amp presets loaded. | `vstudio play guitar-rig-6` |
 | [Xfer Records OTT](../src/vstudio/cards/ott-au.json) 1.3.7 | AU | Distinct audio | Depth 15 / 60%. AU enumeration failed in a restricted context; retested in the normal host. | `vstudio play ott-au` |
 | [Xfer Records OTT](../src/vstudio/cards/ott.json) 1.3.1 | VST3 | Distinct audio | Depth 12 / 40 / 85%. Small changes between identical renders. | `vstudio play ott` |
 | [Xfer Records Serum 2](../src/vstudio/cards/serum-2.json) 2.0.16 | VST3 | Distinct audio | Oscillator A unison 1 / 4 / 7. Select the Serum 2 instrument member. Allow time on cold load. | `vstudio play serum-2` |
+| [YMCK Magical 8bit Plug 2](../src/vstudio/cards/magical-8bit-au.json) 1.1.0 | AU | Distinct audio | MIDI pulse width at 12.5 / 25 / 50%. | `vstudio play magical-8bit-au` |
 | [YMCK Magical 8bit Plug 2](../src/vstudio/cards/magical-8bit.json) 1.1.0 | VST3 | Distinct audio | MIDI attack 0 / 18 / 65 ms. | `vstudio play magical-8bit` |
+| [iZotope Neutron 4](../src/vstudio/cards/neutron-4-strip.json) 4.5.0 | VST3 | Distinct audio | Full channel strip, EQ band 2 at −7 / +1.5 / +6 dB. | `vstudio play neutron-4-strip` |
+| [iZotope Neutron 4 Compressor](../src/vstudio/cards/neutron-4-compressor-modern.json) 4.5.0 | VST3 | Distinct audio | Modern mode, attack 1 / 15 / 55 ms. Threshold −24 dB. Auto gain off. | `vstudio play neutron-4-compressor-modern` |
 | [iZotope Neutron 4 Equalizer](../src/vstudio/cards/neutron-4-equalizer.json) 4.5.0 | VST3 | Distinct audio | Band 2 near 500 Hz, gain −8 / −3 / +4 dB. | `vstudio play neutron-4-equalizer` |
 | [iZotope Neutron 4 Exciter](../src/vstudio/cards/neutron-4-exciter.json) 4.5.0 | VST3 | Distinct audio | Band 1 drive 2 / 6 / 11 on a kick and bass loop. | `vstudio play neutron-4-exciter` |
 | [iZotope Neutron 4 Gate](../src/vstudio/cards/neutron-4-gate.json) 4.5.0 | VST3 | Distinct audio | Gate open threshold −38 / −24 / −16 dB on drums. | `vstudio play neutron-4-gate` |
+| [iZotope Neutron 4 Sculptor](../src/vstudio/cards/neutron-4-sculptor.json) 4.5.0 | VST3 | Distinct audio | Synth Lead target, amount 12 / 46 / 84. | `vstudio play neutron-4-sculptor` |
 | [iZotope Neutron 4 Transient Shaper](../src/vstudio/cards/neutron-4-transient-shaper.json) 4.5.0 | VST3 | Distinct audio | Attack −9 / −4 / +4 with −6 dB fixed output trim. | `vstudio play neutron-4-transient-shaper` |
+| [iZotope RX 10 De-click](../src/vstudio/cards/rx-10-de-click.json) 10.3.0 | VST3 | Distinct audio | Sensitivity 1 / 5 / 9 on synthetic clicks. | `vstudio play rx-10-de-click` |
+| [iZotope RX 10 De-clip](../src/vstudio/cards/rx-10-de-clip.json) 10.3.0 | VST3 | Distinct audio | Threshold −10 / −15 / −21 dB on synthetic clipping. | `vstudio play rx-10-de-clip` |
+| [iZotope RX 10 De-crackle](../src/vstudio/cards/rx-10-de-crackle.json) 10.3.0 | VST3 | Distinct audio | Strength 1.5 / 5 / 9 on a short crackle burst. | `vstudio play rx-10-de-crackle` |
+| [iZotope RX 10 De-ess](../src/vstudio/cards/rx-10-de-ess.json) 10.3.0 | VST3 | Distinct audio | 3.8 kHz cutoff, threshold −8 / −21 / −40 dB on synthetic hiss. | `vstudio play rx-10-de-ess` |
+| [iZotope RX 10 De-plosive](../src/vstudio/cards/rx-10-de-plosive.json) 10.3.0 | VST3 | Distinct audio | Strength 1 / 5 / 9 at sensitivity 8 on synthetic pulses. | `vstudio play rx-10-de-plosive` |
+| [iZotope RX 10 Spectral De-noise](../src/vstudio/cards/rx-10-spectral-de-noise.json) 10.3.0 | VST3 | Distinct audio | Adaptive learning, linked reduction 3 / 11 / 19 dB. | `vstudio play rx-10-spectral-de-noise` |
+| [iZotope RX 10 Voice De-noise](../src/vstudio/cards/rx-10-voice-de-noise.json) 10.3.0 | VST3 | Distinct audio | Adaptive mode, reduction 3 / 10 / 18 dB on a noisy tone. | `vstudio play rx-10-voice-de-noise` |
+| [iZotope VocalSynth 2](../src/vstudio/cards/vocalsynth-2.json) 2.6.1 | VST3 | Distinct audio | Vocoder on, mix 12 / 45 / 85% on a pitched synth line. | `vstudio play vocalsynth-2` |
+| Native Instruments Guitar Rig 6 6.2.4+3 | AU | Worker exited | FX member exited the worker during the rack gate check. | — |
+| Nicky Romero Kickstart 1.0.9 | AU | Load failed | AU could not be loaded on this host. | — |
+| Nicky Romero Kickstart 2 2.0 | AU | Worker exited | Worker exited during parameter inspection. | — |
 | Nicky Romero Kickstart 2 2.0 | VST3 | Silent | Mix control exposed. The latest three processed versions were silent. | — |
+| Xfer Records Serum 1 1.334 | AU | Inconclusive | Oscillator A octave −1 / 0 / +1 with random phase set to zero. Repeat variation exceeded setting differences. | — |
+| Xfer Records Serum 2 2.0.16 | AU | Inconclusive | Instrument member. High repeat variation with unison and octave sweeps. | — |
+| Xfer Records Serum 2 FX 2.0.16 | AU | Inconclusive | Default rack, first FX parameter slot unconfirmed. No custom patch loaded. | — |
+| Xfer Records Serum 2 FX 2.0.16 | VST3 | Inconclusive | Default rack, first FX parameter slot unconfirmed. No custom patch loaded. | — |
+| Xfer Records SerumFX 1.334 | AU | Inconclusive | FX filter cutoff 240 / 950 / 4200 Hz did not give repeatably distinct outputs. | — |
 | iZotope Nectar 4 Delay 4.0.1 | VST3 | Timed out | No response to the 24 s probe. | — |
 | iZotope Nectar 4 Reverb 4.0.1 | VST3 | Timed out | No response to the 24 s probe. | — |
-| iZotope Neutron 4 Compressor 4.5.0 | VST3 | Inconclusive | Attack readback changed. Three attack settings produced matching output. | — |
+| iZotope Nectar 4 Saturation 4.0.1 | VST3 | Timed out | 18 s parameter probe timed out. | — |
+| iZotope Neutron 4 Compressor 4.5.0 | VST3 | Inconclusive | Three attack values with default Punch processing produced matching audio. See the separate Modern check. | — |
 | iZotope Ozone 11 Equalizer 11.0.0 | VST3 | Timed out | Timed out during the load and parameter probe. | — |
+| iZotope Ozone 11 Maximizer 11.0.0 | VST3 | Timed out | 18 s parameter probe timed out. | — |
+| iZotope RX 10 Breath Control 10.3.0 | VST3 | Inconclusive | Sensitivity 20 / 60 / 97 fell below the difference criterion on a noise burst. | — |
+| iZotope RX 10 De-hum 10.3.0 | VST3 | Inconclusive | 50 Hz vs 60 Hz modes at Q 48 produced matching audio. | — |
+| iZotope RX 10 De-reverb 10.3.0 | VST3 | Inconclusive | Reduction 2 / 9 / 17 dB fell below the difference criterion on the synthetic probe. | — |
+| iZotope RX 10 Guitar De-noise 10.3.0 | VST3 | Inconclusive | Pick reduction 1 / 5 / 9 showed no difference on synthetic impulses. | — |
+| iZotope RX 10 Mouth De-click 10.3.0 | VST3 | Inconclusive | Sensitivity 1 / 5 / 9 fell below the difference criterion on synthetic clicks. | — |
+| reFX NEXUS 4 4.5.13 | VST3 | Inconclusive | Main filter on. Cutoff 30 / 66 / 108 produced matching audio. | — |
 <!-- checks:end -->
 
 ## How to read the results
@@ -34,10 +63,14 @@ sandbox or plugin format can change the result.
   in two fresh passes. After LUFS matching, the closest two settings differed more than
   the largest difference between repeats. A dry version is included for effects.
   This is a waveform test, not a rating of sound quality or proof of a perceptual difference.
-- **Inconclusive**, **silent** and **timed out** are probe results, not global verdicts.
-  Kickstart 2 returned audio on an earlier probe. The [later recipe](../examples/unverified/kickstart-2.json)
-  was silent. For Neutron 4 Compressor the controls were readable and writable, but the attack
-  sweep did not separate the output. Ozone and Nectar stopped at the parameter probe.
+- Read each row as a specific check. Kickstart 2 returned audio on an earlier probe, then
+  the [later recipe](../examples/unverified/kickstart-2.json) went silent. The first Neutron 4
+  Compressor check left the default Punch mode active. Explicit Modern processing gave
+  reproducibly different attacks using the same threshold and ratio. Some AU workers
+  exited or could not load. Ozone and Nectar stopped at the parameter probe.
+- The `repair` input is a deterministic two-second stress signal with hum, isolated clicks,
+  crackle, clipping and hiss. These RX checks cover the tested processing controls only.
+  Listen with your own material to assess restoration quality. No recorded voice was used.
 - A new community card without a reviewed measurement appears as **Unverified**.
   An installed plugin can still work with a custom `play` chain even without a card.
   VST2 is outside the native host's scope. The [external provider catalog](catalog.md)

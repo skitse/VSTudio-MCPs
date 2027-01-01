@@ -106,7 +106,7 @@ async def play(
     """Play one timed stereo WAV. Start with profile="echo" or use takes=[{},
     {"chain":[{"plugin":"OTT.vst3","sweep":{"depth":[20,60]}},{"plugin":"@room",
     "params":{"wet_level":0.2}}]}]. Each take can override source. {} keeps the dry sound.
-    Sources: demo, drums, lead, bed, allowed audio path, run:letter or midi (instrument first,
+    Sources: demo, drums, lead, bed, repair, allowed audio path, run:letter or midi (instrument first,
     optional member and notes [[pitch,startBeat,durationBeats,velocity]]). Time in seconds.
     Up to 36 combinations. Shortlist keeps the first control, favors reference similarity
     and diversity. Bed mixes the same backing. repeat hides an exact duplicate. audit
@@ -153,7 +153,7 @@ async def module(
 ) -> list:
     """Use name="daw" for the configured DAW or select a provider. Use @song etc. aliases or native tool names. describe a tool (optional #/properties pointer) or run calls=[{"tool":"...","args":{}}]
     in order in one session. $out and $wav expand to a new folder and WAV path per call.
-    Optionally compare={"seconds":1.5,"repeat":true} to hear all WAV outputs immediately
+    Use $file:1 for one staged file from call 1. Optionally compare={"seconds":1.5,"repeat":true} to hear all WAV outputs immediately
     using play options (except takes/profile/source). Only call authorized operations."""
     if compare is not None and (not calls or {"source", "profile", "takes"} & compare.keys()):
         raise ValueError("compare needs calls and uses their sources")
@@ -247,6 +247,7 @@ async def batch(plan: dict) -> list:
     {"tracks":{"D":{"source":"drums"},"L":{"source":"lead"}},"mixes":{"original":{},
     "wet":{"L":{"chain":[{"plugin":"@room","params":{"wet_level":0.3}}]}}},
     "points":[{"start":0,"end":1,"cue":"kick vs lead","tracks":["D","L"]}]}.
+    Job args can use $from:job:1 for a file from its first call. Set report=true on a job to keep its analysis.
     Tracks can use $job:1 for WAV outputs or start from revision stems. Use seconds and offset,
     or revision with first and bars for a song range.
     Recall without rerender: {"recall":"RUN","slots":["A"],"listen":"solo"}.

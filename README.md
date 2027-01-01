@@ -6,6 +6,22 @@ tools through community modules, and compare coordinated changes across tracks.
 
 [中文](README.zh-CN.md) · [Plugin and DAW support](docs/support.md) · [Batch workflow](docs/batch.md) · [Benchmarks](docs/harness.md) · [Contribute a module](CONTRIBUTING.md)
 
+## Which modules can I use?
+
+| I want to work with… | Module IDs or recipes | Evidence |
+|---|---|---|
+| **Serum 2**, **OTT**, **Magical 8bit Plug 2** | `serum-2`, `ott`, `ott-au`, `magical-8bit`, `magical-8bit-au` | [Native audio checks](docs/compatibility.md). The Serum helper also searched factory presets |
+| **Guitar Rig 6**, **VocalSynth 2**, **Neutron 4** | `guitar-rig-6`, `vocalsynth-2`, `neutron-4-strip`, `neutron-4-compressor-modern`, `neutron-4-sculptor` | Distinct VST3 renders from installed builds |
+| **RX 10** | De-click, De-clip, De-crackle, De-ess, De-plosive, Voice De-noise, Spectral De-noise | Seven [processing recipes](docs/compatibility.md) on a synthetic signal |
+| **Arturia** Mini V4, DX7 V, Acid V, Jun-6 V and 16 more, **Vital**, **Surge XT** | `arturia-mini-v4`, `arturia-dx7-v`, `pazo-vital`, `pazo-surge` | [Read 951 control definitions](docs/connections.md) over one Pazo backend. Requires a separate test for instrument audio |
+| **FL Studio**, **MIDI Composer**, **libsonare**, **Audio Analyser** | `fl-mac` → `midi-composer` → `sonare` + `rx-stats` | [Four real MCPs in one call](examples/module-chain.json). Used the standalone MIDI writer with FL Studio disconnected |
+| **REAPER**, **Guitar Pro**, **MuseScore**, **MusicXML** | `reaper-files`, `guitar-pro`, `gp8`, `musescore`, `musicxml`, `xml-transpose` | Parsed a test RPP and MusicXML, inspected Guitar Pro data. Check individual host profiles |
+| **Ableton Live**, **Logic Pro**, **Bitwig**, **Max/MSP**, **Cubase**, **Nuendo** | `ableton-plus`, `logic-pro-files`, `bitwig-grid`, `maxmsp`, `cubase-complete`, `nuendo` | [Separate checks for each bridge](docs/support.md). Live DAW operation depends on the host |
+| **FabFilter**, **Omnisphere 2**, **Playbox**, **Newtone**, **Toxic Biohazard** in FL Studio | `fl-fabfilter`, `fl-omnisphere`, `fl-playbox`, `fl-newtone`, `fl-toxic` | [BetterFL extension mappings](docs/modules.md). No FL Studio instance tested |
+| **Kontakt**, **Maschine+**, **SEQTRAK**, **Roland SE-02**, **BOSS SY-300** | `kontakt-dev`, `maschine-plus`, `seqtrak`, `se02`, `sy300` | Upstream mappings. Kontakt covers script diagnostics. Hardware access untested |
+
+[All 267 profiles](docs/support.md) · [One-call workflows](docs/connections.md) · [877 tool mappings](docs/catalog.md) · [Upstream references](docs/research/tool-sources.tsv)
+
 ## What we’re building for
 
 Imagine asking a model to compare three versions of a drop. Did the bass mask the kick?
@@ -37,39 +53,32 @@ cd VSTudio-MCPs
 uv sync --locked
 uv run vstudio support serum
 uv run vstudio catalog daw
+uv run vstudio config arturia-dx7-v pazo-vital surge
 ```
+
+After [configuring trusted providers](docs/modules.md), use `uv run vstudio probe --matrix arturia-dx7-v pazo-vital surge`
+to see which operations are listed, permitted or missing.
 
 Try `uv run vstudio batch examples/batch-mix.json` for a local signal-routing check
 with built-in effects. To work on your music, [import a project or MIDI](docs/arrange.md),
 [use your own stems](docs/batch.md) or connect [Ableton Live](docs/ableton.md),
 [FL Studio](docs/fl-studio.md), [Cubase](docs/cubase.md) or [another DAW](docs/daws.md).
 
-## Which integrations are available?
+## How much of the catalog has been tested?
 
-| What you need | Start here |
-|---|---|
-| A DAW, plugin host, synth or specialist helper | [173 optional profiles](docs/support.md) across 167 backend IDs. 152 have named mappings and 21 provide discovery templates |
-| A command or source reference | [479 tool mappings](docs/catalog.md) and [their upstream references](docs/research/tool-sources.tsv) |
-| Actual provider checks | [Seven external MCP processes probed](docs/modules.md), including two Ableton versions and one private helper. Tool listing, data reads and WAV renders are reported separately |
-| Musical building blocks | [36 optional genre skills](docs/styles.md). Borrow a role for one section while keeping your own instrument settings |
-| Projects to build on | [614 research candidates](docs/research/README.md) and [83 open Ableton PRs reviewed by topic](docs/ableton-prs.md) |
+- **21 native recipes** passed two uncached renders per setting on one Apple Silicon Mac.
+  [19 VST3 and two AU results](docs/compatibility.md) sit alongside 21 checks that need more
+  work. For example, the Neutron 4 Compressor attack sweep worked in Modern mode only.
+- **27 external server configurations** were probed across two rounds, including two
+  Ableton versions and a private helper. [This round’s 20-provider record](docs/research/provider-probes.json)
+  distinguishes listing tools, reading data and delivering audio.
+- **267 profiles** use 239 backend IDs. 246 profiles map named operations and 21 only
+  describe how to start or discover a provider. You choose what to install and allow.
 
-Open [docs/index.html](docs/index.html) in a local checkout to search the directory offline.
-A community profile supplies a starting configuration. You choose which programs to install
-and which operations to allow.
-
-## Which VST plugins have been tested?
-
-| Tested on Apple Silicon | Controls checked |
-|---|---|
-| Xfer Serum 2, YMCK Magical 8bit Plug 2 | Unison and attack |
-| Xfer OTT (VST3 and AU) | Compression depth |
-| iZotope Neutron 4 Equalizer, Exciter, Gate and Transient Shaper | EQ, drive, gate threshold and attack |
-
-Seven VST3 builds and one AU build produced measurably different audio at the tested
-settings. [Exact versions and five unresolved checks](docs/compatibility.md) include
-Kickstart 2, Neutron 4 Compressor, Ozone 11 and Nectar 4. A compatible installed plugin
-can work through [Pedalboard](https://github.com/spotify/pedalboard) without a dedicated card.
+Open [docs/index.html](docs/index.html) from a local checkout to search offline. Explore
+[36 genre skills](docs/styles.md), [614 research candidates](docs/research/README.md) and
+[83 Ableton proposals](docs/ableton-prs.md). The generic [Pedalboard](https://github.com/spotify/pedalboard)
+host also accepts compatible installed plugins without a dedicated card.
 
 ## What does the 128-track benchmark measure?
 

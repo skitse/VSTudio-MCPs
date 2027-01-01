@@ -1,0 +1,28 @@
+{
+  "jobs": {
+    "vowel": {
+      "module": "vse",
+      "calls": [
+        {
+          "tool": "@render",
+          "args": {
+            "preset_id": "default-voice",
+            "deterministic": "exact",
+            "score": {
+              "bpm": 120,
+              "notes": [
+                {"id": "note1", "startSec": 0.1, "durationSec": 0.9, "midi": 60, "velocity": 0.8}
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "seconds": 1.2,
+  "tracks": {"Voice": {"source": "$vowel", "db": -9}},
+  "mixes": {
+    "Direct": {},
+    "Room": {"Voice": {"chain": [{"plugin": "@room", "params": {"wet_level": 0.22, "dry_level": 0.7}}]}}
+  }
+}

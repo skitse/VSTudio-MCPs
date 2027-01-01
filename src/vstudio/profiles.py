@@ -19,7 +19,7 @@ class Card(Model):
     id: str = Field(pattern=SLUG)
     plugin: str = Field(pattern=r"^([^/\\]+\.(vst3|component)|@(delay|room|drive|filter))$")
     member: str | None = None
-    source: Literal["demo", "drums", "lead", "bed", "midi"]
+    source: Literal["demo", "drums", "lead", "bed", "midi", "repair"]
     listen_for: str = Field(min_length=10, max_length=280)
     controls: dict[str, str] = Field(min_length=1, max_length=24)
     recipe: dict[str, list[float | bool | str]] = Field(min_length=1, max_length=6)

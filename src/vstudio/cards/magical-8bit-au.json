@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "id": "magical-8bit-au",
+  "plugin": "Magical8bitPlug2.component",
+  "source": "midi",
+  "listen_for": "How does the harmonic edge change as the pulse wave approaches a square wave?",
+  "controls": {
+    "duty": "Pulse duty cycle in percent"
+  },
+  "recipe": {
+    "duty": [
+      12.5,
+      25.0,
+      50.0
+    ]
+  },
+  "tested": "macOS arm64, YMCK Magical 8bit Plug 2 1.1.0, two uncached passes on the bundled input"
+}

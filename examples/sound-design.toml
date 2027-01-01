@@ -1,0 +1,10 @@
+# Read-only operations selected for the bundled multi-synth inspection plan.
+# One Pazo process serves all the Arturia, Vital and Surge mappings.
+[modules.pazo]
+command = "/path/to/pazo-mcp"
+allow = ["list_arturia_parameters","list_vital_parameters","list_surge_parameters","list_catalog"]
+
+# Only the offline Surge XT control catalog is enabled here.
+[modules.surge]
+command = "/path/to/surge-xt-mcp"
+allow = ["list_parameters"]

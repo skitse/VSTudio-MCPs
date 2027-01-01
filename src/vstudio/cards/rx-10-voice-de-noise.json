@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "rx-10-voice-de-noise",
+  "plugin": "RX 10 Voice De-noise.vst3",
+  "source": "repair",
+  "listen_for": "Compare the gaps between pitched pulses for noise and gating. This is a synthetic test signal.",
+  "controls": {
+    "reduction": "Reduction in dB",
+    "adaptive_mode": "Re-estimate background noise over time"
+  },
+  "recipe": {
+    "reduction": [
+      3.0,
+      10.0,
+      18.0
+    ],
+    "adaptive_mode": [
+      true
+    ]
+  },
+  "tested": "macOS arm64, iZotope RX 10 Voice De-noise 10.3.0, two uncached passes on the bundled input",
+  "helpers": [
+    "rx-stats"
+  ]
+}

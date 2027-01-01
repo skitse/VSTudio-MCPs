@@ -118,3 +118,58 @@ def test_playable_study_index_and_guide_snippets():
             assert all(layer["style"] == row["id"] for layer in layers)
             data, _ = styles.compose({}, layers, {"Hook": 4})
             Song.model_validate(data)
+
+
+def test_measured_provider_evidence_and_parameter_routing():
+    evidence = json.loads((DOCS / "research" / "provider-probes.json").read_text())
+    profiles = {p["id"]: p for p in support.profiles()}
+    for item in evidence["providers"]:
+        key = item["provider"]
+        assert re.fullmatch("[a-f0-9]{40}", item["revision"])
+        assert profiles[key]["url"] == "https://github.com/" + item["repository"]
+        expected = {
+            name
+            for p in profiles.values()
+            if p["provider"] == key
+            for name in p["aliases"].values()
+        }
+        assert set(item["mapped_present"]) <= expected
+        assert len(set(item["mapped_present"])) <= item["tools_reported"]
+        if profiles[key]["level"] == "audio":
+            assert any(c["wav_count"] and not c["returned_error"] for c in item["calls"])
+        if profiles[key]["level"] == "read":
+            assert any(not c["returned_error"] for c in item["calls"])
+    for result in evidence["pazo_controls"]:
+        p = profiles[result["profile"]]
+        assert result["parameter_count"] > 0 and p["provider"] == "pazo"
+        if p["id"].startswith("arturia-"):
+            assert p["fixed"]["params"]["instrument"] == result["instrument"]
+
+
+def test_repair_probe_repeats_and_contains_deliberate_faults():
+    import numpy as np
+
+    from vstudio import audio
+    from vstudio.config import RATE
+
+    signal = audio.source("repair", RATE * 4, 120)
+    assert (
+        signal.dtype == np.float32 and signal.shape == (2, RATE * 4) and np.isfinite(signal).all()
+    )
+    np.testing.assert_array_equal(signal[:, : RATE * 2], signal[:, RATE * 2 :])
+    assert np.count_nonzero(abs(signal[0, RATE : RATE * 3 // 2]) == np.float32(0.36)) > 1000
+    assert np.max(np.abs(signal)) < 1.0
+
+
+def test_multiple_profiles_share_one_permissionless_template():
+    import tomllib
+
+    text = registry.template(
+        "arturia-mini-v4", "arturia-dx7-v", "pazo-surge", "fl-serum", "fl-fabfilter"
+    )
+    tables = tomllib.loads(text)["modules"]
+    assert set(tables) == {"pazo", "betterfl"}
+    assert all(not v["allow"] for v in tables.values())
+    assert text.count("list_arturia_parameters") == 1
+    for op in ["list_surge_parameters", "fl_serum_params", "fl_fabfilter_params"]:
+        assert op in text

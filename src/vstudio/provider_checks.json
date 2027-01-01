@@ -38,5 +38,215 @@
     "level": "fixture",
     "en": "Parts and muted-note conversion tested on fixtures. No live connection",
     "zh": "用样例验证片段及静音音符转换，未连接运行中的 Cubase"
+  },
+  "logic-pro-files": {
+    "level": "listed",
+    "en": "Logic Pro inspection mode listed the schemas. Host operations were disabled.",
+    "zh": "检查模式下列出 Logic Pro 工具，禁用宿主操作。"
+  },
+  "bitwig-grid": {
+    "level": "listed",
+    "en": "Read-only Bitwig Agent returned help topics. No Bitwig connection.",
+    "zh": "只读版 Bitwig Agent 返回帮助主题，未连 Bitwig 工程。"
+  },
+  "fl-mac": {
+    "level": "read",
+    "en": "Created and parsed a MIDI file with the standalone writer. The FL bridge was in mock mode.",
+    "zh": "独立写入器生成 MIDI，已回读音符。FL 宿主桥使用模拟模式。"
+  },
+  "maxmsp": {
+    "level": "listed",
+    "en": "Max tools listed. OSC initialization blocked by offline isolation. No patch edited.",
+    "zh": "已列 Max 工具，离线环境禁用了 OSC 初始化，未修改补丁。"
+  },
+  "rpr-daemon": {
+    "level": "listed",
+    "en": "REAPER Daemon listed its JSON-RPC tools. No live Lua session.",
+    "zh": "读到 REAPER Daemon 工具表，未连接运行中的 Lua 桥。"
+  },
+  "reaper-files": {
+    "level": "read",
+    "en": "Parsed a generated 128 BPM RPP with the expected track name. No running REAPER required.",
+    "zh": "读回测试 RPP 里的轨道名及 128 BPM，无需启动 REAPER。"
+  },
+  "sonare": {
+    "level": "read",
+    "en": "Measured loudness on a 440 Hz signal and on a WAV from MIDI Composer.",
+    "zh": "测量 440 Hz 测试音和 MIDI Composer 输出的响度。"
+  },
+  "lmms-arrange": {
+    "level": "read",
+    "en": "Read the drum kit and composer profile catalogs. No LMMS host render.",
+    "zh": "读到鼓组和编曲配置目录，未启动 LMMS 渲染。"
+  },
+  "midi-composer": {
+    "level": "audio",
+    "en": "Resolved an F minor chord, wrote MIDI and rendered WAV. Also rendered another provider’s MIDI.",
+    "zh": "返回 F 小三和弦，写 MIDI 并渲染 WAV，也渲染了其他模块生成的 MIDI。"
+  },
+  "strudel": {
+    "level": "read",
+    "en": "Returned the F minor scale. This build also prints a startup banner on stdio.",
+    "zh": "返回 F 小调音阶。该版本会向标准输出打印启动提示。"
+  },
+  "vse": {
+    "level": "audio",
+    "en": "Rendered a synthetic note with the default preset. Decoded the 48 kHz mono WAV from JSON.",
+    "zh": "用默认预设合成单音，从 JSON 解出 48 kHz 单声道 WAV。"
+  },
+  "audio-dsp": {
+    "level": "read",
+    "en": "Reported the sample rate and duration of a generated WAV.",
+    "zh": "读取自制 WAV 的采样率和时长。"
+  },
+  "rx-stats": {
+    "level": "read",
+    "en": "Read waveform statistics and stereo data from a test WAV. Mono width requests correctly failed.",
+    "zh": "读取测试 WAV 波形统计和立体声信息。单声道宽度请求按预期被拒绝。"
+  },
+  "fluidsynth": {
+    "level": "read",
+    "en": "General MIDI search returned eight piano programs. Native SoundFont rendering untested.",
+    "zh": "通用 MIDI 查询返回八个钢琴音色编号。未测 SoundFont 实际渲染。"
+  },
+  "musicxml": {
+    "level": "read",
+    "en": "Queried keyboard instruments and pitch ranges. No notation app required.",
+    "zh": "查到键盘乐器及音域，无需打开制谱软件。"
+  },
+  "xml-transpose": {
+    "level": "read",
+    "en": "Read a locally generated MusicXML score, its title and part count.",
+    "zh": "从本地生成的 MusicXML 文件读回标题和声部数量。"
+  },
+  "guitar-pro": {
+    "level": "read",
+    "en": "Created an in-memory Guitar Pro song, then read the title and track list.",
+    "zh": "在内存中新建 Guitar Pro 工程并读回标题和音轨。"
+  },
+  "pazo": {
+    "level": "read",
+    "en": "Read the Arturia catalog selectors and parameter definitions for 20 Arturia models, Vital and Surge XT. No vendor audio test.",
+    "zh": "读回 Arturia 两类目录，并核对 20 款 Arturia、Vital、Surge XT 的参数定义。未测试这些插件发声。"
+  },
+  "uhe": {
+    "level": "listed",
+    "en": "The u-he server responded to discovery. No synth library detected in the isolated environment.",
+    "zh": "u-he 服务完成工具发现，隔离环境里未检出音色库。"
+  },
+  "surge": {
+    "level": "read",
+    "en": "The offline cutoff query returned six entries. Live OSC effects access was blocked in isolation.",
+    "zh": "离线 cutoff 查询返回六个参数。隔离环境禁用实时 OSC 效果查询。"
+  },
+  "pazo-vital": {
+    "level": "read",
+    "en": "Pazo returned 96 control definitions for Vital. No plugin loaded.",
+    "zh": "Pazo 返回 Vital 的 96 个参数定义。未加载该乐器。"
+  },
+  "pazo-surge": {
+    "level": "read",
+    "en": "Pazo returned 86 control definitions for Surge XT. No plugin loaded.",
+    "zh": "Pazo 返回 Surge XT 的 86 个参数定义。未加载该乐器。"
+  },
+  "arturia-mini-v4": {
+    "level": "read",
+    "en": "Pazo returned 29 control definitions for Mini V4. No plugin loaded.",
+    "zh": "Pazo 返回 Mini V4 的 29 个参数定义。未加载该乐器。"
+  },
+  "arturia-jun-6-v": {
+    "level": "read",
+    "en": "Pazo returned 27 control definitions for Jun-6 V. No plugin loaded.",
+    "zh": "Pazo 返回 Jun-6 V 的 27 个参数定义。未加载该乐器。"
+  },
+  "arturia-prophet-5-v": {
+    "level": "read",
+    "en": "Pazo returned 33 control definitions for Prophet-5 V. No plugin loaded.",
+    "zh": "Pazo 返回 Prophet-5 V 的 33 个参数定义。未加载该乐器。"
+  },
+  "arturia-jup-8-v4": {
+    "level": "read",
+    "en": "Pazo returned 32 control definitions for Jup-8 V4. No plugin loaded.",
+    "zh": "Pazo 返回 Jup-8 V4 的 32 个参数定义。未加载该乐器。"
+  },
+  "arturia-op-xa-v": {
+    "level": "read",
+    "en": "Pazo returned 28 control definitions for OP-Xa V. No plugin loaded.",
+    "zh": "Pazo 返回 OP-Xa V 的 28 个参数定义。未加载该乐器。"
+  },
+  "arturia-cs-80-v4": {
+    "level": "read",
+    "en": "Pazo returned 45 control definitions for CS-80 V4. No plugin loaded.",
+    "zh": "Pazo 返回 CS-80 V4 的 45 个参数定义。未加载该乐器。"
+  },
+  "arturia-korg-ms-20-v": {
+    "level": "read",
+    "en": "Pazo returned 28 control definitions for KORG MS-20 V. No plugin loaded.",
+    "zh": "Pazo 返回 KORG MS-20 V 的 28 个参数定义。未加载该乐器。"
+  },
+  "arturia-acid-v": {
+    "level": "read",
+    "en": "Pazo returned 23 control definitions for Acid V. No plugin loaded.",
+    "zh": "Pazo 返回 Acid V 的 23 个参数定义。未加载该乐器。"
+  },
+  "arturia-sem-v3": {
+    "level": "read",
+    "en": "Pazo returned 35 control definitions for SEM V3. No plugin loaded.",
+    "zh": "Pazo 返回 SEM V3 的 35 个参数定义。未加载该乐器。"
+  },
+  "arturia-minifreak-v": {
+    "level": "read",
+    "en": "Pazo returned 26 control definitions for MiniFreak V. No plugin loaded.",
+    "zh": "Pazo 返回 MiniFreak V 的 26 个参数定义。未加载该乐器。"
+  },
+  "arturia-solina-v2": {
+    "level": "read",
+    "en": "Pazo returned 40 control definitions for Solina V2. No plugin loaded.",
+    "zh": "Pazo 返回 Solina V2 的 40 个参数定义。未加载该乐器。"
+  },
+  "arturia-minibrute-v": {
+    "level": "read",
+    "en": "Pazo returned 43 control definitions for MiniBrute V. No plugin loaded.",
+    "zh": "Pazo 返回 MiniBrute V 的 43 个参数定义。未加载该乐器。"
+  },
+  "arturia-memory-v": {
+    "level": "read",
+    "en": "Pazo returned 52 control definitions for Memory V. No plugin loaded.",
+    "zh": "Pazo 返回 Memory V 的 52 个参数定义。未加载该乐器。"
+  },
+  "arturia-synthx-v": {
+    "level": "read",
+    "en": "Pazo returned 41 control definitions for Synthx V. No plugin loaded.",
+    "zh": "Pazo 返回 Synthx V 的 41 个参数定义。未加载该乐器。"
+  },
+  "arturia-jup-8000-v": {
+    "level": "read",
+    "en": "Pazo returned 65 control definitions for Jup-8000 V. No plugin loaded.",
+    "zh": "Pazo 返回 Jup-8000 V 的 65 个参数定义。未加载该乐器。"
+  },
+  "arturia-sq80-v": {
+    "level": "read",
+    "en": "Pazo returned 50 control definitions for SQ80 V. No plugin loaded.",
+    "zh": "Pazo 返回 SQ80 V 的 50 个参数定义。未加载该乐器。"
+  },
+  "arturia-prophet-vs-v": {
+    "level": "read",
+    "en": "Pazo returned 43 control definitions for Prophet-VS V. No plugin loaded.",
+    "zh": "Pazo 返回 Prophet-VS V 的 43 个参数定义。未加载该乐器。"
+  },
+  "arturia-cz-v": {
+    "level": "read",
+    "en": "Pazo returned 46 control definitions for CZ V. No plugin loaded.",
+    "zh": "Pazo 返回 CZ V 的 46 个参数定义。未加载该乐器。"
+  },
+  "arturia-dx7-v": {
+    "level": "read",
+    "en": "Pazo returned 44 control definitions for DX7 V. No plugin loaded.",
+    "zh": "Pazo 返回 DX7 V 的 44 个参数定义。未加载该乐器。"
+  },
+  "arturia-matrix-12-v2": {
+    "level": "read",
+    "en": "Pazo returned 39 control definitions for Matrix-12 V2. No plugin loaded.",
+    "zh": "Pazo 返回 Matrix-12 V2 的 39 个参数定义。未加载该乐器。"
   }
 }

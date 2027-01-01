@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "rx-10-de-plosive",
+  "plugin": "RX 10 De-plosive.vst3",
+  "source": "repair",
+  "listen_for": "Compare low-frequency transients against sustained notes. The probe uses synthetic pulses.",
+  "controls": {
+    "strength": "Processing strength from 0 to 10",
+    "sensitivity": "Detection sensitivity from 0 to 10"
+  },
+  "recipe": {
+    "strength": [
+      1.0,
+      5.0,
+      9.0
+    ],
+    "sensitivity": [
+      8.0
+    ]
+  },
+  "tested": "macOS arm64, iZotope RX 10 De-plosive 10.3.0, two uncached passes on the bundled input",
+  "helpers": [
+    "rx-stats"
+  ]
+}

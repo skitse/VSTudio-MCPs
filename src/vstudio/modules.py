@@ -1,7 +1,6 @@
 """User-enabled providers with bounded descriptions and strict operation allowlists."""
 
 import asyncio
-import base64
 import json
 import secrets
 from contextlib import asynccontextmanager
@@ -11,9 +10,10 @@ from urllib.parse import urlsplit
 from mcp import ClientSession, StdioServerParameters, stdio_client, types
 from mcp.client.streamable_http import streamable_http_client
 
+from . import handoff
 from .config import settings, workspace
 from .providers import ordered, transport
-from .registry import registry, resolve
+from .registry import MASCHINE_ENDPOINT, binding, registry
 
 
 class Upstream:
@@ -41,7 +41,10 @@ class Upstream:
 async def mcp_client(cfg):
     if "url" in cfg:
         url = urlsplit(cfg["url"])
-        if url.scheme != "http" or url.hostname not in {"127.0.0.1", "localhost", "::1"}:
+        device = cfg.get("device") == "maschine-plus" and cfg["url"] == MASCHINE_ENDPOINT
+        if not device and (
+            url.scheme != "http" or url.hostname not in {"127.0.0.1", "localhost", "::1"}
+        ):
             raise ValueError("Use a loopback MCP URL")
         transport = streamable_http_client(cfg["url"])
     else:
@@ -152,9 +155,22 @@ def prepare(name, calls=None, describe=None, chars=2400):
         raise ValueError("Use 1..128 operations and 200..120000 output characters")
     if describe:
         tool, _, pointer = describe.partition("#")
-        describe = (resolve(profile, tool, conf), pointer)
+        target, fixed = binding(profile, tool, conf)
+        describe = (target, pointer, fixed)
     if calls:
-        calls = [dict(c, tool=resolve(profile, c.get("tool"), conf)) for c in calls]
+        bound = []
+        for c in calls:
+            target, fixed = binding(profile, c.get("tool"), conf)
+            args = c.get("args", {})
+            if not isinstance(args, dict):
+                raise ValueError("Use an argument object")
+            if any(args[k] != fixed[k] for k in args.keys() & fixed.keys()):
+                raise ValueError(f"Conflicting selector for {profile}/{c['tool']}: {fixed}")
+            entry = dict(c, tool=target)
+            if fixed:
+                entry["args"] = args | fixed
+            bound.append(entry)
+        calls = bound
     for c in calls or []:
         if c.get("tool") not in allowed or not isinstance(c.get("args", {}), dict):
             raise ValueError(f"Expected an allowed tool and argument object. Allowed: {allowed}")
@@ -214,6 +230,67 @@ async def list_upstream(client):
     return items
 
 
+async def probe_profiles(names):
+    """Explicit CLI checks. List each configured MCP once, never call an operation."""
+    conf = settings()
+    entries = registry()
+    selected = {}
+    groups = {}
+    for key in dict.fromkeys(names):
+        profile = active_daw(conf) if key == "daw" else key
+        if not profile:
+            raise ValueError("Set active_daw or specify a DAW profile")
+        profile = conf.get("aliases", {}).get(profile, profile)
+        entry = entries.get(profile, {})
+        owner = entry.get("provider", profile)
+        if owner not in conf.get("modules", {}):
+            if not entry:
+                raise ValueError(f"Unknown module {profile}")
+            selected[key] = {"provider": owner, "status": "unconfigured"}
+            continue
+        name, cfg, _, _ = prepare(key)
+        if cfg.get("type", "mcp") != "mcp":
+            selected[key] = {"provider": name, "status": "no_mcp_discovery"}
+            continue
+        mappings = {
+            alias: binding(profile, "@" + alias, conf)[0] for alias in entry.get("bindings", {})
+        }
+        selected[key] = {"provider": name}
+        groups.setdefault(name, (cfg, {}))[1][key] = mappings
+
+    slots = asyncio.Semaphore(max(1, min(32, int(conf.get("provider_slots", 3)))))
+    locks = {}
+
+    async def check(name, cfg, profiles):
+        lock = locks.setdefault(resource(name, cfg), asyncio.Lock())
+        try:
+            async with (
+                lock,
+                slots,
+                asyncio.timeout(cfg.get("timeout", 90)),
+                mcp_client(cfg) as peer,
+            ):
+                reported = {t.name for t in await peer.catalog()}
+            allowed = set(cfg.get("allow", []))
+            for key, mapping in profiles.items():
+                selected[key].update(
+                    status="listed",
+                    reported=len(reported),
+                    ready=[k for k, t in mapping.items() if t in reported & allowed],
+                    disabled=[k for k, t in mapping.items() if t in reported - allowed],
+                    missing=[k for k, t in mapping.items() if t not in reported],
+                    allowed_native=sorted(allowed & reported) if not mapping else [],
+                )
+        except Exception as exc:
+            for key in profiles:
+                selected[key].update(
+                    status="unavailable", error=f"{type(exc).__name__}: {str(exc)[:260]}"
+                )
+
+    await asyncio.gather(*(check(name, *pair) for name, pair in groups.items()))
+    return selected
+
+
 async def batch(name, calls=None, describe=None, chars=2400, *, raw_notes=False):
     if (
         not calls
@@ -222,28 +299,45 @@ async def batch(name, calls=None, describe=None, chars=2400, *, raw_notes=False)
     ):
         return dict(configured=False, **registry()[name])
     resolved = prepare(name, calls, describe, chars)
+    handoff.dependencies(resolved[2], {})
     return await execute(*resolved, chars=chars, raw_notes=raw_notes)
 
 
-async def execute(name, cfg, calls, describe, *, chars, raw_notes=False):
+async def execute(name, cfg, calls, describe, *, chars, raw_notes=False, prior=None):
     allowed = cfg.get("allow", [])
     native = cfg.get("type", "mcp") == "mcp"
     if not calls and not native:
         return {"tools": allowed, "type": cfg["type"]}
     async with asyncio.timeout(cfg.get("timeout", 90)), ordered(resource(name, cfg)):
         if not native:
-            return await perform(None, cfg, calls, chars)
+            return await perform(None, cfg, calls, chars, prior=prior)
         async with transport(name, cfg, mcp_client) as peer:
             # Keep discovery scoped to this provider, never forward its entire catalog.
             tools = await peer.catalog(refresh=not calls)
             reported = {t.name for t in tools}
             if not calls:
                 if describe:
-                    tool, pointer = describe
+                    tool, pointer, fixed = describe
                     target = next((t for t in tools if t.name == tool and t.name in allowed), None)
                     if not target:
                         return {"error": "Unknown or disabled tool"}
-                    return describe_schema(target.inputSchema, pointer, chars)
+                    schema = target.inputSchema
+                    if fixed:
+                        properties = dict(schema.get("properties", {}))
+                        for field, value in fixed.items():
+                            properties[field] = {
+                                **properties.get(field, {}),
+                                "const": value,
+                                "default": value,
+                            }
+                        schema = {
+                            **schema,
+                            "properties": properties,
+                            "required": [
+                                key for key in schema.get("required", []) if key not in fixed
+                            ],
+                        }
+                    return describe_schema(schema, pointer, chars)
                 return {
                     "reported": len(tools),
                     "allowed": [t.name for t in tools if t.name in allowed],
@@ -259,19 +353,47 @@ async def execute(name, cfg, calls, describe, *, chars, raw_notes=False):
                         "sources": [],
                     }
                 ]
-            return await perform(peer.client, cfg, calls, chars, raw_notes)
+            return await perform(peer.client, cfg, calls, chars, raw_notes, prior=prior)
 
 
-async def perform(client, cfg, calls, chars, raw_notes=False):
+def failed_reply(data):
+    return isinstance(data, dict) and (data.get("ok") is False or data.get("success") is False)
+
+
+def select_parameters(payload, query, names_only=False):
+    """Match Live parameter records, names keyed by a synth and Pazo/Surge lists."""
+    device = payload.get("device", payload) if isinstance(payload, dict) else {}
+    fields = device.get("parameters") if isinstance(device, dict) else None
+    if isinstance(fields, dict):
+        fields = [{"name": key, "definition": value} for key, value in fields.items()]
+    if not isinstance(fields, list) or not isinstance(query, str):
+        raise ValueError("Parameter filtering needs a parameters object or list and a text filter")
+    found = []
+    for param in fields:
+        if not isinstance(param, dict):
+            continue
+        names = [
+            param.get(k)
+            for k in ("name", "key", "alias", "xml_tag")
+            if isinstance(param.get(k), str)
+        ]
+        if any(query.casefold() in name.casefold() for name in names):
+            found.append(names[0] if names_only else param)
+    return {"count": len(found), "parameters": found[:24]}
+
+
+async def perform(client, cfg, calls, chars, raw_notes=False, *, prior=None):
     rows = []
     for c in calls:
         out = workspace() / "imports" / secrets.token_hex(8)
         out.mkdir(parents=True, mode=0o700)
         args = substitute(c.get("args", {}), out)
+        args = await asyncio.to_thread(handoff.materialize, args, out, rows, prior or {})
         op = c["tool"]
         if client is None:
-            text = json.dumps(await other(cfg, op, args, out))
-            error = False
+            value = await other(cfg, op, args, out)
+            text = json.dumps(value)
+            error = failed_reply(value)
         else:
             result = await client.call_tool(op, args)
             error = result.isError
@@ -283,21 +405,40 @@ async def perform(client, cfg, calls, chars, raw_notes=False):
                 if set(value) == {"result"}:
                     value = value["result"]
                 text = value if isinstance(value, str) else json.dumps(value)
+            if not error and failed_reply(result.structuredContent):
+                error = True
+            if not error:
+                try:
+                    status = json.loads(text)
+                except ValueError:
+                    status = None
+                if failed_reply(status):
+                    error = True
+                elif isinstance(status, dict) and "wav_base64" in status:
+                    await asyncio.to_thread(
+                        handoff.inline_wav, status.pop("wav_base64"), out / "render.wav"
+                    )
+                    text = json.dumps(status, ensure_ascii=False)
             if not error and "grid" in c:
                 from .ableton import context
 
                 text = json.dumps(context(json.loads(text), c["grid"]))
-            if not error and c.get("filter"):
-                payload = json.loads(text)
-                fields = payload.get("device", payload)["parameters"]
-                matches = [p for p in fields if c["filter"].casefold() in p["name"].casefold()]
-                text = json.dumps(dict(count=len(matches), parameters=matches[:24]))
+            if not error and (c.get("filter") or c.get("names_only")):
+                text = json.dumps(
+                    select_parameters(
+                        json.loads(text), c.get("filter", ""), c.get("names_only", False)
+                    ),
+                    separators=(",", ":"),
+                )
             for i, block in enumerate(result.content):
-                if block.type == "audio" and block.mimeType in ("audio/wav", "audio/x-wav"):
-                    (out / f"inline-{i}.wav").write_bytes(
-                        base64.b64decode(block.data, validate=True)
-                    )
-        files = [str(p) for p in sorted(out.rglob("*.wav")) if p.resolve().is_relative_to(out)]
+                if (
+                    not error
+                    and block.type == "audio"
+                    and block.mimeType in ("audio/wav", "audio/x-wav")
+                ):
+                    await asyncio.to_thread(handoff.inline_wav, block.data, out / f"inline-{i}.wav")
+        files = handoff.collect(out) if not error else []
+        wavs = [path for path in files if path.lower().endswith(".wav")]
         rows.append(
             dict(
                 tool=op,
@@ -305,7 +446,8 @@ async def perform(client, cfg, calls, chars, raw_notes=False):
                 result=json.loads(text)
                 if raw_notes and not error
                 else compact(text, max(200, chars // len(calls))),
-                sources=files[:36],
+                sources=wavs[:36],
+                **({"files": files[:36]} if files != wavs else {}),
             )
         )
         if error:

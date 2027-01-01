@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "rx-10-de-crackle",
+  "plugin": "RX 10 De-crackle.vst3",
+  "source": "repair",
+  "listen_for": "Listen for the cluster of small impulses in the second half of the first second. Does the sustain change too?",
+  "controls": {
+    "strength": "Crackle reduction strength from 1 to 10"
+  },
+  "recipe": {
+    "strength": [
+      1.5,
+      5.0,
+      9.0
+    ]
+  },
+  "tested": "macOS arm64, iZotope RX 10 De-crackle 10.3.0, two uncached passes on the bundled input",
+  "helpers": [
+    "rx-stats"
+  ]
+}

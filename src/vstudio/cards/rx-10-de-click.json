@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "rx-10-de-click",
+  "plugin": "RX 10 De-click.vst3",
+  "source": "repair",
+  "listen_for": "Which setting removes the three isolated clicks without rounding off the pitched signal?",
+  "controls": {
+    "sensitivity": "Detection sensitivity from 0.5 to 10"
+  },
+  "recipe": {
+    "sensitivity": [
+      1.0,
+      5.0,
+      9.0
+    ]
+  },
+  "tested": "macOS arm64, iZotope RX 10 De-click 10.3.0, two uncached passes on the bundled input",
+  "helpers": [
+    "rx-stats"
+  ]
+}

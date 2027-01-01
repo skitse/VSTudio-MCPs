@@ -17,13 +17,21 @@ def main():
     pick.add_argument("letter", nargs="?")
     cmd.add_parser("check").add_argument("file", type=Path, nargs="?")
     cmd.add_parser("draft").add_argument("plugin")
-    cmd.add_parser("probe").add_argument("module")
+    probe = cmd.add_parser("probe", help="Check named providers without invoking their tools")
+    probe.add_argument("module", nargs="+")
+    probe.add_argument(
+        "--matrix",
+        action="store_true",
+        help="Report permissions and missing names for each profile",
+    )
     cmd.add_parser("schema")
     cmd.add_parser("catalog").add_argument("query", nargs="?", default="")
     cmd.add_parser(
         "support", help="Find matching plugin checks and provider evidence"
     ).add_argument("query", nargs="?", default="")
-    cmd.add_parser("config").add_argument("module")
+    cmd.add_parser(
+        "config", help="Generate a shared configuration for one or more profiles"
+    ).add_argument("module", nargs="+")
     listing = cmd.add_parser(
         "plugins", help="Search published plugin checks without loading any plugin"
     )
@@ -77,7 +85,7 @@ def main():
     elif a.op == "directory":
         return print(registry.guide())
     elif a.op == "config":
-        return print(registry.template(a.module))
+        return print(registry.template(*a.module))
     elif a.op == "play":
         from .session import render
 
@@ -92,7 +100,11 @@ def main():
     elif a.op == "probe":
         from . import modules
 
-        item = asyncio.run(modules.batch(a.module))
+        item = asyncio.run(
+            modules.probe_profiles(a.module)
+            if a.matrix or len(a.module) > 1
+            else modules.batch(a.module[0])
+        )
     elif a.op == "schema":
         item = profiles.Card.model_json_schema()
     else:

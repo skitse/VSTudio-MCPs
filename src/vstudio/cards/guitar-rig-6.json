@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "guitar-rig-6",
+  "plugin": "Guitar Rig 6.vst3",
+  "source": "drums",
+  "listen_for": "At what threshold do the quieter clicks and tails start to disappear between the louder hits?",
+  "controls": {
+    "rack_gate_on_off": "Enable the rack input gate",
+    "rack_gate_threshold": "Input gate threshold in dB, -80 to -20"
+  },
+  "recipe": {
+    "rack_gate_on_off": [
+      true
+    ],
+    "rack_gate_threshold": [
+      -52.0,
+      -34.0,
+      -21.0
+    ]
+  },
+  "tested": "macOS arm64, Native Instruments Guitar Rig 6 6.2.4+3, two uncached passes on the bundled input"
+}

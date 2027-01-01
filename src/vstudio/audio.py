@@ -78,9 +78,33 @@ def demo(frames, bpm, part="demo"):
     return np.asarray(out * 0.8, dtype=np.float32)
 
 
+def repair(frames):
+    """Repeatable two-second fault signal for restoration processors. No recorded voice."""
+    count = 2 * RATE
+    t = np.arange(count) / RATE
+    rng = np.random.default_rng(812)
+    phase = 2 * np.pi * (167 * t + 0.9 * np.sin(2 * np.pi * 3 * t))
+    wave = sum(np.sin(i * phase) / i for i in range(1, 12))
+    envelope = (1 - np.exp(-80 * (t % 0.5))) * np.exp(-5 * (t % 0.5))
+    tone = 0.27 * wave * envelope
+    hiss = rng.normal(0, 1, count)
+    x = tone + 0.058 * np.sin(2 * np.pi * 60 * t) + 0.012 * hiss
+    # Individual clicks, a short patch of crackle, clipped peaks and a sibilant burst.
+    for at in (0.13, 0.29, 0.46):
+        pos = round(at * RATE)
+        x[pos : pos + 3] += [0.56, -0.42, 0.23]
+    x[rng.integers(RATE // 2, RATE, 480)] += rng.uniform(-0.25, 0.25, 480)
+    x[RATE : RATE * 3 // 2] = np.clip(3 * x[RATE : RATE * 3 // 2], -0.36, 0.36)
+    x += 0.07 * np.diff(hiss, prepend=0) * np.exp(-(((t - 1.75) / 0.07) ** 2))
+    x *= np.minimum(1, np.minimum(t, 2 - t) * 100)
+    return np.tile(x.astype(np.float32), (2, math.ceil(frames / count)))[:, :frames].copy()
+
+
 def source(name, frames, bpm, offset=0):
     from scipy.signal import resample_poly
 
+    if name == "repair":
+        return repair(frames)
     if name in ("demo", "drums", "lead", "bed"):
         return demo(frames, bpm, name)
     with sf.SoundFile(audio_path(name)) as f:

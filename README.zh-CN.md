@@ -4,6 +4,22 @@
 
 [English](README.md) · [插件和 DAW 支持表](docs/support.zh-CN.md) · [模块目录](docs/catalog.md) · [设计计划](docs/ROADMAP.zh-CN.md) · [贡献模块](CONTRIBUTING.md)
 
+## 接了哪些常用插件和工具？
+
+| 想用的插件或软件 | 配方或模块 ID | 实际验证到哪一步 |
+|---|---|---|
+| **Serum 2、OTT、Magical 8bit Plug 2** | `serum-2`、`ott`、`ott-au`、`magical-8bit`、`magical-8bit-au` | [本机发声实测](docs/compatibility.zh-CN.md)，Serum 助手另测了原厂预设搜索 |
+| **Guitar Rig 6、VocalSynth 2、Neutron 4** | `guitar-rig-6`、`vocalsynth-2`、`neutron-4-strip`、`neutron-4-compressor-modern`、`neutron-4-sculptor` | 通过 VST3 双轮渲染，覆盖机架门限、声码器、均衡、压缩和音色塑形 |
+| **RX 10** | De-click、De-clip、De-crackle、De-ess、De-plosive、Voice De-noise、Spectral De-noise | 7 个[音频修复配方](docs/compatibility.zh-CN.md)通过合成信号测试 |
+| **Arturia** Mini V4、DX7 V、Acid V、Jun-6 V 等 20 款，另有 **Vital、Surge XT** | `arturia-mini-v4`、`arturia-dx7-v`、`pazo-vital`、`pazo-surge` | [通过一个 Pazo 后端读回 951 条参数定义](docs/connections.md)，未加载这些乐器发声 |
+| **FL Studio、MIDI Composer、libsonare、Audio Analyser** | `fl-mac` → `midi-composer` → `sonare` 和 `rx-stats` | [四个 MCP 联动实测](examples/module-chain.json)，从 MIDI 到 WAV、响度和波形分析。使用独立文件写入器，FL Studio 未连接 |
+| **REAPER、Guitar Pro、MuseScore、MusicXML** | `reaper-files`、`guitar-pro`、`gp8`、`musescore`、`musicxml`、`xml-transpose` | 读过测试 RPP 和 MusicXML，也从 Guitar Pro 内存工程读回了音轨。宿主连接需另测 |
+| **Ableton Live、Logic Pro、Bitwig、Max/MSP、Cubase、Nuendo** | `ableton-plus`、`logic-pro-files`、`bitwig-grid`、`maxmsp`、`cubase-complete`、`nuendo` | [逐项列出工具发现和实测情况](docs/support.zh-CN.md)，还需在对应 DAW 里验证 |
+| **FL Studio 里的 FabFilter、Omnisphere 2、Playbox、Newtone、Toxic Biohazard** | `fl-fabfilter`、`fl-omnisphere`、`fl-playbox`、`fl-newtone`、`fl-toxic` | 已核对 [BetterFL 扩展映射](docs/modules.md)，未实测宿主 |
+| **Kontakt、Maschine+、Yamaha SEQTRAK、Roland SE-02、BOSS SY-300** | `kontakt-dev`、`maschine-plus`、`seqtrak`、`se02`、`sy300` | 已核对上游接口，Kontakt 目前只接脚本诊断。硬件待实测 |
+
+[全部 267 个配置](docs/support.zh-CN.md) · [跨模块调用实例](docs/connections.md) · [877 条工具映射](docs/catalog.md) · [上游出处](docs/research/tool-sources.tsv)
+
 ## 为什么要为未来的听觉模型做这套工具？
 
 假设你在改一段 Drop，想让 AI 比较三版混音。底鼓有没有被 Bass 盖住？合成器打开滤波器后，人声还站得住吗？最后一个字的延迟尾音有没有撞到下一句？
@@ -26,31 +42,20 @@ cd VSTudio-MCPs
 uv sync --locked
 uv run vstudio support serum
 uv run vstudio catalog daw
+uv run vstudio config arturia-dx7-v pazo-vital surge
 ```
+
+按[接入说明](docs/modules.md)配置可信服务后，运行 `uv run vstudio probe --matrix arturia-dx7-v pazo-vital surge`，就能区分已授权、待授权和上游未提供的操作。
 
 运行 `uv run vstudio batch examples/batch-mix.json` 可以用内置效果检查路由。要处理自己的音乐，可以[导入工程片段或 MIDI](docs/arrange.md)、[使用已有分轨](docs/batch.md)，也可以接入 [Ableton Live](docs/ableton.md)、[FL Studio](docs/fl-studio.md)、[Cubase](docs/cubase.md) 或[其他 DAW](docs/daws.md)。
 
-## 哪些 DAW 和插件有现成的接法？
+## 目录里哪些已经测过？
 
-| 想查什么 | 去哪里看 |
-|---|---|
-| 插件能否出声 | [实测版本和限制](docs/compatibility.zh-CN.md)。7 个 VST3 和 1 个 AU 在指定设置下有可测差异，另 5 项遇到问题 |
-| DAW 和插件助手 | [173 个可选配置](docs/support.zh-CN.md)对应 167 个后端标识。其中 152 个有[工具映射](docs/catalog.md)，21 个只提供发现模板 |
-| 本机实际调用过哪些服务 | [本机检查](docs/modules.md)覆盖 7 个外部 MCP 进程，包含两个 Ableton 版本和一个私有助手。分别记录了工具发现、数据读取和 WAV 渲染的结果 |
-| 怎样借用一种编曲手法 | [36 个可选曲风 Skill](docs/styles.md)。可以只借一个声部，保留工程里的乐器和效果链 |
-| 哪些模块值得补 | 查 [614 个候选标识](docs/research/leads.tsv)、[479 条工具名依据](docs/research/tool-sources.tsv)和 [83 个未合并的 Ableton PR](docs/ableton-prs.md) |
+- **21 份原生插件配方**在一台 Apple Silicon Mac 上通过双轮渲染，覆盖 [19 个 VST3 和 2 个 AU](docs/compatibility.zh-CN.md)。另有 21 条检查记录了差异不足、静音、超时或加载失败等情况。
+- **27 个外部服务配置**完成过本机工具发现，包含两个 Ableton 版本和一个私有助手。[本轮 20 个服务的核对记录](docs/research/provider-probes.json)分别记录了工具发现、实际调用和 WAV 输出。
+- **267 个配置**对应 239 个后端标识，246 个配置有工具映射，21 个只提供发现模板。按需启用，也可以在通用宿主里直接加载兼容插件。
 
-下载仓库后可在浏览器打开 [docs/index.html](docs/index.html) 离线搜索。模块需要自行配置和授权。已经安装的兼容插件也可以直接走通用宿主。
-
-## 哪些插件做过发声测试？
-
-| 插件 | 检查过的参数 |
-|---|---|
-| Xfer Serum 2、YMCK Magical 8bit Plug 2 | 齐奏、起音 |
-| Xfer OTT（VST3、AU） | 压缩深度 |
-| iZotope Neutron 4 Equalizer、Exciter、Gate、Transient Shaper | 均衡、激励、门限和瞬态处理 |
-
-[实测记录](docs/compatibility.zh-CN.md)也列出了 Kickstart 2、Neutron 4 Compressor、Ozone 11 和 Nectar 4 遇到的问题。
+下载仓库后打开 [docs/index.html](docs/index.html) 可离线搜索。还可以查看 [36 个曲风 Skill](docs/styles.md)、[614 个候选标识](docs/research/leads.tsv)和 [83 个 Ableton 提案](docs/ableton-prs.md)。
 
 ## 128 轨压力测试测了什么？
 

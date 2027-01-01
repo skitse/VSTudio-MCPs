@@ -10,6 +10,7 @@
     methods:["资料与方法 ↗","Research notes ↗"],more:["加载更多","Show more"],search:["搜 Serum、Cubase、UKG…","Find Serum, Cubase, UKG…"],
     plugins:["发声实测","Render tests"],profiles:["模块目录","Adapters"],styles:["曲风试听","Styles"],leads:["同类项目","Candidates"],
     distinct:["有可测差异","Distinct audio"],silent:["静音","Silent"],timeout:["超时","Timed out"],inconclusive:["差异未确认","Inconclusive"],unverified:["尚未实测","Unverified"],
+    exited:["进程退出","Worker exited"],unavailable:["加载失败","Load failed"],
     audio:["收到 WAV","WAV received"],read:["读到数据","Data read"],listed:["已列工具","Tools listed"],fixture:["样例转换","Fixture only"],mapped:["工具名映射","Name mapped"],discovery:["仅发现模板","Discovery only"],
     daw:["工作站和工程桥","DAWs & editors"],host:["宿主与封装器","Hosts & wrappers"],synth:["合成器与预设","Synths & presets"],fx:["效果器","Effects"],
     analysis:["分析与分轨","Audio analysis"],midi:["MIDI 与硬件","MIDI & hardware"],vocal:["人声与修音","Voice & pitch"],samples:["采样","Samples"],dj:["DJ 曲库","DJ"],tools:["插件与路由工具","Utilities"],
@@ -202,7 +203,9 @@
         const details=el("details");
         details.append(el("summary",tr("names")+" · "+Object.keys(r.aliases).length));
         for(const [key,tool] of Object.entries(r.aliases)){
-          details.append(link(library.refs[r.id][key],"@"+key+" → "+tool+" ↗"));
+          const preset=r.fixed?.[key];
+          const fields=preset?" "+JSON.stringify(preset):"";
+          details.append(link(library.refs[r.id][key],"@"+key+" → "+tool+fields+" ↗"));
         }
         desc.append(details);
       }
