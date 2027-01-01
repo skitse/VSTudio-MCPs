@@ -85,6 +85,7 @@ class Stem(Model):
 
 
 class Batch(Model):
+    preflight: bool = False
     jobs: dict[Key, Task] = Field(default_factory=dict, max_length=128)
     revision: str | None = Field(None, pattern="^" + RUN + "$")
     first: int | None = Field(None, ge=1, le=1024)
@@ -456,6 +457,14 @@ async def run(plan: Batch):
     t = time.monotonic()
     plan = song_window(plan)
     variants = {} if plan.recall else stage_plan(plan)
+    if plan.preflight:
+        from .controls import preflight
+
+        if not variants:
+            raise ValueError("Preflight requires tracks or a printed revision")
+        report = await anyio.to_thread.run_sync(preflight, variants)
+        report["skipped_jobs"] = list(plan.jobs)
+        return report, None
     results = await fanout(plan.jobs)
     failed = any(
         isinstance(rows, dict) or any(r["error"] for r in rows) for rows in results.values()

@@ -46,7 +46,16 @@ def main():
     ).add_argument("checkout", type=Path)
     cmd.add_parser("directory")
     cmd.add_parser("arrange").add_argument("--plan", type=Path)
-    cmd.add_parser("batch").add_argument("plan", type=Path)
+    batch = cmd.add_parser("batch")
+    batch.add_argument("plan", type=Path)
+    batch.add_argument(
+        "--preflight",
+        action="store_true",
+        help="Check local stages without rendering or starting providers",
+    )
+    cmd.add_parser(
+        "controls", help="Read native control metadata from trusted plugins"
+    ).add_argument("queries", type=Path)
     a = parser.parse_args()
     if a.op in {"play", "draft", "schema", "check", "verify"}:
         from . import profiles
@@ -56,10 +65,17 @@ def main():
         from .ableton import stage
 
         item = stage(a.checkout)
+    elif a.op == "controls":
+        from .controls import inspect_many
+
+        item = inspect_many(json.loads(a.queries.read_text()))
     elif a.op == "batch":
         from . import mixes
 
-        spec = mixes.Batch.model_validate(json.loads(a.plan.read_text()) | {"inline": False})
+        data = json.loads(a.plan.read_text())
+        if a.preflight:
+            data["preflight"] = True
+        spec = mixes.Batch.model_validate(data | {"inline": False})
         item = asyncio.run(mixes.run(spec))[0]
     elif a.op == "verify":
         item = compatibility.verify(profiles.cards()[a.profile])
@@ -110,3 +126,5 @@ def main():
     else:
         item = profiles.read_card(a.file).model_dump() if a.file else list(profiles.cards())
     print(json.dumps(item, indent=2, ensure_ascii=False))
+    if a.op == "batch" and item.get("preflight") and not item["ok"]:
+        raise SystemExit(1)

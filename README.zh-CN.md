@@ -49,6 +49,8 @@ uv run vstudio config arturia-dx7-v pazo-vital surge
 
 运行 `uv run vstudio batch examples/batch-mix.json` 可以用内置效果检查路由。要处理自己的音乐，可以[导入工程片段或 MIDI](docs/arrange.md)、[使用已有分轨](docs/batch.md)，也可以接入 [Ableton Live](docs/ableton.md)、[FL Studio](docs/fl-studio.md)、[Cubase](docs/cubase.md) 或[其他 DAW](docs/daws.md)。
 
+[批量查询插件参数、预检效果链和读回设置](docs/controls.md#中文用法)
+
 ## 目录里哪些已经测过？
 
 - **21 份原生插件配方**在一台 Apple Silicon Mac 上通过双轮渲染，覆盖 [19 个 VST3 和 2 个 AU](docs/compatibility.zh-CN.md)。另有 21 条检查记录了差异不足、静音、超时或加载失败等情况。

@@ -1,0 +1,4 @@
+[
+  {"plugin": "@filter", "query": "cutoff"},
+  {"plugin": "@delay", "keys": ["delay_seconds", "feedback", "mix"]}
+]

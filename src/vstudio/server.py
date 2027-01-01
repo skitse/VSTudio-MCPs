@@ -33,13 +33,23 @@ async def discover(
     profile: str | None = None,
     catalog: bool = False,
     tested: bool = False,
+    controls: list[dict] | None = None,
     style: str | None = None,
     revision: str | None = None,
 ) -> str:
-    """Page a revision's tracks with query and start, or give style="*" for genre layers and an ID for one guide. tested=true lists published plugin checks. catalog=true searches DAW and plugin modules. Otherwise browse installed VST3/AU names, ready recipes and modules. Set plugin to inspect 16
+    """controls=[{"plugin":"OTT.vst3","keys":["depth"]}] inspects multiple plugins. Or use query/start, option_start and member per entry.
+    Page a revision's tracks with query and start, or give style="*" for genre layers and an ID for one guide. tested=true lists published plugin checks. catalog=true searches DAW and plugin modules. Otherwise browse installed VST3/AU names, ready recipes and modules. Set plugin to inspect 16
     parameters filtered by query, in native units. Use member for bundles or profile for a recipe and its helpers."""
     if start < 0:
         raise ValueError("Start at zero or later")
+    if controls is not None:
+        from .controls import inspect_many
+
+        return json.dumps(
+            await anyio.to_thread.run_sync(inspect_many, controls),
+            ensure_ascii=False,
+            allow_nan=False,
+        )
     if revision is not None:
         return json.dumps(song.track_page(revision, query, start), ensure_ascii=False)
     if style is not None:
@@ -242,7 +252,7 @@ async def arrange(
 
 @mcp.tool(structured_output=False)
 async def batch(plan: dict) -> list:
-    """One round for independent provider jobs and/or full stereo mixes. Examples:
+    """preflight=true checks local chains and reports parameter readback without audio or provider calls. One round for independent provider jobs and/or full stereo mixes. Examples:
     {"jobs":{"pads":{"module":"muser","calls":[{"tool":"@instruments"}]}}}
     {"tracks":{"D":{"source":"drums"},"L":{"source":"lead"}},"mixes":{"original":{},
     "wet":{"L":{"chain":[{"plugin":"@room","params":{"wet_level":0.3}}]}}},

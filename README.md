@@ -69,6 +69,8 @@ with built-in effects. To work on your music, [import a project or MIDI](docs/ar
 [use your own stems](docs/batch.md) or connect [Ableton Live](docs/ableton.md),
 [FL Studio](docs/fl-studio.md), [Cubase](docs/cubase.md) or [another DAW](docs/daws.md).
 
+[Inspect native controls and check a batch before rendering](docs/controls.md)
+
 ## How much of the catalog has been tested?
 
 - **21 native recipes** passed two uncached renders per setting on one Apple Silicon Mac.

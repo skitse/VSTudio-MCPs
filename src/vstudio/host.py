@@ -11,6 +11,7 @@ from threading import Lock
 
 import numpy as np
 
+from . import controls
 from .config import RATE, settings
 
 BUILTINS = {
@@ -26,6 +27,16 @@ def builtin(req):
 
     name = req["path"]
     bounds = BUILTINS[name]
+    cls = {
+        "@delay": pb.Delay,
+        "@drive": pb.Distortion,
+        "@room": pb.Reverb,
+        "@filter": pb.LowpassFilter,
+    }[name]
+    if "controls" in req:
+        return controls.describe(cls(), req, bounds)
+    if "rehearse" in req:
+        return controls.rehearse(cls(), req, bounds)
     if "search" in req:
         return bounds
     if req["input"] is None:
@@ -35,12 +46,6 @@ def builtin(req):
         for k, v in req["params"].items()
     ):
         raise ValueError(f"Use {name} ranges {bounds}")
-    cls = {
-        "@delay": pb.Delay,
-        "@drive": pb.Distortion,
-        "@room": pb.Reverb,
-        "@filter": pb.LowpassFilter,
-    }[name]
     return cls(**req["params"])(req["input"], RATE), req["params"]
 
 
@@ -88,6 +93,10 @@ class Rack:
         if path in BUILTINS:
             return builtin(req)
         p = self.plugin(path, member)
+        if "controls" in req:
+            return controls.describe(p, req)
+        if "rehearse" in req:
+            return controls.rehearse(p, req)
         if "search" in req:
             entries = []
             for k, v in p.parameters.items():
@@ -194,6 +203,10 @@ class Engine:
     def close(self):
         for host in self.hosts:
             host.stop()
+
+    def probe(self, name, member, **request):
+        with self.lock:
+            return self.hosts[0].call(dict(path=resolve(name), member=member, **request))
 
     def inspect(self, name, member, search, start):
         with self.lock:

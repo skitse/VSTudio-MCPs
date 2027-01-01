@@ -8,6 +8,8 @@ Try `uv run vstudio batch examples/batch-mix.json` or send the contents of
 It uses the built-in audio and effects. The CLI writes files and prints a timeline.
 MCP also returns an audio block if the listening selection fits the inline budget.
 
+Use [preflight](controls.md) to try local parameter settings and see their readback before printing.
+
 ## Start with existing stems
 
 ```json
