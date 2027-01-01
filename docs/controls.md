@@ -13,19 +13,10 @@ operations. An alias is local to its module. For example, `surge-docs` uses `@pa
 to search a manual, while `pazo-surge` uses it to list preset parameter definitions.
 Neither reads a device in a running DAW.
 
-Our next step is an optional mapping in a plugin card. Each mapping would identify
-the target, operation, native key, units, applicable versions and modes. The first
-test will request 47% wet on [GATE-12](../src/vstudio/cards/gate-12.json) and
-[Surge XT Effects](../src/vstudio/cards/surge-xt-effects.json). The [direct native baseline](../examples/wet-mix.json) already passed offline preflight
-with GATE-12 1.3.3 and Surge XT Effects 1.4.2. Both values read back exactly,
-`mix=0.47` and `output_mix=47`. Reproduce with `uv run vstudio batch --preflight examples/wet-mix.json`.
-For each plugin, compare the translated
-request against a direct native write using readback and repeated renders of the
-same drum loop. Equal percentages can sound different across plugins.
-
-If a mapping does not apply, report why and keep native controls available.
-A live DAW adapter will also need to distinguish two instances on the same track
-and verify readback and undo against the intended instance.
+For sound design, [branch a preset and inspect its modulation structure](preset-design.md).
+Native scalar controls remain useful for checking units. The [direct example](../examples/wet-mix.json)
+read back `mix=0.47` on GATE-12 1.3.3 and `output_mix=47` on Surge XT Effects 1.4.2.
+Both values were supplied explicitly. Run `uv run vstudio batch --preflight examples/wet-mix.json`.
 
 ## Inspect several plugins
 

@@ -1,0 +1,29 @@
+{
+  "jobs": {
+    "patches": {
+      "module":"vital", "chars":6600,
+      "calls":[
+        {"tool":"create_preset","select_lines":["warning","slot ","wavetable:","cutoff","env_2_"],"args":{
+          "name":"Motion study","subfolder":"$out",
+          "parameters":{"filter_1_on":"on","filter_1_cutoff":"1.2 kHz","osc_1_destination":"Filter 1","env_2_decay":"340 ms","env_2_sustain":"0%"},
+          "wavetables":{"1":{"name":"Odd harmonics","frames":["sine",{"harmonics":[1,0,0.33,0,0.2]},"square"],"interpolation":"spectral"}},
+          "modulations":[{"source":"env_2","destination":"filter_1_cutoff","amount":0.28}]
+        }},
+        {"tool":"edit_preset","select_lines":["warning","slot ","wavetable:","lfo 1 shape","-> filter_1_cutoff"],"fork_preset":"preset","args":{
+          "preset":"$file:1",
+          "lfos":{"1":{"points":[[0,0],[0.12,1],[0.78,0.25],[1,0]],"powers":[0,-3,2,0]}},
+          "modulations":[{"source":"lfo_1","destination":"osc_1_wave_frame","amount":0.68}]
+        }},
+        {"tool":"edit_preset","select_lines":["warning","slot ","wavetable:","lfo 1 shape","-> filter_1_cutoff"],"fork_preset":"preset","args":{
+          "preset":"$file:1",
+          "macro_names":{"1":"Motion"},
+          "wavetables":{"1":{"name":"Pulse sweep","morph":[{"shape":"pulse","width":0.5},{"shape":"pulse","width":0.08}],"steps":12}},
+          "modulations":[{"source":"macro_control_1","destination":"osc_1_wave_frame","amount":0.75},{"source":"velocity","destination":"filter_1_cutoff","amount":0.15}]
+        }},
+        {"tool":"@compare","args":{"preset_a":"$file:1","preset_b":"$file:2"}},
+        {"tool":"@compare","args":{"preset_a":"$file:1","preset_b":"$file:3"}},
+        {"tool":"@params","args":{"preset":"$file:2","names":["filter_1_cutoff","env_2_decay","env_2_sustain"]}}
+      ]
+    }
+  }
+}

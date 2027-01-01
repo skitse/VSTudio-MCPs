@@ -363,3 +363,105 @@ def test_cycles_never_start_a_provider(monkeypatch, tmp_path):
     )
     with pytest.raises(ValueError, match="Cyclic"):
         run({"x": job("write", f="$from:y:1"), "y": job("render")})
+
+
+def test_deep_schema_reads_share_one_catalog_and_never_call_edits(tmp_path, monkeypatch):
+    from contextlib import asynccontextmanager
+
+    (tmp_path / "config.toml").write_text(
+        '[modules.vital]\nallow=["edit_preset","compare_presets"]'
+    )
+    reads = []
+
+    async def catalog(refresh):
+        reads.append(refresh)
+        return [
+            SimpleNamespace(name="edit_preset", inputSchema={"$defs": {"Lfo": {"points": [0, 1]}}}),
+            SimpleNamespace(
+                name="compare_presets", inputSchema={"properties": {"preset_a": {"type": "string"}}}
+            ),
+        ]
+
+    @asynccontextmanager
+    async def conn(*args):
+        yield SimpleNamespace(catalog=catalog, client=SimpleNamespace())
+
+    monkeypatch.setattr(modules, "transport", conn)
+    calls = [
+        {"describe": "edit_preset#/$defs/Lfo/points/1"},
+        {"describe": "@compare#/properties/preset_a"},
+    ]
+    result, _ = run({"shape": dict(module="vital", calls=calls)})
+    assert not result["failed"] and reads == [False]
+    assert [row["result"] for row in result["jobs"]["shape"]] == [1, {"type": "string"}]
+    assert not (tmp_path / "music").exists()
+    with pytest.raises(ValueError, match="allowed"):
+        modules.prepare("vital", [{"describe": "delete_preset"}])
+    with pytest.raises(ValueError, match="standalone"):
+        modules.prepare("vital", [{"describe": "edit_preset", "tool": "edit_preset"}])
+
+
+@pytest.mark.parametrize("suffix", [".vital", ".SerumPreset", ".vstpreset", ".fxp"])
+def test_edit_on_named_copies_then_pass_both_to_comparison(tmp_path, suffix):
+    root = tmp_path / "presets"
+    root.mkdir()
+    preset = root / ("start" + suffix)
+    preset.write_text("original")
+    (tmp_path / "config.toml").write_text(f"preset_roots=[{json.dumps(str(root))}]")
+
+    class Editor:
+        async def call_tool(self, op, args):
+            if op == "edit":
+                path = Path(args["preset"])
+                assert path != preset and path.read_text() == "original"
+                path.rename(path.with_name(args["name"] + suffix))
+                path.with_name(args["name"] + suffix).write_text(args["name"])
+            else:
+                assert [Path(x).read_text() for x in args["files"]] == ["env", "lfo"]
+            return SimpleNamespace(isError=False, content=[], structuredContent={"ok": True})
+
+    calls = [
+        dict(tool="edit", fork_preset="preset", args=dict(preset=str(preset), name=k))
+        for k in ("env", "lfo")
+    ]
+    calls.append(dict(tool="compare", args={"files": ["$file:1", "$file:2"]}))
+    rows = asyncio.run(modules.perform(Editor(), {}, calls, 800))
+    assert len(rows) == 3 and preset.read_text() == "original"
+    assert not rows[-1].get("files")
+    assert all(len(row["files"]) == 1 for row in rows[:2])
+
+
+def test_fork_refuses_untrusted_or_mistyped_inputs(tmp_path):
+    from vstudio import handoff
+
+    outside = tmp_path / "secret.vital"
+    outside.write_bytes(b"x")
+    bank = tmp_path / "bank"
+    bank.mkdir()
+    (tmp_path / "config.toml").write_text(f"preset_roots=[{json.dumps(str(bank))}]")
+    link = bank / "linked.vital"
+    link.symlink_to(outside)
+    for f in (outside, link, bank / "a.wav"):
+        with pytest.raises(ValueError):
+            handoff.fork_preset({"file": str(f)}, "file", tmp_path / "out")
+    assert not (tmp_path / "out").exists()
+
+
+def test_select_before_truncation_and_preserve_errors():
+    class Provider:
+        async def call_tool(self, op, args):
+            value = (
+                "failed to edit" if op == "fail" else ("ignored\n" * 700 + "LFO 2 -> WT position")
+            )
+            return SimpleNamespace(
+                isError=op == "fail",
+                content=[SimpleNamespace(type="text", text=value)],
+                structuredContent=None,
+            )
+
+    calls = [dict(tool=op, select_lines=["lfo", "->"]) for op in ("inspect", "fail")]
+    rows = asyncio.run(modules.perform(Provider(), {}, calls, 400))
+    assert rows[0]["result"] == dict(selected=["LFO 2 -> WT position"], omitted=700)
+    assert rows[1]["result"] == "failed to edit" and rows[1]["error"]
+    with pytest.raises(ValueError, match="select_lines"):
+        modules.prepare("write", [dict(tool="write", select_lines="abc")])

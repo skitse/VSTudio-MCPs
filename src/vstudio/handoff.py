@@ -8,7 +8,19 @@ from pathlib import Path
 
 from .config import workspace
 
-MEDIA = {".wav", ".mid", ".midi", ".musicxml", ".mxl", ".flac", ".mp3", ".aif", ".aiff", ".ogg"}
+PRESETS = {".vital", ".serumpreset", ".vstpreset", ".fxp"}
+MEDIA = PRESETS | {
+    ".wav",
+    ".mid",
+    ".midi",
+    ".musicxml",
+    ".mxl",
+    ".flac",
+    ".mp3",
+    ".aif",
+    ".aiff",
+    ".ogg",
+}
 LINK = re.compile(r"\$(?:file:|from:([^:]+):)([1-9][0-9]{0,2})(?::([1-9][0-9]{0,2}))?")
 
 
@@ -111,3 +123,27 @@ def materialize(args, out, rows, prior):
         return copies[source]
 
     return transform(args, copy)
+
+
+def fork_preset(args, field, out):
+    """Give an in-place preset editor its own copy, never the source file."""
+    from .config import settings
+
+    value = args.get(field)
+    if not isinstance(value, str) or not value:
+        raise ValueError("fork_preset needs a preset path in the named argument")
+    source = Path(value).expanduser().resolve()
+    configured = settings().get("preset_roots", [])
+    if not isinstance(configured, list) or any(
+        not isinstance(r, str) or not Path(r).expanduser().is_absolute() for r in configured
+    ):
+        raise ValueError("preset_roots must be an array of absolute directories")
+    roots = [out / ".inputs", *(Path(r).expanduser().resolve() for r in configured)]
+    if not any(source.is_relative_to(root) for root in roots):
+        raise ValueError("Use a staged preset or a file under preset_roots")
+    if not source.is_file() or source.suffix.lower() not in PRESETS:
+        raise ValueError("Expected a supported preset file")
+    dest = out / "variant" / ("base" + source.suffix)
+    dest.parent.mkdir(mode=0o700)
+    shutil.copyfile(source, dest)
+    return args | {field: str(dest)}

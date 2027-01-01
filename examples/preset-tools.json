@@ -1,0 +1,20 @@
+{
+  "jobs": {
+    "serum": {
+      "module":"serum", "chars":3200,
+      "calls":[
+        {"describe":"edit_preset#/$defs/OscillatorSpec/properties/warp_mode2"},
+        {"describe":"edit_preset#/$defs/ModRouteSpec/properties"},
+        {"describe":"edit_preset#/$defs/LfoSpec/properties"}
+      ]
+    },
+    "vital": {
+      "module":"vital", "chars":2200,
+      "calls":[
+        {"describe":"create_preset#/properties/wavetables"},
+        {"describe":"edit_preset#/properties/modulations"},
+        {"tool":"list_parameters","args":{"prefix":"osc_1_","search":"wave frame"}}
+      ]
+    }
+  }
+}

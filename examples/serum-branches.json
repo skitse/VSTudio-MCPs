@@ -1,0 +1,31 @@
+{
+  "jobs": {
+    "patches": {
+      "module":"serum","chars":10000,
+      "calls":[
+        {"tool":"edit_preset","fork_preset":"preset_path","args":{
+          "preset_path":"~/PresetLab/init_preset.SerumPreset",
+          "spec":{"name":"Study","description":"Two voices into a resonant filter",
+            "oscillators":[{"unison":2,"detune":0.07,"filter_routing":"filter"}],
+            "filters":[{"type":"lowpass_24","cutoff":0.38,"resonance":22}],
+            "envelopes":[{"attack":0.008,"decay":0.33,"sustain":0.54,"release":0.1}]}
+        }},
+        {"tool":"edit_preset","fork_preset":"preset_path","args":{
+          "preset_path":"$file:1",
+          "spec":{"name":"Contour","description":"Retriggered cutoff contour",
+            "lfos":[{"mode":"Retrig","curve":[{"x":0,"y":0.1},{"x":0.09,"y":1},{"x":0.61,"y":0.32},{"x":1,"y":0.1}]}],
+            "mod_routes":[{"source":"lfo0","destination":"filter0.cutoff","amount":42}]}
+        }},
+        {"tool":"edit_preset","fork_preset":"preset_path","args":{
+          "preset_path":"$file:1",
+          "spec":{"name":"Pressure","description":"Dual warp with velocity response",
+            "oscillators":[{"unison":2,"detune":0.07,"filter_routing":"filter","warp_mode":"sync","warp_amount":0.37,"warp_mode2":"filter_lpf","warp_amount2":0.56}],
+            "mod_routes":[{"source":"velocity","destination":"filter0.cutoff","amount":38}]}
+        }},
+        {"tool":"@inspect","select_lines":["Osc A:","Mod matrix","->","LFO 1:","Filter 1:","Env 1:"],"args":{"preset_path":"$file:2"}},
+        {"tool":"@inspect","select_lines":["Osc A:","Mod matrix","->","LFO 1:","Filter 1:","Env 1:"],"args":{"preset_path":"$file:3"}},
+        {"tool":"@render","args":{"request":{"variants":[{"base":"$file:1"},{"base":"$file:2"},{"base":"$file:3"}],"phrase":"bass","fresh":true,"blind":false,"inline":true}}}
+      ]
+    }
+  }
+}

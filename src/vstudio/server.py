@@ -272,6 +272,8 @@ async def batch(plan: dict) -> list:
     {"tracks":{"D":{"source":"drums"},"L":{"source":"lead"}},"mixes":{"original":{},
     "wet":{"L":{"chain":[{"plugin":"@room","params":{"wet_level":0.3}}]}}},
     "points":[{"start":0,"end":1,"cue":"kick vs lead","tracks":["D","L"]}]}.
+    In calls, {"describe":"edit_preset#/$defs/LfoSpec"} reads just that schema. fork_preset="preset_path" copies that input before editing.
+    select_lines=["LFO","->"] filters successful text replies before truncation.
     Job args can use $from:job:1 for a file from its first call. Set report=true on a job to keep its analysis.
     Tracks can use $job:1 for WAV outputs or start from revision stems. Use seconds and offset,
     or revision with first and bars for a song range.
