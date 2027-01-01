@@ -1,0 +1,26 @@
+{
+  "tracks": {
+    "Gate": {
+      "source": "drums",
+      "chain": [
+        {
+          "plugin": "GATE-12.vst3",
+          "params": {
+            "mix": 0.47
+          }
+        }
+      ]
+    },
+    "Echo": {
+      "source": "drums",
+      "chain": [
+        {
+          "plugin": "Surge XT Effects.vst3",
+          "params": {
+            "output_mix": 47
+          }
+        }
+      ]
+    }
+  }
+}

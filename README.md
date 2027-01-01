@@ -5,22 +5,19 @@ stereo mix in one listen.** In the same drop, a model could hear whether the bas
 the kick, whether opening the synth filter pushes the vocal back, and whether the delay
 tail spills into the next phrase.
 
-That same ability could let a model **compare many sounds in a single audio file**.
-Play one MIDI phrase on three synths, vary the filter, envelope and drive on each,
-then line up the takes on one timeline. In one listening pass the model could compare
-attacks, body and tails, then pick two candidates to hear in the full mix.
+**VSTudio MCPs gives AI one entry point to your DAW, VST plugins and third-party MCP servers.** Six top-level tools
+give models access to each module’s own operations on demand. With Surge XT, a model
+can look up a manual entry, inspect a preset file or audition the effects plugin on drums.
 
-**We want fewer round trips to the model.** If every knob change and render triggers
-another inference, repeatedly carrying project context and intermediate results forward
-can cost more tokens than describing the whole experiment up front.
+**Next, we want the same operation to work across plugins.** A 47% wet mix means
+`mix=0.47` on GATE-12 and `output_mix=47` on Surge XT Effects. Today the model
+looks up both controls. We plan to let modules declare what each control means,
+its units and when it applies, so the host can translate values and check the result.
 
-VSTudio MCPs brings independent VST helpers and DAW MCP servers together behind six
-tools. Stay in your DAW, discover controls on demand, use `play` for parameter sweeps
-and `batch` for coordinated changes across plugins and tracks. VSTudio runs independent
-jobs in parallel, orders commands to the same DAW and keeps mixes aligned with their
-stems. The model can replay just the beats or tracks it needs to hear again.
+The model submits one plan and the host handles the calls. A [six-take comparison](examples/open-synths.json)
+puts three synths on one listening timeline before the model needs to respond again.
 
-[Six settings in one listening pass](docs/harness.md#six-settings-in-one-listening-pass) · [Cross-provider examples](docs/connections.md)
+[Plugin abstraction](docs/controls.md#one-control-across-plugins) · [How modules work together](docs/connections.md)
 
 We design the full arrangement and mixing workflow for **next-generation multimodal
 models, starting with GPT-6.3 Astra**. How reliably a model can follow those cues is
