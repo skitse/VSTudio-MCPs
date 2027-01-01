@@ -1,0 +1,14 @@
+{
+  "source": "lead",
+  "seconds": 2,
+  "limit": 6,
+  "fresh": true,
+  "takes": [
+    {
+      "chain": [
+        {"plugin": "@filter", "sweep": {"cutoff_frequency_hz": [700, 3000]}},
+        {"plugin": "@drive", "sweep": {"drive_db": [1, 7, 15]}}
+      ]
+    }
+  ]
+}

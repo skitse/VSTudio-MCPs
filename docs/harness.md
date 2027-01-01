@@ -5,6 +5,39 @@ in a mix. A useful experiment today is one question answered by several observat
 the option of reopening any detail. We recommend GPT-6.3 Astra or a newer model with working
 audio and image delivery. The protocol is model-neutral. Verify the client delivered sound.
 
+## Six settings in one listening pass
+
+Use [this plan](../examples/one-reel.json) as the arguments to `play`, or run
+`uv run vstudio play --plan examples/one-reel.json`. Two filter cutoffs and three
+drive levels give six versions of the same two-second lead. The host computes
+each filter output once, then feeds it to three drive settings. The listener
+gets one stereo file with six time labels and quarter-second gaps.
+
+In one local stdio comparison, we also sent the six combinations as individual
+`play` requests, replacing each sweep with fixed `params` and keeping the other
+arguments identical. All six raw stereo prints matched sample for sample after
+accounting for shuffled labels.
+
+| Measured quantity | Separate requests | One sweep |
+|---|---:|---:|
+| MCP requests | 6 | 1 |
+| Local effect executions | 12 | 8 |
+| Argument tokens | 321 | 63 |
+| Text result tokens | 684 | 166 |
+| Audio delivered | 6 files, 12 s | 1 file, 13.25 s |
+
+Counts use compact JSON for the arguments and parsed text results with
+`o200k_base`. Paths, run IDs and timings affect the count. Audio, protocol
+envelopes and conversation history are excluded. The extra 1.25 seconds are
+the gaps between takes.
+
+The model-side hypothesis needs a separate comparison. A client can already
+issue several tool calls in one model turn. To test the cost of repeated
+context, record actual model turns, cached and uncached input tokens, output
+tokens and audio duration for the same task. Compare blind listening accuracy
+and requests for extra excerpts alongside cost. A longer reel only helps if
+the listener can still tell which change belongs to which take.
+
 ## What we changed
 
 - **Keep:** the musician's active DAW, host tool allowlists, permitted input folders, no

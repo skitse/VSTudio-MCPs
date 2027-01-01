@@ -5,17 +5,22 @@ stereo mix in one listen.** In the same drop, a model could hear whether the bas
 the kick, whether opening the synth filter pushes the vocal back, and whether the delay
 tail spills into the next phrase.
 
-Today, even auditioning one MIDI part on three synths can take repeated trips back to
-the model to look up controls, change patches, render audio, move files and put each
-version back in the mix. As sessions grow, those round trips eat into the time and
-context available for musical decisions.
+That same ability could let a model **compare many sounds in a single audio file**.
+Play one MIDI phrase on three synths, vary the filter, envelope and drive on each,
+then line up the takes on one timeline. In one listening pass the model could compare
+attacks, body and tails, then pick two candidates to hear in the full mix.
 
-**VSTudio MCPs brings independent VST helpers and DAW MCP servers together behind six
-tools.** Keep your DAW and discover each plugin’s controls on demand. In one `batch`
-request, the model can propose several combinations across plugins. VSTudio runs
-independent jobs in parallel, keeps commands to the same DAW in order and aligns each
-mix with its stems. The model can follow several cues in the same recording and replay just the beat or tracks it needs
-to hear again.
+**We want fewer round trips to the model.** If every knob change and render triggers
+another inference, repeatedly carrying project context and intermediate results forward
+can cost more tokens than describing the whole experiment up front.
+
+VSTudio MCPs brings independent VST helpers and DAW MCP servers together behind six
+tools. Stay in your DAW, discover controls on demand, use `play` for parameter sweeps
+and `batch` for coordinated changes across plugins and tracks. VSTudio runs independent
+jobs in parallel, orders commands to the same DAW and keeps mixes aligned with their
+stems. The model can replay just the beats or tracks it needs to hear again.
+
+[Six settings in one listening pass](docs/harness.md#six-settings-in-one-listening-pass) · [Cross-provider examples](docs/connections.md)
 
 We design the full arrangement and mixing workflow for **next-generation multimodal
 models, starting with GPT-6.3 Astra**. How reliably a model can follow those cues is
